@@ -47,7 +47,7 @@ imagem.
 
 Os dois cases apontam para repositórios públicos de showcase:
 
-- https://github.com/kevensouza-dev/ecommerce-motopecas-showcase
+- https://github.com/kevensouza-dev/portfolio-loja-motopecas
 - https://github.com/kevensouza-dev/painel-juridico-showcase
 
 Cada case tem dois caminhos para o mesmo destino: o link "Ver case técnico" e a
