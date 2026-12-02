@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=2026-11-olos-fim-v19">
+<link rel="stylesheet" href="css/styles.css?v=2026-12-pranchas-v1">
 <script>
   try {
     var temaSalvo = localStorage.getItem('keven-portfolio-theme');
@@ -119,26 +119,11 @@
 
         <div class="cta-row">
           <a class="btn btn-primary" href="#projetos">Ver projetos</a>
-          <a class="btn" href="https://linkedin.com/in/keven-souza-a89287110" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn" href="https://github.com/kevensouza-dev" target="_blank" rel="noopener">GitHub</a>
           <a class="btn" href="assets/Keven-Souza-CV.pdf" download data-cv-download>Baixar currículo</a>
         </div>
       </div>
 
-      <div class="hero-stage" data-depth-stage>
-        <div class="hero-plane hero-plane--legal" aria-hidden="true">
-          <div class="legal-shot hero-teaser-app">
-            <div class="legal-shot__sidebar"><div class="legal-shot__brand"><i></i><strong>Painel Jurídico</strong></div><div class="legal-shot__nav"><span>▦ <i>Início</i></span><span>◷ <i>Prazos</i></span><b>▤ <span>Financeiro</span></b><span>□ <i>Casos</i></span></div><small class="legal-shot__demo">DADOS DEMONSTRATIVOS</small></div>
-            <div class="legal-shot__app"><div class="legal-shot__topbar"><strong>Financeiro</strong><span>⌕ Buscar</span></div><div class="legal-shot__content"><small class="hero-teaser-label mono">DADOS DEMONSTRATIVOS</small><div class="legal-shot__heading"><h4>Financeiro</h4><p>Visão geral de recebimentos fictícios.</p></div><div class="legal-shot__summary"><div class="legal-shot__receivable"><small>Falta receber</small><strong><i>R$</i> 3.500,00</strong><div class="legal-shot__bar"><i></i><b></b></div></div><div class="legal-shot__metrics"><span><small>Recebido</small><strong>R$ 6.500,00</strong></span><span><small>Combinado</small><strong>R$ 10.000,00</strong></span></div></div></div></div>
-          </div>
-        </div>
-        <div class="hero-plane hero-plane--vertex" aria-hidden="true">
-          <div class="vertex-shot hero-teaser-app">
-            <div class="vertex-shot__sidebar"><div class="vertex-shot__brand"><b>V</b><strong>vértice</strong></div><small>SEU DINHEIRO</small><nav><b>▦ Panorama</b><span>◇ Dívidas 03</span></nav><small>DADOS DE EXEMPLO</small></div>
-            <div class="vertex-shot__app"><div class="vertex-shot__topbar"><strong>Panorama</strong><i></i></div><div class="vertex-shot__content"><small class="hero-teaser-label mono">DADOS DE EXEMPLO</small><div class="vertex-shot__balance"><div><small>SALDO TOTAL EM ABERTO</small><b>EXEMPLO</b></div><strong>R$ 11.000,00</strong><p>R$ 9.000,00 já pagos</p><i><b></b></i><div class="vertex-shot__progress"><span>Progresso</span><strong>45% quitado</strong></div></div><div class="vertex-shot__debts"><small>PRIORIDADE</small><h5>Dívida Exemplo A</h5></div></div></div>
-          </div>
-        </div>
-      </div>
+      
 
     </div>
 
@@ -328,14 +313,20 @@
           </ul>
           <p class="project-case"><a class="link-arrow" href="https://github.com/kevensouza-dev/portfolio-loja-motopecas" target="_blank" rel="noopener noreferrer">Ver case técnico</a></p>
         </div>
-        <div class="project-stage project-stage--ecommerce" data-depth-stage>
-          <div class="project-backplate project-backplate--far" aria-hidden="true"><span>Catálogo</span></div>
-          <div class="project-backplate project-backplate--near" aria-hidden="true"><span>Pedido</span></div>
-          <a class="project-media project-app project-carousel" href="https://github.com/kevensouza-dev/portfolio-loja-motopecas" target="_blank" rel="noopener noreferrer" aria-label="Abrir case técnico do E-commerce de Motopeças" data-carousel="motopeças">
-            <img class="project-carousel-image is-active" src="assets/projects/ecommerce-motopecas-home.webp" alt="Página inicial demonstrativa do E-commerce de Motopeças, com busca de peças e retirada presencial" width="1586" height="992" loading="lazy" decoding="async">
-            <img class="project-carousel-image" src="assets/projects/ecommerce-motopecas-catalog.webp" alt="Catálogo demonstrativo do E-commerce de Motopeças" width="1586" height="992" loading="lazy" decoding="async">
-            <span class="project-carousel-progress" aria-hidden="true"><i></i></span>
-          </a>
+        <div class="project-stage">
+        <div class="plate" data-plate data-plate-id="motopecas" data-plate-regions='[{"rotulo": "Filtros", "fx": 0, "fy": 82, "z": 2.4, "zm": 2.8, "legenda": "Categoria, marca e ordenação, mais três chaves: somente disponíveis, instalação disponível e ofertas.", "fxm": 0, "fym": 79}, {"rotulo": "Ficha da peça", "fx": 34, "fy": 79, "z": 2.6, "zm": 4.0, "legenda": "Cada peça declara marca, código e em quais modelos serve.", "fxm": 30, "fym": 84}, {"rotulo": "Sem estoque", "fx": 97, "fy": 79, "z": 2.6, "zm": 4.0, "legenda": "O que está sem estoque continua visível no catálogo, marcado como indisponível e sem botão de adicionar.", "fxm": 80, "fym": 84}]' style="--fx:0%;--fy:82%;--fxm:0%;--fym:79%;--z:2.4;--zm:2.8">
+          <figure class="plate-frame">
+            <div class="plate-viewport">
+              <img class="plate-img" src="assets/projects/plate-motopecas-1200.webp" srcset="assets/projects/plate-motopecas-1200.webp 1200w, assets/projects/plate-motopecas-2000.webp 2000w" sizes="(max-width: 860px) 92vw, 620px" width="2000" height="1250" alt="Catálogo da aplicação de motopeças: busca no topo, coluna de filtros à esquerda e grade de peças com marca, código, compatibilidade e preço." loading="lazy" decoding="async">
+            </div>
+            <figcaption class="plate-caption">
+              <span class="mono plate-eyebrow" data-plate-eyebrow>REGIÃO 01 / 03 · FILTROS</span>
+              <span class="plate-text" data-plate-text>Categoria, marca e ordenação, mais três chaves: somente disponíveis, instalação disponível e ofertas.</span>
+            </figcaption>
+          </figure>
+          <div class="plate-tabs" data-plate-tabs hidden></div>
+          <p class="mono plate-nota">Captura da aplicação · nome e identidade da loja substituídos</p>
+        </div>
         </div>
       </article>
 
@@ -356,33 +347,20 @@
           <p class="project-status mono">Beta fechado · dados fictícios</p>
           <p class="project-case"><a class="link-arrow" href="https://github.com/kevensouza-dev/painel-juridico-showcase" target="_blank" rel="noopener noreferrer">Ver case técnico</a></p>
         </div>
-        <div class="project-stage project-stage--demo" data-depth-stage data-demo="legal">
-          <div class="project-backplate project-backplate--far" aria-hidden="true"></div>
-          <div class="project-backplate project-backplate--near" aria-hidden="true"></div>
-          <div class="demo-toolbar"><span class="mono">DADOS DEMONSTRATIVOS · Painel Jurídico · CICLO AUTOMÁTICO</span></div>
-        <div class="project-media project-app legal-shot" aria-label="Demonstração visual do Painel Jurídico">
-          <div class="legal-shot__sidebar">
-            <div class="legal-shot__brand"><i></i><strong>Painel Jurídico</strong></div>
-            <div class="legal-shot__profile"><b>U</b><span><strong>Dr. Usuário</strong><small>Meu perfil</small></span></div>
-            <div class="legal-shot__nav"><b>▦ <span>Início</span></b><span>◷ <i>Prazos</i></span><span>▤ <i>Financeiro</i></span><span>□ <i>Casos</i></span><span>♙ <i>Clientes</i></span><span>♧ <i>Parceiros</i></span><span>▥ <i>Relatórios</i></span></div>
-            <small class="legal-shot__demo">DADOS DEMONSTRATIVOS</small>
-          </div>
-          <div class="legal-shot__app">
-            <div class="legal-shot__topbar"><strong>Início</strong><span>⌕&nbsp; Buscar</span><b>Dr. Usuário</b></div>
-            <div class="legal-shot__content">
-              <div class="legal-shot__heading"><h4>Início</h4><p>Resumo dos casos, prazos e recebimentos do escritório.</p></div>
-              <div class="legal-shot__notice"><strong>Evolução financeira em preparação</strong><span>O gráfico de casos está disponível. A série monetária aguarda uma projeção temporal canônica.</span></div>
-              <div class="legal-shot__summary">
-                <div class="legal-shot__receivable"><small>Falta receber</small><strong><i>R$</i> <span data-demo-value="remaining">5.000,00</span></strong><p>de R$ 10.000,00 previstos após as taxas</p><div class="legal-shot__bar"><i></i><b></b><em></em></div><div class="legal-shot__legend"><span>■ Recebido&nbsp; <b>R$ <span data-demo-value="received-short">5.000</span></b></span><span>▧ A vencer&nbsp; <b>R$ <span data-demo-value="remaining-short">5.000</span></b></span><span>■ Vencido&nbsp; <b>R$ 0</b></span></div></div>
-                <div class="legal-shot__metrics"><span><small>Valor combinado</small><strong>R$ 10.000,00</strong></span><span class="demo-focus-target"><small>Recebido</small><strong>R$ <span data-demo-value="received">5.000,00</span></strong></span><span><small>Vencido</small><strong>R$ 0,00</strong></span><span><small>Total de casos</small><strong>1</strong></span></div>
-              </div>
-              <div class="legal-shot__cards"><div><strong>Evolução mensal</strong><small>Casos nos últimos 12 meses</small><i></i><i></i><i></i></div><div><strong>Casos concluídos</strong><small>Proporção com status concluído</small><b>0%</b></div></div>
+        <div class="project-stage">
+        <div class="plate" data-plate data-plate-id="juridico" data-plate-regions='[{"rotulo": "Demonstração", "fx": 23, "fy": 11, "z": 2.4, "zm": 3.2, "legenda": "A própria tela declara que os dados são fictícios e que nada é gravado.", "fxm": 19, "fym": 11}, {"rotulo": "Alocação", "fx": 25, "fy": 59, "z": 2.3, "zm": 3.0, "legenda": "A mesma soma em uma barra: recebido, a vencer e vencido, com o valor de cada faixa ao lado.", "fxm": 21, "fym": 53}, {"rotulo": "Parcelas", "fx": 31, "fy": 100, "z": 2.0, "zm": 3.0, "legenda": "Cada parcela aparece com o caso, o cliente, o vencimento e há quantos dias está vencida.", "fxm": 23, "fym": 93}]' style="--fx:23%;--fy:11%;--fxm:19%;--fym:11%;--z:2.4;--zm:3.2">
+          <figure class="plate-frame">
+            <div class="plate-viewport">
+              <img class="plate-img" src="assets/projects/plate-juridico-1200.webp" srcset="assets/projects/plate-juridico-1200.webp 1200w, assets/projects/plate-juridico-2000.webp 2000w" sizes="(max-width: 860px) 92vw, 620px" width="2000" height="1250" alt="Tela Financeiro do Painel Jurídico com dados fictícios: quatro totais no topo, uma barra de alocação por status e a tabela de parcelas por caso." loading="lazy" decoding="async">
             </div>
-          </div>
+            <figcaption class="plate-caption">
+              <span class="mono plate-eyebrow" data-plate-eyebrow>REGIÃO 01 / 03 · DEMONSTRAÇÃO</span>
+              <span class="plate-text" data-plate-text>A própria tela declara que os dados são fictícios e que nada é gravado.</span>
+            </figcaption>
+          </figure>
+          <div class="plate-tabs" data-plate-tabs hidden></div>
+          <p class="mono plate-nota">Captura do beta fechado · dados fictícios, declarados na própria tela</p>
         </div>
-          <p class="demo-state" data-demo-state>Pronto para reproduzir a operação demonstrativa.</p>
-          <p class="demo-live" data-demo-live aria-live="polite" aria-atomic="true"></p>
-          <div class="demo-toast" data-demo-toast aria-hidden="true">Recebimento demonstrativo registrado</div>
         </div>
       </article>
 
@@ -402,27 +380,20 @@
           </ul>
           <p class="project-status mono">Projeto privado em evolução · dados demonstrativos</p>
         </div>
-        <div class="project-stage project-stage--demo" data-depth-stage data-demo="vertex">
-          <div class="project-backplate project-backplate--far" aria-hidden="true"></div>
-          <div class="project-backplate project-backplate--near" aria-hidden="true"></div>
-          <div class="demo-toolbar"><span class="mono">DADOS DEMONSTRATIVOS · Vértice · CICLO AUTOMÁTICO</span></div>
-        <div class="project-media project-app vertex-shot" aria-label="Panorama sanitizado e demonstrativo do Painel de Dívidas">
-          <div class="vertex-shot__sidebar"><div class="vertex-shot__brand"><b>V</b><strong>vértice</strong></div><small>SEU DINHEIRO</small><nav><b>▦ Panorama</b><span>◇ Dívidas&nbsp; 03</span><span>⚑ Quitação</span><span>◉ Planejamento</span><span>▥ Relatórios</span></nav><small>SEU ESPAÇO</small><nav><span>♙ Conta</span><span>▣ Assinatura</span><span>▤ Dados</span></nav><div class="vertex-shot__user"><i></i><span><strong>Usuário Demo</strong><small>DADOS DE EXEMPLO</small></span></div></div>
-          <div class="vertex-shot__app">
-            <div class="vertex-shot__topbar"><span>Seu espaço&nbsp; / &nbsp;<strong>Panorama</strong></span><i></i><b>UD</b><em>＋</em></div>
-            <div class="vertex-shot__content">
-              <div class="vertex-shot__hero"><small>DADOS DE EXEMPLO · PANORAMA</small><h4>Seu caminho, <em>mais leve.</em></h4><p>O que falta, o que precisa de atenção e o próximo passo — calculado pelo seu plano.</p></div>
-              <div class="vertex-shot__overview">
-                <div class="vertex-shot__balance"><div><small>SALDO TOTAL EM ABERTO</small><b>DADOS DE EXEMPLO</b></div><strong>R$ <span data-demo-value="balance">12.000,00</span></strong><p>de <b>R$ 20.000,00</b> cadastrados&nbsp; <em>↓ R$ <span data-demo-value="paid">8.000,00</span> já pagos</em></p><i><b></b></i><div class="vertex-shot__progress"><span>Progresso de quitação no plano</span><strong><span data-demo-value="progress">40</span>% quitado</strong></div><div class="vertex-shot__facts"><span><small>QUITAÇÃO PELO PLANO</small><b>Março de 2028</b></span><span><small>DÍVIDAS</small><b>3 ativas</b></span></div></div>
-                <div class="vertex-shot__alert"><small>△ PRECISA DE AÇÃO</small><strong>R$ 3.000,00</strong><p>em atraso em dívidas de exemplo.</p><hr><small>PRÓXIMA PARCELA DO PLANO</small><b>Parcela demonstrativa</b></div>
-              </div>
-              <div class="vertex-shot__debts"><small>PLANO ATUAL</small><h5>Dívidas e prioridades <b>03</b></h5><div class="demo-focus-target"><i>A</i><span><strong>Dívida Exemplo A</strong><small>Parcela demonstrativa</small></span><b>EM ATRASO</b></div><div><i>B</i><span><strong>Dívida Exemplo B</strong><small>Parcela demonstrativa</small></span><b>EM ATRASO</b></div><div><i>C</i><span><strong>Dívida Exemplo C</strong><small>Parcela demonstrativa</small></span><b>EM DIA</b></div></div>
+        <div class="project-stage">
+        <div class="plate" data-plate data-plate-id="vertice" data-plate-regions='[{"rotulo": "Saldo", "fx": 43, "fy": 59, "z": 1.9, "zm": 2.8, "legenda": "Saldo em aberto, quanto já foi pago e a curva até zero, no mesmo bloco.", "fxm": 32, "fym": 47}, {"rotulo": "Atrasos", "fx": 100, "fy": 50, "z": 2.3, "zm": 3.4, "legenda": "O que está em atraso vem separado do resto, com a próxima parcela do plano logo abaixo.", "fxm": 100, "fym": 39}, {"rotulo": "Quitação", "fx": 32, "fy": 66, "z": 2.8, "zm": 4.0, "legenda": "O progresso é medido sobre o plano, e a data de quitação vem da agenda contratual.", "fxm": 30, "fym": 68}]' style="--fx:43%;--fy:59%;--fxm:32%;--fym:47%;--z:1.9;--zm:2.8">
+          <figure class="plate-frame">
+            <div class="plate-viewport">
+              <img class="plate-img" src="assets/projects/plate-vertice-1200.webp" srcset="assets/projects/plate-vertice-1200.webp 1200w, assets/projects/plate-vertice-2000.webp 2000w" sizes="(max-width: 860px) 92vw, 620px" width="2000" height="1250" alt="Panorama do Painel de Dívidas com carteira sintética: saldo total em aberto, bloco do que precisa de ação e lista de dívidas por prioridade." loading="lazy" decoding="async">
             </div>
-          </div>
+            <figcaption class="plate-caption">
+              <span class="mono plate-eyebrow" data-plate-eyebrow>REGIÃO 01 / 03 · SALDO</span>
+              <span class="plate-text" data-plate-text>Saldo em aberto, quanto já foi pago e a curva até zero, no mesmo bloco.</span>
+            </figcaption>
+          </figure>
+          <div class="plate-tabs" data-plate-tabs hidden></div>
+          <p class="mono plate-nota">Captura da aplicação · carteira sintética gerada pelos testes</p>
         </div>
-          <p class="demo-state" data-demo-state>Pronto para reproduzir a operação demonstrativa.</p>
-          <p class="demo-live" data-demo-live aria-live="polite" aria-atomic="true"></p>
-          <div class="demo-toast" data-demo-toast aria-hidden="true">Pagamento demonstrativo registrado</div>
         </div>
       </article>
 
@@ -725,6 +696,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=2026-11-olos-fim-v9" defer></script>
+<script src="js/main.js?v=2026-12-pranchas-v1" defer></script>
 </body>
 </html>

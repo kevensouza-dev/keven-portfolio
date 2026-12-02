@@ -8,12 +8,18 @@
 
   var traducoes = {
     en: {
-      'Ir para o conteúdo':'Skip to content','Menu':'Menu','Evolução':'Journey','Projetos':'Projects','Método':'Method','Stack':'Stack','Experiência':'Experience','Contato':'Contact','Idioma':'Language','Português, idioma atual':'Portuguese, current language','Desenvolvimento Web em formação':'Web Development in progress','Testes':'Testing','Ver projetos':'View projects','Baixar currículo':'Download resume','Ficha profissional':'Professional profile','Local':'Location','Formação':'Education','Foco':'Focus','Idiomas':'Languages','São Paulo, SP':'São Paulo, Brazil','ADS · 4º semestre':'Systems Analysis and Development · 4th semester','Front-end · Web · Aplicações':'Front-end · Web · Applications','Português nativo · Inglês intermediário':'Native Portuguese · Intermediate English','atuação em tecnologia e sistemas':'experience in technology and systems','4º semestre':'4th semester','3 projetos próprios':'3 personal projects','em desenvolvimento':'in development','Minha evolução':'My journey','O primeiro laboratório':'The first lab','O salto técnico':'The technical leap','O problema deixou de ser gerar código':'The problem stopped being writing code','O percurso, em ordem':'The path, in order','Como eu desenvolvo':'How I build','A base que eu consulto':'The knowledge base I consult','Uso atual':'Current use','Qualidade':'Quality','Explorando nos projetos':'Exploring in projects','Experiência e formação':'Experience and education','Vamos conversar?':'Let’s talk','Site estático em HTML, CSS e JavaScript.':'Static HTML, CSS and JavaScript site.','Financeiro':'Finance','Buscar':'Search','Visão geral de recebimentos fictícios.':'Overview of illustrative receivables.','Falta receber':'Outstanding','Recebido':'Received','Combinado':'Agreed','Panorama':'Overview','Progresso':'Progress','Prioridade':'Priority','DADOS DEMONSTRATIVOS':'ILLUSTRATIVE DATA','DADOS DE EXEMPLO':'EXAMPLE DATA','Início':'Home','Reproduzir demonstração':'Replay demonstration','Pronto para reproduzir a operação demonstrativa.':'Ready to replay the illustrative operation.','Demonstração concluída.':'Demonstration complete.','Beta fechado · dados fictícios':'Closed beta · fictional data','Projeto privado em evolução · dados demonstrativos':'Private project in progress · illustrative data','JavaScript: prática de programação':'JavaScript: programming practice','em andamento, conteúdo em inglês':'in progress, content in English','Lógica de Programação e JavaScript':'Programming Logic and JavaScript','Nativo':'Native','Intermediário':'Intermediate','E-mail':'Email','Currículo':'Resume','Baixar em PDF':'Download PDF','Ver case técnico':'View technical case','Dez/2021 a Set/2026':'Dec 2021 to Sep 2026','Out/2020 a Nov/2021':'Oct 2020 to Nov 2021','Set/2019 a Set/2020':'Sep 2019 to Sep 2020','Fev/2014 a Set/2019':'Feb 2014 to Sep 2019','Customer Success Specialist':'Customer Success Specialist','Analista Pleno de Customer Experience':'Mid-level Customer Experience Analyst','Analista de Controldesk Jr.':'Junior Controldesk Analyst','Analista de Controldesk':'Controldesk Analyst','· Soluções Técnicas e Pré-vendas · Olos Tecnologia':'· Technical Solutions and Pre-sales · Olos Tecnologia','Pré-vendas técnicas, análise de requisitos e desenho de soluções':'Technical pre-sales, requirements analysis and solution design','Formação, cursos e idiomas':'Education, courses and languages','Cursos':'Courses','Vivência de seis meses em Dublin, Irlanda, e estudo contínuo de inglês técnico.':'Six months living in Dublin, Ireland, and ongoing study of technical English.','O assunto aqui é construir e manter software. Nada disso veio de metodologia: cada hábito abaixo nasceu de alguma coisa que deu errado enquanto eu construía esses projetos.':'This is about building and maintaining software. None of these habits came from a methodology: each one was born from something that went wrong while I was building these projects.','Comecei pedindo alterações no chat e conferindo o resultado na tela. Funcionou enquanto os projetos eram pequenos.':'I started by asking for changes in chat and checking the result on screen. It worked while the projects were small.','Testar rodando':'Test by running it','Escopo pequeno por vez':'Small scope at a time','Revisão de escopo estreito':'Narrow-scope review','Contexto escrito':'Written context','Travas para o que é irreversível':'Guardrails for irreversible actions','A aprovação é minha':'Approval stays with me','O que eu leio, altero e reviso no dia a dia dos projetos.':'What I read, change and review in the projects every day.','O que eu uso para verificar comportamento antes de dizer que está pronto.':'What I use to verify behaviour before calling it ready.','Em uso real, com apoio de documentação. Ainda consolidando.':'Used in real projects with documentation support. Still consolidating.'
+      'Ir para o conteúdo':'Skip to content','Menu':'Menu','Evolução':'Journey','Projetos':'Projects','Método':'Method','Stack':'Stack','Experiência':'Experience','Contato':'Contact','Idioma':'Language','Português, idioma atual':'Portuguese, current language','Desenvolvimento Web em formação':'Web Development in progress','Testes':'Testing','Ver projetos':'View projects','Baixar currículo':'Download resume','Ficha profissional':'Professional profile','Local':'Location','Formação':'Education','Foco':'Focus','Idiomas':'Languages','São Paulo, SP':'São Paulo, Brazil','ADS · 4º semestre':'Systems Analysis and Development · 4th semester','Front-end · Web · Aplicações':'Front-end · Web · Applications','Português nativo · Inglês intermediário':'Native Portuguese · Intermediate English','atuação em tecnologia e sistemas':'experience in technology and systems','4º semestre':'4th semester','3 projetos próprios':'3 personal projects','em desenvolvimento':'in development','Minha evolução':'My journey','O primeiro laboratório':'The first lab','O salto técnico':'The technical leap','O problema deixou de ser gerar código':'The problem stopped being writing code','O percurso, em ordem':'The path, in order','Como eu desenvolvo':'How I build','A base que eu consulto':'The knowledge base I consult','Uso atual':'Current use','Qualidade':'Quality','Explorando nos projetos':'Exploring in projects','Experiência e formação':'Experience and education','Vamos conversar?':'Let’s talk','Site estático em HTML, CSS e JavaScript.':'Static HTML, CSS and JavaScript site.','Financeiro':'Finance','Buscar':'Search','Visão geral de recebimentos fictícios.':'Overview of illustrative receivables.','Falta receber':'Outstanding','Recebido':'Received','Combinado':'Agreed','Panorama':'Overview','Progresso':'Progress','Prioridade':'Priority','DADOS DEMONSTRATIVOS':'ILLUSTRATIVE DATA','DADOS DE EXEMPLO':'EXAMPLE DATA','Início':'Home','Reproduzir demonstração':'Replay demonstration','Pronto para reproduzir a operação demonstrativa.':'Ready to replay the illustrative operation.','Demonstração concluída.':'Demonstration complete.','Beta fechado · dados fictícios':'Closed beta · fictional data','Projeto privado em evolução · dados demonstrativos':'Private project in progress · illustrative data','JavaScript: prática de programação':'JavaScript: programming practice','em andamento, conteúdo em inglês':'in progress, content in English','Lógica de Programação e JavaScript':'Programming Logic and JavaScript','Nativo':'Native','Intermediário':'Intermediate','E-mail':'Email','Currículo':'Resume','Baixar em PDF':'Download PDF','Ver case técnico':'View technical case','Dez/2021 a Set/2026':'Dec 2021 to Sep 2026','Out/2020 a Nov/2021':'Oct 2020 to Nov 2021','Set/2019 a Set/2020':'Sep 2019 to Sep 2020','Fev/2014 a Set/2019':'Feb 2014 to Sep 2019','Customer Success Specialist':'Customer Success Specialist','Analista Pleno de Customer Experience':'Mid-level Customer Experience Analyst','Analista de Controldesk Jr.':'Junior Controldesk Analyst','Analista de Controldesk':'Controldesk Analyst','· Soluções Técnicas e Pré-vendas · Olos Tecnologia':'· Technical Solutions and Pre-sales · Olos Tecnologia','Pré-vendas técnicas, análise de requisitos e desenho de soluções':'Technical pre-sales, requirements analysis and solution design','Formação, cursos e idiomas':'Education, courses and languages','Cursos':'Courses','Vivência de seis meses em Dublin, Irlanda, e estudo contínuo de inglês técnico.':'Six months living in Dublin, Ireland, and ongoing study of technical English.','O assunto aqui é construir e manter software. Nada disso veio de metodologia: cada hábito abaixo nasceu de alguma coisa que deu errado enquanto eu construía esses projetos.':'This is about building and maintaining software. None of these habits came from a methodology: each one was born from something that went wrong while I was building these projects.','Comecei pedindo alterações no chat e conferindo o resultado na tela. Funcionou enquanto os projetos eram pequenos.':'I started by asking for changes in chat and checking the result on screen. It worked while the projects were small.','Testar rodando':'Test by running it','Escopo pequeno por vez':'Small scope at a time','Revisão de escopo estreito':'Narrow-scope review','Contexto escrito':'Written context','Travas para o que é irreversível':'Guardrails for irreversible actions','A aprovação é minha':'Approval stays with me','O que eu leio, altero e reviso no dia a dia dos projetos.':'What I read, change and review in the projects every day.','O que eu uso para verificar comportamento antes de dizer que está pronto.':'What I use to verify behaviour before calling it ready.','Em uso real, com apoio de documentação. Ainda consolidando.':'Used in real projects with documentation support. Still consolidating.',"REGIÃO":"REGION","Regiões da captura":"Regions of the screenshot","Busca":"Search","Filtros":"Filters","Ficha da peça":"Part details","Caixa":"Cash","Alocação":"Allocation","Parcelas":"Instalments","Saldo":"Balance","Atrasos":"Overdue","Quitação":"Payoff","Um único campo de busca aceita peça, código, marca ou modelo.":"A single search field accepts part, code, brand or model.","Categoria, marca e ordenação, mais três chaves: somente disponíveis, instalação disponível e ofertas.":"Category, brand and sorting, plus three switches: in stock only, installation available and deals.","Cada peça declara marca, código e em quais modelos serve. O que está sem estoque aparece como indisponível, sem botão de adicionar.":"Each part states brand, code and which models it fits. Out-of-stock items show as unavailable, with no add button.","Recebido, falta receber, vencido e previsto após taxas — quatro números derivados do mesmo conjunto de parcelas.":"Received, outstanding, overdue and expected after fees — four figures derived from the same set of instalments.","A mesma soma em uma barra: recebido, a vencer e vencido, com o valor de cada faixa ao lado.":"The same total as one bar: received, upcoming and overdue, with each band’s value beside it.","Cada parcela carrega caso, cliente, vencimento, valor, quanto já entrou e o status — inclusive paga em parte.":"Each instalment carries case, client, due date, amount, how much has come in and the status — including partly paid.","Saldo em aberto, quanto já foi pago e a curva até zero, no mesmo bloco.":"Outstanding balance, how much has been paid and the curve to zero, in one block.","O que está em atraso vem separado do resto, com a próxima parcela do plano logo abaixo.":"What is overdue is kept apart from the rest, with the plan’s next instalment right below.","A data de quitação vem da agenda contratual: saldo depois de cada parcela registrada, não projeção de antecipação.":"The payoff date comes from the contractual schedule: balance after each recorded instalment, not an early-payoff projection.","Captura da aplicação · nome e identidade da loja substituídos":"Screenshot of the application · store name and identity replaced","Captura do beta fechado · dados fictícios, declarados na própria tela":"Screenshot of the closed beta · fictional data, declared on screen","Captura da aplicação · carteira sintética gerada pelos testes":"Screenshot of the application · synthetic portfolio generated by the tests","Sem estoque":"Out of stock","Cada peça declara marca, código e em quais modelos serve.":"Each part states brand, code and which models it fits.","O que está sem estoque continua visível no catálogo, marcado como indisponível e sem botão de adicionar.":"Out-of-stock parts stay visible in the catalogue, marked unavailable and with no add button.","Demonstração":"Demonstration","A própria tela declara que os dados são fictícios e que nada é gravado.":"The screen itself states that the data is fictional and that nothing is saved.","Cada parcela aparece com o caso, o cliente, o vencimento e há quantos dias está vencida.":"Each instalment shows the case, the client, the due date and how many days it is overdue.","O progresso é medido sobre o plano, e a data de quitação vem da agenda contratual.":"Progress is measured against the plan, and the payoff date comes from the contractual schedule."
     },
     es: {
-      'Ir para o conteúdo':'Ir al contenido','Menu':'Menú','Evolução':'Trayectoria','Projetos':'Proyectos','Método':'Método','Stack':'Stack','Experiência':'Experiencia','Contato':'Contacto','Idioma':'Idioma','Português, idioma atual':'Portugués, idioma actual','Desenvolvimento Web em formação':'Desarrollo Web en formación','Testes':'Pruebas','Ver projetos':'Ver proyectos','Baixar currículo':'Descargar currículum','Ficha profissional':'Perfil profesional','Local':'Ubicación','Formação':'Formación','Foco':'Enfoque','Idiomas':'Idiomas','São Paulo, SP':'São Paulo, Brasil','ADS · 4º semestre':'Análisis y Desarrollo de Sistemas · 4.º semestre','Front-end · Web · Aplicações':'Front-end · Web · Aplicaciones','Português nativo · Inglês intermediário':'Portugués nativo · Inglés intermedio','atuação em tecnologia e sistemas':'experiencia en tecnología y sistemas','4º semestre':'4.º semestre','3 projetos próprios':'3 proyectos propios','em desenvolvimento':'en desarrollo','Minha evolução':'Mi trayectoria','O primeiro laboratório':'El primer laboratorio','O salto técnico':'El salto técnico','O problema deixou de ser gerar código':'El problema dejó de ser escribir código','O percurso, em ordem':'El recorrido, en orden','Como eu desenvolvo':'Cómo desarrollo','A base que eu consulto':'La base que consulto','Uso atual':'Uso actual','Qualidade':'Calidad','Explorando nos projetos':'Explorando en los proyectos','Experiência e formação':'Experiencia y formación','Vamos conversar?':'¿Hablamos?','Site estático em HTML, CSS e JavaScript.':'Sitio estático en HTML, CSS y JavaScript.','Financeiro':'Finanzas','Buscar':'Buscar','Visão geral de recebimentos fictícios.':'Resumen de cobros ficticios.','Falta receber':'Pendiente de recibir','Recebido':'Recibido','Combinado':'Acordado','Panorama':'Resumen','Progresso':'Progreso','Prioridade':'Prioridad','DADOS DEMONSTRATIVOS':'DATOS ILUSTRATIVOS','DADOS DE EXEMPLO':'DATOS DE EJEMPLO','Início':'Inicio','Reproduzir demonstração':'Reproducir demostración','Pronto para reproduzir a operação demonstrativa.':'Listo para reproducir la operación ilustrativa.','Demonstração concluída.':'Demostración completada.','Beta fechado · dados fictícios':'Beta cerrado · datos ficticios','Projeto privado em evolução · dados demonstrativos':'Proyecto privado en evolución · datos ilustrativos','JavaScript: prática de programação':'JavaScript: práctica de programación','em andamento, conteúdo em inglês':'en curso, contenido en inglés','Lógica de Programação e JavaScript':'Lógica de Programación y JavaScript','Nativo':'Nativo','Intermediário':'Intermedio','E-mail':'Correo','Currículo':'Currículum','Baixar em PDF':'Descargar PDF','Ver case técnico':'Ver caso técnico','Dez/2021 a Set/2026':'Dic 2021 a Sep 2026','Out/2020 a Nov/2021':'Oct 2020 a Nov 2021','Set/2019 a Set/2020':'Sep 2019 a Sep 2020','Fev/2014 a Set/2019':'Feb 2014 a Sep 2019','Customer Success Specialist':'Especialista de Customer Success','Analista Pleno de Customer Experience':'Analista de Customer Experience','Analista de Controldesk Jr.':'Analista Jr. de Controldesk','Analista de Controldesk':'Analista de Controldesk','· Soluções Técnicas e Pré-vendas · Olos Tecnologia':'· Soluciones Técnicas y Preventa · Olos Tecnologia','Pré-vendas técnicas, análise de requisitos e desenho de soluções':'Preventa técnica, análisis de requisitos y diseño de soluciones','Formação, cursos e idiomas':'Formación, cursos e idiomas','Cursos':'Cursos','Vivência de seis meses em Dublin, Irlanda, e estudo contínuo de inglês técnico.':'Seis meses viviendo en Dublín, Irlanda, y estudio continuo de inglés técnico.','O assunto aqui é construir e manter software. Nada disso veio de metodologia: cada hábito abaixo nasceu de alguma coisa que deu errado enquanto eu construía esses projetos.':'Esto trata de construir y mantener software. Ninguno de estos hábitos nació de una metodología: cada uno surgió de algo que salió mal mientras construía estos proyectos.','Comecei pedindo alterações no chat e conferindo o resultado na tela. Funcionou enquanto os projetos eram pequenos.':'Empecé pidiendo cambios en el chat y comprobando el resultado en pantalla. Funcionó mientras los proyectos eran pequeños.','Testar rodando':'Probar ejecutando','Escopo pequeno por vez':'Alcance pequeño cada vez','Revisão de escopo estreito':'Revisión de alcance reducido','Contexto escrito':'Contexto escrito','Travas para o que é irreversível':'Controles para acciones irreversibles','A aprovação é minha':'La aprobación es mía','O que eu leio, altero e reviso no dia a dia dos projetos.':'Lo que leo, cambio y reviso cada día en los proyectos.','O que eu uso para verificar comportamento antes de dizer que está pronto.':'Lo que uso para verificar el comportamiento antes de considerarlo listo.','Em uso real, com apoio de documentação. Ainda consolidando.':'En uso real, con apoyo de documentación. Todavía consolidando.'
+      'Ir para o conteúdo':'Ir al contenido','Menu':'Menú','Evolução':'Trayectoria','Projetos':'Proyectos','Método':'Método','Stack':'Stack','Experiência':'Experiencia','Contato':'Contacto','Idioma':'Idioma','Português, idioma atual':'Portugués, idioma actual','Desenvolvimento Web em formação':'Desarrollo Web en formación','Testes':'Pruebas','Ver projetos':'Ver proyectos','Baixar currículo':'Descargar currículum','Ficha profissional':'Perfil profesional','Local':'Ubicación','Formação':'Formación','Foco':'Enfoque','Idiomas':'Idiomas','São Paulo, SP':'São Paulo, Brasil','ADS · 4º semestre':'Análisis y Desarrollo de Sistemas · 4.º semestre','Front-end · Web · Aplicações':'Front-end · Web · Aplicaciones','Português nativo · Inglês intermediário':'Portugués nativo · Inglés intermedio','atuação em tecnologia e sistemas':'experiencia en tecnología y sistemas','4º semestre':'4.º semestre','3 projetos próprios':'3 proyectos propios','em desenvolvimento':'en desarrollo','Minha evolução':'Mi trayectoria','O primeiro laboratório':'El primer laboratorio','O salto técnico':'El salto técnico','O problema deixou de ser gerar código':'El problema dejó de ser escribir código','O percurso, em ordem':'El recorrido, en orden','Como eu desenvolvo':'Cómo desarrollo','A base que eu consulto':'La base que consulto','Uso atual':'Uso actual','Qualidade':'Calidad','Explorando nos projetos':'Explorando en los proyectos','Experiência e formação':'Experiencia y formación','Vamos conversar?':'¿Hablamos?','Site estático em HTML, CSS e JavaScript.':'Sitio estático en HTML, CSS y JavaScript.','Financeiro':'Finanzas','Buscar':'Buscar','Visão geral de recebimentos fictícios.':'Resumen de cobros ficticios.','Falta receber':'Pendiente de recibir','Recebido':'Recibido','Combinado':'Acordado','Panorama':'Resumen','Progresso':'Progreso','Prioridade':'Prioridad','DADOS DEMONSTRATIVOS':'DATOS ILUSTRATIVOS','DADOS DE EXEMPLO':'DATOS DE EJEMPLO','Início':'Inicio','Reproduzir demonstração':'Reproducir demostración','Pronto para reproduzir a operação demonstrativa.':'Listo para reproducir la operación ilustrativa.','Demonstração concluída.':'Demostración completada.','Beta fechado · dados fictícios':'Beta cerrado · datos ficticios','Projeto privado em evolução · dados demonstrativos':'Proyecto privado en evolución · datos ilustrativos','JavaScript: prática de programação':'JavaScript: práctica de programación','em andamento, conteúdo em inglês':'en curso, contenido en inglés','Lógica de Programação e JavaScript':'Lógica de Programación y JavaScript','Nativo':'Nativo','Intermediário':'Intermedio','E-mail':'Correo','Currículo':'Currículum','Baixar em PDF':'Descargar PDF','Ver case técnico':'Ver caso técnico','Dez/2021 a Set/2026':'Dic 2021 a Sep 2026','Out/2020 a Nov/2021':'Oct 2020 a Nov 2021','Set/2019 a Set/2020':'Sep 2019 a Sep 2020','Fev/2014 a Set/2019':'Feb 2014 a Sep 2019','Customer Success Specialist':'Especialista de Customer Success','Analista Pleno de Customer Experience':'Analista de Customer Experience','Analista de Controldesk Jr.':'Analista Jr. de Controldesk','Analista de Controldesk':'Analista de Controldesk','· Soluções Técnicas e Pré-vendas · Olos Tecnologia':'· Soluciones Técnicas y Preventa · Olos Tecnologia','Pré-vendas técnicas, análise de requisitos e desenho de soluções':'Preventa técnica, análisis de requisitos y diseño de soluciones','Formação, cursos e idiomas':'Formación, cursos e idiomas','Cursos':'Cursos','Vivência de seis meses em Dublin, Irlanda, e estudo contínuo de inglês técnico.':'Seis meses viviendo en Dublín, Irlanda, y estudio continuo de inglés técnico.','O assunto aqui é construir e manter software. Nada disso veio de metodologia: cada hábito abaixo nasceu de alguma coisa que deu errado enquanto eu construía esses projetos.':'Esto trata de construir y mantener software. Ninguno de estos hábitos nació de una metodología: cada uno surgió de algo que salió mal mientras construía estos proyectos.','Comecei pedindo alterações no chat e conferindo o resultado na tela. Funcionou enquanto os projetos eram pequenos.':'Empecé pidiendo cambios en el chat y comprobando el resultado en pantalla. Funcionó mientras los proyectos eran pequeños.','Testar rodando':'Probar ejecutando','Escopo pequeno por vez':'Alcance pequeño cada vez','Revisão de escopo estreito':'Revisión de alcance reducido','Contexto escrito':'Contexto escrito','Travas para o que é irreversível':'Controles para acciones irreversibles','A aprovação é minha':'La aprobación es mía','O que eu leio, altero e reviso no dia a dia dos projetos.':'Lo que leo, cambio y reviso cada día en los proyectos.','O que eu uso para verificar comportamento antes de dizer que está pronto.':'Lo que uso para verificar el comportamiento antes de considerarlo listo.','Em uso real, com apoio de documentação. Ainda consolidando.':'En uso real, con apoyo de documentación. Todavía consolidando.',"REGIÃO":"REGIÓN","Regiões da captura":"Regiones de la captura","Busca":"Búsqueda","Filtros":"Filtros","Ficha da peça":"Ficha de la pieza","Caixa":"Caja","Alocação":"Asignación","Parcelas":"Cuotas","Saldo":"Saldo","Atrasos":"Atrasos","Quitação":"Liquidación","Um único campo de busca aceita peça, código, marca ou modelo.":"Un único campo de búsqueda acepta pieza, código, marca o modelo.","Categoria, marca e ordenação, mais três chaves: somente disponíveis, instalação disponível e ofertas.":"Categoría, marca y orden, más tres interruptores: solo disponibles, instalación disponible y ofertas.","Cada peça declara marca, código e em quais modelos serve. O que está sem estoque aparece como indisponível, sem botão de adicionar.":"Cada pieza declara marca, código y en qué modelos sirve. Lo que está sin stock aparece como no disponible, sin botón de añadir.","Recebido, falta receber, vencido e previsto após taxas — quatro números derivados do mesmo conjunto de parcelas.":"Recibido, pendiente, vencido y previsto tras comisiones: cuatro cifras derivadas del mismo conjunto de cuotas.","A mesma soma em uma barra: recebido, a vencer e vencido, com o valor de cada faixa ao lado.":"La misma suma en una barra: recibido, por vencer y vencido, con el valor de cada franja al lado.","Cada parcela carrega caso, cliente, vencimento, valor, quanto já entrou e o status — inclusive paga em parte.":"Cada cuota lleva caso, cliente, vencimiento, importe, cuánto ha entrado y el estado, incluido pagada en parte.","Saldo em aberto, quanto já foi pago e a curva até zero, no mesmo bloco.":"Saldo pendiente, cuánto se ha pagado y la curva hasta cero, en el mismo bloque.","O que está em atraso vem separado do resto, com a próxima parcela do plano logo abaixo.":"Lo que está en mora se separa del resto, con la próxima cuota del plan justo debajo.","A data de quitação vem da agenda contratual: saldo depois de cada parcela registrada, não projeção de antecipação.":"La fecha de liquidación viene del calendario contractual: saldo tras cada cuota registrada, no una proyección de pago anticipado.","Captura da aplicação · nome e identidade da loja substituídos":"Captura de la aplicación · nombre e identidad de la tienda sustituidos","Captura do beta fechado · dados fictícios, declarados na própria tela":"Captura del beta cerrado · datos ficticios, declarados en la propia pantalla","Captura da aplicação · carteira sintética gerada pelos testes":"Captura de la aplicación · cartera sintética generada por las pruebas","Sem estoque":"Sin stock","Cada peça declara marca, código e em quais modelos serve.":"Cada pieza declara marca, código y en qué modelos sirve.","O que está sem estoque continua visível no catálogo, marcado como indisponível e sem botão de adicionar.":"Lo que está sin stock sigue visible en el catálogo, marcado como no disponible y sin botón de añadir.","Demonstração":"Demostración","A própria tela declara que os dados são fictícios e que nada é gravado.":"La propia pantalla declara que los datos son ficticios y que nada se guarda.","Cada parcela aparece com o caso, o cliente, o vencimento e há quantos dias está vencida.":"Cada cuota aparece con el caso, el cliente, el vencimiento y cuántos días lleva vencida.","O progresso é medido sobre o plano, e a data de quitação vem da agenda contratual.":"El progreso se mide sobre el plan, y la fecha de liquidación viene del calendario contractual."
     }
   };
+
+  function tr(texto) {
+    if (idioma === 'pt') return texto;
+    var mapa = traducoes[idioma];
+    return (mapa && mapa[texto]) || texto;
+  }
 
   function aplicarIdioma() {
     if (idioma === 'pt') return;
@@ -538,10 +544,9 @@
 
   /* deslocamento local do hero; não altera o scroll da página */
   var hero = document.querySelector('.hero');
-  var heroStage = document.querySelector('.hero-stage');
   var heroMain = document.querySelector('.hero-main');
   var heroVisivel = true;
-  if (!reduzido && observadorDisponivel && hero && heroStage && heroMain) {
+  if (!reduzido && observadorDisponivel && hero && heroMain) {
     new IntersectionObserver(function (entradas) {
       heroVisivel = entradas[0].isIntersecting;
     }, { threshold: 0 }).observe(hero);
@@ -551,9 +556,6 @@
       if (!heroVisivel) return;
       var caixa = hero.getBoundingClientRect();
       var progresso = Math.max(0, Math.min(1, -caixa.top / Math.max(1, caixa.height)));
-      var maximoY = window.innerWidth <= 600 ? 18 : 34;
-      heroStage.style.setProperty('--stage-y', (progresso * maximoY).toFixed(1) + 'px');
-      heroStage.style.setProperty('--stage-z', (-progresso * 90).toFixed(1) + 'px');
       heroMain.style.setProperty('--hero-copy-y', (progresso * 18).toFixed(1) + 'px');
     }
     window.addEventListener('scroll', function () {
@@ -620,161 +622,74 @@
     canvasFrame = requestAnimationFrame(desenharCanvas);
   }
 
-  /* miniaplicações: troca direta de estado, sem contagem simulada. */
-  var controladoresDemo = [];
-  function criarDemo(palco) {
-    var tipo = palco.getAttribute('data-demo');
-    var estado = palco.querySelector('[data-demo-state]');
-    var live = palco.querySelector('[data-demo-live]');
-    var escalaTempo = window.innerWidth <= 600 ? .8 : 1;
-    var tempos = [250, 650, 1000, 2200, 2500, 3500, 4400].map(function (tempo) {
-      return tempo * escalaTempo;
-    });
-    var timers = [], decorrido = 0, inicio = 0, ativo = false, pausado = false, emVista = false, autoplay = false, frameValores = 0;
-    var inicial = tipo === 'legal' ?
-      { remaining:'5.000,00', received:'5.000,00', 'received-short':'5.000', 'remaining-short':'5.000' } :
-      { balance:'12.000,00', paid:'8.000,00', progress:'40' };
-    var final = tipo === 'legal' ?
-      { remaining:'3.500,00', received:'6.500,00', 'received-short':'6.500', 'remaining-short':'3.500' } :
-      { balance:'11.000,00', paid:'9.000,00', progress:'45' };
-    var operando = tipo === 'legal' ? 'Aplicando recebimento demonstrativo' : 'Registrando pagamento demonstrativo';
-    var concluido = tipo === 'legal' ? 'Recebimento demonstrativo registrado' : 'Pagamento demonstrativo registrado';
-    var textoCiclo = idioma === 'en' ? 'Automatic demonstration loop.' : idioma === 'es' ? 'Demostración automática en ciclo.' : 'Demonstração automática em ciclo.';
-    function valores(dados) {
-      Object.keys(dados).forEach(function (chave) {
-        var alvo = palco.querySelector('[data-demo-value="' + chave + '"]');
-        if (alvo) alvo.textContent = dados[chave];
-      });
-    }
-    function numeroBr(valor) { return Number(String(valor).replace(/\./g, '').replace(',', '.')); }
-    function formatarValor(chave, valor) {
-      if (chave === 'progress') return String(Math.round(valor));
-      if (chave.indexOf('short') >= 0) return String(Math.round(valor)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
-      return valor.toLocaleString('pt-BR', { minimumFractionDigits:2, maximumFractionDigits:2 });
-    }
-    function animarValores() {
-      if (frameValores) cancelAnimationFrame(frameValores);
-      var inicioAnimacao = performance.now();
-      var duracao = 1120;
-      function desenhar(agora) {
-        var progresso = Math.min(1, (agora - inicioAnimacao) / duracao);
-        var suave = 1 - Math.pow(1 - progresso, 3);
-        var quadro = {};
-        Object.keys(final).forEach(function (chave) {
-          var de = numeroBr(inicial[chave]);
-          var para = numeroBr(final[chave]);
-          quadro[chave] = formatarValor(chave, de + (para - de) * suave);
-        });
-        valores(quadro);
-        if (progresso < 1) frameValores = requestAnimationFrame(desenhar);
-        else { frameValores = 0; valores(final); }
-      }
-      frameValores = requestAnimationFrame(desenhar);
-    }
-    function limparTimers() { timers.forEach(clearTimeout); timers = []; if (frameValores) { cancelAnimationFrame(frameValores); frameValores = 0; } }
-    function iniciarVisual() {
-      if (!reduzido) {
-        palco.classList.add('is-live');
-      }
-    }
-    function pararVisual() {
-      palco.classList.remove('is-live');
-    }
-    function resetar() {
-      limparTimers(); decorrido = 0; ativo = false; pausado = false; valores(inicial);
-      palco.classList.remove('is-focus','is-operating','is-final','is-toast');
-      estado.textContent = textoCiclo;
-      live.textContent = '';
-    }
-    function passo(indice) {
-      if (indice === 0) palco.classList.add('is-focus');
-      if (indice === 1) { palco.classList.add('is-operating'); estado.textContent = operando; }
-      if (indice === 2) animarValores();
-      if (indice === 3) palco.classList.add('is-final');
-      if (indice === 4) { palco.classList.add('is-toast'); live.textContent = concluido; }
-      if (indice === 5) palco.classList.remove('is-focus','is-operating');
-      if (indice === 6) {
-        palco.classList.remove('is-toast');
-        estado.textContent = textoCiclo;
-        ativo = false;
-        if (emVista) timers.push(setTimeout(executar, 1400));
-      }
-    }
-    function agendar() {
-      limparTimers(); inicio = performance.now();
-      tempos.forEach(function (tempo, indice) {
-        if (tempo <= decorrido) return;
-        timers.push(setTimeout(function () { passo(indice); }, tempo - decorrido));
-      });
-    }
-    function executar() {
-      resetar();
-      if (reduzido) {
-        valores(final); palco.classList.add('is-final','is-toast');
-        estado.textContent = 'Demonstração concluída.'; live.textContent = concluido; return;
-      }
-      ativo = true; pausado = false; agendar();
-    }
-    function pausar() {
-      if (!ativo || pausado) return;
-      decorrido += performance.now() - inicio; limparTimers();
-      pausado = true;
-    }
-    function retomar() {
-      if (!ativo || !pausado) return;
-      pausado = false;
-      agendar();
-    }
-    resetar();
-    var controlador = { pausar:pausar, retomar:retomar };
-    controladoresDemo.push(controlador);
-    if (!reduzido && observadorDisponivel) {
-      new IntersectionObserver(function (entradas) {
-        var entrada = entradas[0];
-        emVista = entrada.intersectionRatio >= .05;
-        if (emVista) iniciarVisual(); else pararVisual();
-        if (entrada.intersectionRatio >= .35 && !autoplay) { autoplay = true; executar(); }
-        else if (!emVista) pausar();
-        else retomar();
-      }, { threshold:[0,.05,.35] }).observe(palco);
-    }
-  }
-  Array.prototype.forEach.call(document.querySelectorAll('[data-demo]'), criarDemo);
+  /* prancha: abas de região sobre a captura real. Sem autoplay. */
+  function criarPrancha(prancha) {
+    var img = prancha.querySelector('.plate-img');
+    var caixaAbas = prancha.querySelector('[data-plate-tabs]');
+    var eyebrow = prancha.querySelector('[data-plate-eyebrow]');
+    var texto = prancha.querySelector('[data-plate-text]');
+    if (!img || !caixaAbas || !eyebrow || !texto) return;
+    var regioes;
+    try { regioes = JSON.parse(prancha.getAttribute('data-plate-regions')); }
+    catch (erro) { return; }
+    if (!regioes || regioes.length < 2) return;
 
-  /* carrossel automático do projeto de motopeças: troca de telas sem controle extra. */
-  function criarCarousel(carrossel) {
-    var imagens = Array.prototype.slice.call(carrossel.querySelectorAll('.project-carousel-image'));
-    if (imagens.length < 2) return;
-    var indice = 0;
-    var emVista = false;
-    var timer = 0;
-    function trocar() {
-      if (!emVista || reduzido) return;
-      imagens[indice].classList.remove('is-active');
-      indice = (indice + 1) % imagens.length;
-      imagens[indice].classList.add('is-active');
-      timer = window.setTimeout(trocar, 4200);
+    var id = prancha.getAttribute('data-plate-id') || 'prancha';
+    var total = String(regioes.length).padStart(2, '0');
+    var botoes = [];
+    var atual = 0;
+
+    function selecionar(indice, focar) {
+      atual = indice;
+      var r = regioes[indice];
+      prancha.style.setProperty('--fx', r.fx + '%');
+      prancha.style.setProperty('--fy', r.fy + '%');
+      prancha.style.setProperty('--fxm', r.fxm + '%');
+      prancha.style.setProperty('--fym', r.fym + '%');
+      prancha.style.setProperty('--z', r.z);
+      prancha.style.setProperty('--zm', r.zm);
+      eyebrow.textContent = tr('REGIÃO') + ' ' + String(indice + 1).padStart(2, '0') + ' / ' + total + ' · ' + tr(r.rotulo).toUpperCase();
+      texto.textContent = tr(r.legenda);
+      botoes.forEach(function (botao, i) {
+        var ativo = i === indice;
+        botao.setAttribute('aria-selected', ativo ? 'true' : 'false');
+        botao.tabIndex = ativo ? 0 : -1;
+      });
+      if (focar) botoes[indice].focus();
     }
-    function iniciar() {
-      if (timer || reduzido) return;
-      carrossel.classList.add('is-playing');
-      timer = window.setTimeout(trocar, 4200);
-    }
-    function parar() {
-      if (timer) { window.clearTimeout(timer); timer = 0; }
-      carrossel.classList.remove('is-playing');
-    }
-    if (!reduzido && observadorDisponivel) {
-      new IntersectionObserver(function (entradas) {
-        emVista = entradas[0].isIntersecting;
-        if (emVista) iniciar(); else parar();
-      }, { threshold:.25 }).observe(carrossel);
-    }
-  }
-  Array.prototype.forEach.call(document.querySelectorAll('[data-carousel]'), criarCarousel);
-  document.addEventListener('visibilitychange', function () {
-    controladoresDemo.forEach(function (controle) {
-      if (document.hidden) controle.pausar(); else controle.retomar();
+
+    regioes.forEach(function (r, i) {
+      var botao = document.createElement('button');
+      botao.type = 'button';
+      botao.className = 'plate-tab';
+      botao.id = id + '-aba-' + i;
+      botao.setAttribute('role', 'tab');
+      botao.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
+      botao.tabIndex = i === 0 ? 0 : -1;
+      botao.textContent = tr(r.rotulo);
+      botao.addEventListener('click', function () { selecionar(i, false); });
+      botao.addEventListener('keydown', function (evento) {
+        var passo = evento.key === 'ArrowRight' ? 1 : evento.key === 'ArrowLeft' ? -1 : 0;
+        if (passo) { evento.preventDefault(); selecionar((atual + passo + regioes.length) % regioes.length, true); }
+        else if (evento.key === 'Home') { evento.preventDefault(); selecionar(0, true); }
+        else if (evento.key === 'End') { evento.preventDefault(); selecionar(regioes.length - 1, true); }
+      });
+      caixaAbas.appendChild(botao);
+      botoes.push(botao);
     });
-  });
+
+    caixaAbas.setAttribute('role', 'tablist');
+    caixaAbas.setAttribute('aria-label', tr('Regiões da captura'));
+    caixaAbas.hidden = false;
+    var painel = prancha.querySelector('.plate-frame');
+    if (painel) {
+      painel.setAttribute('role', 'tabpanel');
+      painel.setAttribute('aria-live', 'polite');
+      painel.id = id + '-painel';
+      botoes.forEach(function (botao) { botao.setAttribute('aria-controls', painel.id); });
+    }
+    selecionar(0, false);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-plate]'), criarPrancha);
+
 })();
