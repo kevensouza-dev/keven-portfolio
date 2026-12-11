@@ -623,6 +623,10 @@
   }
 
   /* prancha: abas de região sobre a captura real. Sem autoplay. */
+  /* so em aparelho com mouse de verdade: no toque, pointerenter dispara junto
+     com o toque e roubaria o clique. */
+  var ponteiroFino = window.matchMedia('(hover: hover) and (pointer: fine)');
+
   function criarPrancha(prancha) {
     var img = prancha.querySelector('.plate-img');
     var caixaAbas = prancha.querySelector('[data-plate-tabs]');
@@ -638,6 +642,7 @@
     var total = String(regioes.length).padStart(2, '0');
     var botoes = [];
     var atual = 0;
+    var relogioHover = 0;
 
     function selecionar(indice, focar) {
       atual = indice;
@@ -667,7 +672,18 @@
       botao.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
       botao.tabIndex = i === 0 ? 0 : -1;
       botao.textContent = tr(r.rotulo);
-      botao.addEventListener('click', function () { selecionar(i, false); });
+      botao.addEventListener('click', function () {
+        clearTimeout(relogioHover);
+        selecionar(i, false);
+      });
+      /* o mouse tambem troca a regiao: o pequeno atraso evita trocar tudo
+         quando o cursor so atravessa a fila de abas a caminho de outro ponto. */
+      botao.addEventListener('pointerenter', function (evento) {
+        if (evento.pointerType !== 'mouse' || !ponteiroFino.matches) return;
+        clearTimeout(relogioHover);
+        relogioHover = setTimeout(function () { selecionar(i, false); }, 90);
+      });
+      botao.addEventListener('pointerleave', function () { clearTimeout(relogioHover); });
       botao.addEventListener('keydown', function (evento) {
         var passo = evento.key === 'ArrowRight' ? 1 : evento.key === 'ArrowLeft' ? -1 : 0;
         if (passo) { evento.preventDefault(); selecionar((atual + passo + regioes.length) % regioes.length, true); }
