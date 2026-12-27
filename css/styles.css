@@ -1217,6 +1217,399 @@ html.troca::view-transition-new(root) {
     transform: scale(0.3);
   }
 }
+/* bonecos: braços, fala e um gesto por cena; o movimento contínuo só existe com .vivo */
+.mb,
+.mc {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.mb {
+  stroke-linecap: butt;
+  stroke: var(--ca);
+  stroke-width: 19;
+}
+.mc {
+  stroke: var(--mu);
+  stroke-width: 13;
+}
+.me {
+  stroke: var(--ke);
+}
+.fl {
+  fill: #1f1714;
+  opacity: 0;
+}
+.fb {
+  stroke: #fff;
+  stroke-width: 2;
+}
+.olho {
+  translate: var(--ox, 0) var(--oy, 0);
+  transition: translate 0.2s ease-out;
+}
+.des .bcab,
+.des .br {
+  transform-box: view-box;
+  transform-origin: 0 26px;
+}
+.des .br {
+  transform-origin: 36px 58px;
+}
+.des .esq {
+  transform-origin: -36px 58px;
+}
+.des .co {
+  transform-origin: 50% 100%;
+}
+.vivo .on .co {
+  animation: respira 3.4s ease-in-out infinite;
+}
+.vivo .on .olho {
+  animation: piscada 4.6s infinite;
+}
+.vivo .on .e2 .olho {
+  animation-delay: -1.7s;
+}
+.vivo .on .e3 .olho {
+  animation-delay: -3.1s;
+}
+.vivo .on .bcab {
+  animation: cabeca 5.2s ease-in-out infinite;
+}
+.vivo .on .e2 .bcab {
+  animation-delay: -1.8s;
+}
+.vivo .on .e3 .bcab {
+  animation-delay: -3.4s;
+}
+.vivo .on .fala .boca {
+  animation: cala 5.2s 1.6s infinite;
+}
+.vivo .on .fl {
+  animation: fala 5.2s 1.6s infinite;
+}
+.vivo .on .gesto {
+  animation: gesto 5.2s 1.6s ease-in-out infinite;
+}
+.vivo .on .esq {
+  animation-name: gestoe;
+}
+.vivo .on .toque {
+  animation: toque 5.2s 1.2s ease-in-out infinite;
+}
+.vivo .on .kn2 {
+  animation:
+    liga1 0.3s 0.8s var(--sai) both,
+    chave 5.2s 1.2s infinite;
+}
+.vivo .on .segura {
+  animation: segura 5.2s 2.2s ease-in-out infinite;
+}
+.vivo .on .lupa {
+  animation:
+    varre 1.1s 0.85s var(--sai) both,
+    procura 5.2s 2.2s ease-in-out infinite;
+}
+.vivo .on .mostra {
+  animation: mostra 5.2s 2.2s ease-in-out infinite;
+}
+.vivo .on .aceno {
+  animation: aceno 5.2s 2.4s ease-in-out infinite;
+}
+.vivo .on .lap {
+  animation:
+    chega 0.4s 0.85s both,
+    risca 2.6s 1.3s ease-in-out infinite;
+}
+.vivo .on .risca {
+  animation: risca 2.6s 1.3s ease-in-out infinite;
+}
+.vivo .on .toca {
+  animation:
+    chega 0.55s 0.85s var(--sai) both,
+    chama 5.2s 1.4s infinite;
+}
+.vivo .on .f1 {
+  animation: pulso 5.2s 0.75s infinite;
+}
+.vivo .on .f2 {
+  animation: pulso 5.2s 1.45s infinite;
+}
+.vivo .on .f3 {
+  animation: pulso 5.2s 1.95s infinite;
+}
+.vivo .on .led {
+  animation: led 2.6s calc(1.7s + var(--i) * 0.22s) infinite;
+}
+.vivo .on .env {
+  animation: envia 5.2s 1.2s infinite;
+}
+@keyframes respira {
+  50% {
+    transform: scaleY(1.035);
+  }
+}
+@keyframes piscada {
+  0%,
+  94%,
+  100% {
+    scale: 1;
+  }
+  97% {
+    scale: 1 0.1;
+  }
+}
+@keyframes cabeca {
+  0%,
+  100% {
+    transform: none;
+  }
+  20% {
+    transform: translateY(-1.5px) rotate(4deg);
+  }
+  45% {
+    transform: rotate(1deg);
+  }
+  70% {
+    transform: translateY(-1.5px) rotate(-4deg);
+  }
+}
+@keyframes cala {
+  0%,
+  46%,
+  100% {
+    opacity: 1;
+  }
+  4%,
+  42% {
+    opacity: 0;
+  }
+}
+@keyframes fala {
+  0%,
+  46%,
+  100% {
+    opacity: 0;
+    transform: scaleY(0.3);
+  }
+  4%,
+  16%,
+  28%,
+  40% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+  10%,
+  22%,
+  34% {
+    opacity: 1;
+    transform: scaleY(0.35);
+  }
+}
+@keyframes gesto {
+  0%,
+  50%,
+  100% {
+    transform: none;
+  }
+  10%,
+  30% {
+    transform: rotate(-16deg);
+  }
+  20%,
+  40% {
+    transform: rotate(9deg);
+  }
+}
+@keyframes gestoe {
+  0%,
+  50%,
+  100% {
+    transform: none;
+  }
+  10%,
+  30% {
+    transform: rotate(16deg);
+  }
+  20%,
+  40% {
+    transform: rotate(-9deg);
+  }
+}
+@keyframes toque {
+  0%,
+  8%,
+  24%,
+  100% {
+    transform: none;
+  }
+  4%,
+  20% {
+    transform: translateY(-9px) rotate(-3deg);
+  }
+  14% {
+    transform: translateY(4px);
+  }
+}
+@keyframes chave {
+  0%,
+  3%,
+  22%,
+  100% {
+    transform: none;
+  }
+  6%,
+  18% {
+    transform: translateX(-14px);
+  }
+}
+@keyframes segura {
+  0%,
+  100% {
+    transform: none;
+  }
+  30% {
+    transform: rotate(-6deg);
+  }
+  70% {
+    transform: rotate(6deg);
+  }
+}
+@keyframes procura {
+  0%,
+  100% {
+    transform: none;
+  }
+  30% {
+    transform: translate(-11px, 2px);
+  }
+  70% {
+    transform: translate(8px, 2px);
+  }
+}
+@keyframes mostra {
+  0%,
+  45%,
+  100% {
+    transform: none;
+  }
+  12%,
+  34% {
+    transform: rotate(14deg);
+  }
+  23% {
+    transform: rotate(6deg);
+  }
+}
+@keyframes aceno {
+  0%,
+  50%,
+  100% {
+    transform: none;
+  }
+  10%,
+  30% {
+    transform: translateY(-5px) rotate(-11deg);
+  }
+  20%,
+  40% {
+    transform: translateY(-5px) rotate(11deg);
+  }
+}
+@keyframes risca {
+  0%,
+  60%,
+  100% {
+    transform: none;
+  }
+  10%,
+  30%,
+  50% {
+    transform: translate(-7px, -4px);
+  }
+  20%,
+  40% {
+    transform: translate(-3px, 1px);
+  }
+}
+@keyframes chama {
+  0%,
+  20%,
+  100% {
+    transform: none;
+  }
+  4%,
+  12% {
+    transform: rotate(-4deg);
+  }
+  8%,
+  16% {
+    transform: rotate(4deg);
+  }
+}
+@keyframes pulso {
+  0% {
+    stroke-dashoffset: 22;
+    opacity: 1;
+  }
+  12% {
+    stroke-dashoffset: -100;
+    opacity: 1;
+  }
+  12.1%,
+  100% {
+    stroke-dashoffset: -100;
+    opacity: 0;
+  }
+}
+@keyframes led {
+  0%,
+  30%,
+  100% {
+    opacity: 1;
+  }
+  15% {
+    opacity: 0.2;
+  }
+}
+@keyframes envia {
+  0%,
+  8%,
+  24%,
+  100% {
+    transform: none;
+  }
+  4%,
+  20% {
+    transform: scale(0.93);
+  }
+}
+.ei .pac {
+  flex: 0 0 48px;
+  height: 48px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--tx);
+  box-shadow: inset 0 0 0 1.5px currentColor;
+}
+.pac svg {
+  width: 18px;
+  fill: currentColor;
+}
+@media (max-width: 340px) {
+  .tg {
+    position: relative;
+  }
+  .ei .pac {
+    position: absolute;
+    top: 14px;
+    right: 24px;
+    width: 48px;
+  }
+}
 .q5 {
   position: relative;
 }

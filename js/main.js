@@ -317,6 +317,8 @@ const TR = {
     'Ativar modo escuro': ['Switch to dark mode', 'Activar modo oscuro'],
     'Reproduzir vídeo': ['Play video', 'Reproducir video'],
     'Pausar vídeo': ['Pause video', 'Pausar video'],
+    'Pausar animação': ['Pause animation', 'Pausar animación'],
+    'Reproduzir animação': ['Play animation', 'Reproducir animación'],
     'Copiar e-mail': ['Copy email', 'Copiar correo'],
     'E-mail copiado': ['Email copied', 'Correo copiado'],
     'Selecionado, é só copiar': ['Selected, just copy it', 'Seleccionado, solo falta copiar'],
@@ -473,7 +475,7 @@ let atual = -1;
 const tr = $('.tra'),
   pf0 = $('.pal0'),
   fs = $$('.fs li'),
-  eb = $$('.ei button'),
+  eb = $$('.ei button[data-n]'),
   PE = [1, 0.8, 0.8, 1.3, 1.1, 1.1],
   SO = PE.reduce((a, b) => a + b),
   IN = PE.map((_, i) => PE.slice(0, i).reduce((a, b) => a + b, 0) / SO),
@@ -523,6 +525,40 @@ eb.forEach(
         top: scrollY + tr.getBoundingClientRect().top - 68 + (tr.offsetHeight - pf0.offsetHeight) * (IN[PR[i]] + (0.2 * PE[PR[i]]) / SO),
       })),
 );
+/* bonecos: ganham vida só com a trajetória na tela; o botão pausa e o olhar segue o mouse */
+const pac = $('.pac');
+let quieto = false,
+  naTela = false;
+const anima = () => {
+  pf0.classList.toggle('vivo', naTela && !quieto && !solto.matches);
+  pac.setAttribute('aria-label', t(quieto ? 'Reproduzir animação' : 'Pausar animação'));
+  pac.querySelector('path').setAttribute('d', quieto ? 'M7 4l13 8-13 8z' : 'M6 4h4v16H6zM14 4h4v16h-4z');
+};
+pac.onclick = () => {
+  quieto = !quieto;
+  anima();
+};
+new IntersectionObserver((e) => {
+  naTela = e[0].isIntersecting;
+  anima();
+}).observe(pf0);
+solto.addEventListener('change', anima);
+let olhar = 0;
+pf0.addEventListener('pointermove', (e) => {
+  if (e.pointerType !== 'mouse' || olhar || !pf0.classList.contains('vivo')) return;
+  olhar = requestAnimationFrame(() => {
+    olhar = 0;
+    const r = $('.fs .on .ce').getBoundingClientRect();
+    pf0.style.setProperty('--ox', lim((e.clientX - r.left) / r.width) * 5 - 2.5 + 'px');
+    pf0.style.setProperty('--oy', lim((e.clientY - r.top) / r.height) * 5 - 3.5 + 'px');
+  });
+});
+pf0.addEventListener('pointerleave', () => {
+  cancelAnimationFrame(olhar);
+  olhar = 0;
+  pf0.style.removeProperty('--ox');
+  pf0.style.removeProperty('--oy');
+});
 function pinta() {
   tempo();
   const r = de.getBoundingClientRect(),
@@ -973,6 +1009,7 @@ function fala(l) {
   rotulo();
   rotf();
   ic();
+  anima();
   pronto = 0;
   regra();
   pronto = 1;
