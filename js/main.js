@@ -56,19 +56,19 @@ const TR = {
     'Fases da trajetória': ['Stages of the journey', 'Etapas de la trayectoria'],
     'Fev/2014 a Set/2019': ['Feb 2014 to Sep 2019', 'feb 2014 a sep 2019'],
     'De operador a analista': ['From operator to analyst', 'De operador a analista'],
-    'Analista de Controldesk na System Interact e na Liderança Cobranças': [
-      'Controldesk Analyst at System Interact and Liderança Cobranças',
-      'Analista de Controldesk en System Interact y Liderança Cobranças',
+    'Flex, System Interact e Liderança Cobranças': [
+      'Flex, System Interact and Liderança Cobranças',
+      'Flex, System Interact y Liderança Cobranças',
     ],
-    'Configurei discador, atendimento automático e CRM. Também treinei quem ia usar.': [
-      'I set up dialers, automated phone menus and CRM. I also trained the people who would use them.',
-      'Configuré marcadores, atención automática y CRM. También capacité a quienes los iban a usar.',
+    'Comecei como operador e passei a configurar discador, atendimento automático e CRM. Em 2018, fiz intercâmbio em Dublin.': [
+      'I started as an operator and moved on to setting up dialers, automated phone menus and CRM. In 2018, I studied abroad in Dublin.',
+      'Empecé como operador y pasé a configurar marcadores, atención automática y CRM. En 2018, hice un intercambio en Dublín.',
     ],
     'Set/2019 a Set/2020': ['Sep 2019 to Sep 2020', 'sep 2019 a sep 2020'],
     'Achar onde quebrou': ['Finding what broke', 'Encontrar dónde falló'],
-    'Analista de Controldesk Jr. na OLOS Tecnologia': [
-      'Junior Controldesk Analyst at OLOS Tecnologia',
-      'Analista de Controldesk Jr. en OLOS Tecnologia',
+    'Analista de Control Desk Jr. na OLOS Tecnologia': [
+      'Junior Control Desk Analyst at OLOS Tecnologia',
+      'Analista de Control Desk Jr. en OLOS Tecnologia',
     ],
     'Eu investigava o problema, ajustava a configuração e conferia o resultado nos números. Com um bug, começo igual: acho a causa antes de mexer.':
       [
@@ -274,10 +274,10 @@ const TR = {
         'Python, JavaScript, ffmpeg y la API REST de YouTube, con apoyo de IA. Lo uso a diario, y puedo revisar cada video antes de programarlo. En la pantalla, los canales y números son inventados.',
       ],
     'Onde tudo começou': ['Where it all started', 'Donde todo empezó'],
-    'O Painel de Dívidas foi meu primeiro projeto. Mostra quanto falta e em que mês a dívida acaba, com HTML, CSS e JavaScript puros. As regras de dinheiro dele abriram caminho para o Painel Jurídico.':
+    'O Painel de Dívidas foi meu primeiro projeto. Mostra quanto falta e em que mês a dívida acaba, com HTML, CSS e JavaScript puros. As regras de dinheiro dele abriram caminho para o Painel Jurídico. Fiz com apoio de IA, e ele é uma demonstração: os dados ficam no navegador.':
       [
-        'Painel de Dívidas, a debt tracker, was my first project. It shows how much is left and the month the debt ends, in plain HTML, CSS and JavaScript. Its money rules paved the way for Painel Jurídico.',
-        'Painel de Dívidas, un panel de deudas, fue mi primer proyecto. Muestra cuánto falta y en qué mes termina la deuda, con HTML, CSS y JavaScript puros. Sus reglas de dinero abrieron camino a Painel Jurídico.',
+        'Painel de Dívidas, a debt tracker, was my first project. It shows how much is left and the month the debt ends, in plain HTML, CSS and JavaScript. Its money rules paved the way for Painel Jurídico. I built it with AI support, and it is a demo: the data stays in the browser.',
+        'Painel de Dívidas, un panel de deudas, fue mi primer proyecto. Muestra cuánto falta y en qué mes termina la deuda, con HTML, CSS y JavaScript puros. Sus reglas de dinero abrieron camino a Painel Jurídico. Lo hice con apoyo de IA, y es una demostración: los datos quedan en el navegador.',
       ],
     'Painel de Dívidas, com saldo em aberto e próximas parcelas.': [
       'Painel de Dívidas, with outstanding balance and upcoming installments.',
