@@ -1,711 +1,1017 @@
-/* Keven Souza — V4 Sistemas em Camadas. Sem JS, todo conteúdo permanece visível. */
-(function () {
-  'use strict';
-
-  var raiz = document.documentElement;
-  var idioma = new URLSearchParams(window.location.search).get('lang') || 'pt';
-  if (idioma !== 'en' && idioma !== 'es') idioma = 'pt';
-
-  var traducoes = {
-    en: {
-      'Ir para o conteúdo':'Skip to content','Menu':'Menu','Evolução':'Journey','Projetos':'Projects','Método':'Method','Stack':'Stack','Experiência':'Experience','Contato':'Contact','Idioma':'Language','Português, idioma atual':'Portuguese, current language','Desenvolvimento Web em formação':'Web Development in progress','Testes':'Testing','Ver projetos':'View projects','Baixar currículo':'Download resume','Ficha profissional':'Professional profile','Local':'Location','Formação':'Education','Foco':'Focus','Idiomas':'Languages','São Paulo, SP':'São Paulo, Brazil','ADS · 4º semestre':'Systems Analysis and Development · 4th semester','Front-end · Web · Aplicações':'Front-end · Web · Applications','Português nativo · Inglês intermediário':'Native Portuguese · Intermediate English','atuação em tecnologia e sistemas':'experience in technology and systems','4º semestre':'4th semester','3 projetos próprios':'3 personal projects','em desenvolvimento':'in development','Minha evolução':'My journey','O primeiro laboratório':'The first lab','O salto técnico':'The technical leap','O problema deixou de ser gerar código':'The problem stopped being writing code','O percurso, em ordem':'The path, in order','Como eu desenvolvo':'How I build','A base que eu consulto':'The knowledge base I consult','Uso atual':'Current use','Qualidade':'Quality','Explorando nos projetos':'Exploring in projects','Experiência e formação':'Experience and education','Vamos conversar?':'Let’s talk','Site estático em HTML, CSS e JavaScript.':'Static HTML, CSS and JavaScript site.','Financeiro':'Finance','Buscar':'Search','Visão geral de recebimentos fictícios.':'Overview of illustrative receivables.','Falta receber':'Outstanding','Recebido':'Received','Combinado':'Agreed','Panorama':'Overview','Progresso':'Progress','Prioridade':'Priority','DADOS DEMONSTRATIVOS':'ILLUSTRATIVE DATA','DADOS DE EXEMPLO':'EXAMPLE DATA','Início':'Home','Reproduzir demonstração':'Replay demonstration','Pronto para reproduzir a operação demonstrativa.':'Ready to replay the illustrative operation.','Demonstração concluída.':'Demonstration complete.','Beta fechado · dados fictícios':'Closed beta · fictional data','Projeto privado em evolução · dados demonstrativos':'Private project in progress · illustrative data','JavaScript: prática de programação':'JavaScript: programming practice','em andamento, conteúdo em inglês':'in progress, content in English','Lógica de Programação e JavaScript':'Programming Logic and JavaScript','Nativo':'Native','Intermediário':'Intermediate','E-mail':'Email','Currículo':'Resume','Baixar em PDF':'Download PDF','Ver case técnico':'View technical case','Dez/2021 a Set/2026':'Dec 2021 to Sep 2026','Out/2020 a Nov/2021':'Oct 2020 to Nov 2021','Set/2019 a Set/2020':'Sep 2019 to Sep 2020','Fev/2014 a Set/2019':'Feb 2014 to Sep 2019','Customer Success Specialist':'Customer Success Specialist','Analista Pleno de Customer Experience':'Mid-level Customer Experience Analyst','Analista de Controldesk Jr.':'Junior Controldesk Analyst','Analista de Controldesk':'Controldesk Analyst','· Soluções Técnicas e Pré-vendas · Olos Tecnologia':'· Technical Solutions and Pre-sales · Olos Tecnologia','Pré-vendas técnicas, análise de requisitos e desenho de soluções':'Technical pre-sales, requirements analysis and solution design','Formação, cursos e idiomas':'Education, courses and languages','Cursos':'Courses','Vivência de seis meses em Dublin, Irlanda, e estudo contínuo de inglês técnico.':'Six months living in Dublin, Ireland, and ongoing study of technical English.','O assunto aqui é construir e manter software. Nada disso veio de metodologia: cada hábito abaixo nasceu de alguma coisa que deu errado enquanto eu construía esses projetos.':'This is about building and maintaining software. None of these habits came from a methodology: each one was born from something that went wrong while I was building these projects.','Comecei pedindo alterações no chat e conferindo o resultado na tela. Funcionou enquanto os projetos eram pequenos.':'I started by asking for changes in chat and checking the result on screen. It worked while the projects were small.','Testar rodando':'Test by running it','Escopo pequeno por vez':'Small scope at a time','Revisão de escopo estreito':'Narrow-scope review','Contexto escrito':'Written context','Travas para o que é irreversível':'Guardrails for irreversible actions','A aprovação é minha':'Approval stays with me','O que eu leio, altero e reviso no dia a dia dos projetos.':'What I read, change and review in the projects every day.','O que eu uso para verificar comportamento antes de dizer que está pronto.':'What I use to verify behaviour before calling it ready.','Em uso real, com apoio de documentação. Ainda consolidando.':'Used in real projects with documentation support. Still consolidating.',"REGIÃO":"REGION","Regiões da captura":"Regions of the screenshot","Busca":"Search","Filtros":"Filters","Ficha da peça":"Part details","Caixa":"Cash","Alocação":"Allocation","Parcelas":"Instalments","Saldo":"Balance","Atrasos":"Overdue","Quitação":"Payoff","Um único campo de busca aceita peça, código, marca ou modelo.":"A single search field accepts part, code, brand or model.","Categoria, marca e ordenação, mais três chaves: somente disponíveis, instalação disponível e ofertas.":"Category, brand and sorting, plus three switches: in stock only, installation available and deals.","Cada peça declara marca, código e em quais modelos serve. O que está sem estoque aparece como indisponível, sem botão de adicionar.":"Each part states brand, code and which models it fits. Out-of-stock items show as unavailable, with no add button.","Recebido, falta receber, vencido e previsto após taxas — quatro números derivados do mesmo conjunto de parcelas.":"Received, outstanding, overdue and expected after fees — four figures derived from the same set of instalments.","A mesma soma em uma barra: recebido, a vencer e vencido, com o valor de cada faixa ao lado.":"The same total as one bar: received, upcoming and overdue, with each band’s value beside it.","Cada parcela carrega caso, cliente, vencimento, valor, quanto já entrou e o status — inclusive paga em parte.":"Each instalment carries case, client, due date, amount, how much has come in and the status — including partly paid.","Saldo em aberto, quanto já foi pago e a curva até zero, no mesmo bloco.":"Outstanding balance, how much has been paid and the curve to zero, in one block.","O que está em atraso vem separado do resto, com a próxima parcela do plano logo abaixo.":"What is overdue is kept apart from the rest, with the plan’s next instalment right below.","A data de quitação vem da agenda contratual: saldo depois de cada parcela registrada, não projeção de antecipação.":"The payoff date comes from the contractual schedule: balance after each recorded instalment, not an early-payoff projection.","Captura da aplicação · nome e identidade da loja substituídos":"Screenshot of the application · store name and identity replaced","Captura do beta fechado · dados fictícios, declarados na própria tela":"Screenshot of the closed beta · fictional data, declared on screen","Captura da aplicação · carteira sintética gerada pelos testes":"Screenshot of the application · synthetic portfolio generated by the tests","Sem estoque":"Out of stock","Cada peça declara marca, código e em quais modelos serve.":"Each part states brand, code and which models it fits.","O que está sem estoque continua visível no catálogo, marcado como indisponível e sem botão de adicionar.":"Out-of-stock parts stay visible in the catalogue, marked unavailable and with no add button.","Demonstração":"Demonstration","A própria tela declara que os dados são fictícios e que nada é gravado.":"The screen itself states that the data is fictional and that nothing is saved.","Cada parcela aparece com o caso, o cliente, o vencimento e há quantos dias está vencida.":"Each instalment shows the case, the client, the due date and how many days it is overdue.","O progresso é medido sobre o plano, e a data de quitação vem da agenda contratual.":"Progress is measured against the plan, and the payoff date comes from the contractual schedule.","Posição":"Position","Prazos":"Deadlines","Em atraso":"Overdue","Quanto já entrou e quanto falta, com o total repartido entre recebido, a vencer e vencido.":"How much has come in and how much is left, with the total split into received, upcoming and overdue.","Os prazos repartidos em cumpridos, a vencer, vencidos e sem data suficiente, com a contagem de cada faixa.":"Deadlines split into met, upcoming, overdue and lacking a date, with the count for each band.","Cada parcela em atraso aparece com o caso, o cliente e há quantos dias venceu.":"Each overdue instalment shows the case, the client and how many days ago it fell due.","Captura do site público do produto · dados de exemplo":"Screenshot of the product’s public site · example data"
-    },
-    es: {
-      'Ir para o conteúdo':'Ir al contenido','Menu':'Menú','Evolução':'Trayectoria','Projetos':'Proyectos','Método':'Método','Stack':'Stack','Experiência':'Experiencia','Contato':'Contacto','Idioma':'Idioma','Português, idioma atual':'Portugués, idioma actual','Desenvolvimento Web em formação':'Desarrollo Web en formación','Testes':'Pruebas','Ver projetos':'Ver proyectos','Baixar currículo':'Descargar currículum','Ficha profissional':'Perfil profesional','Local':'Ubicación','Formação':'Formación','Foco':'Enfoque','Idiomas':'Idiomas','São Paulo, SP':'São Paulo, Brasil','ADS · 4º semestre':'Análisis y Desarrollo de Sistemas · 4.º semestre','Front-end · Web · Aplicações':'Front-end · Web · Aplicaciones','Português nativo · Inglês intermediário':'Portugués nativo · Inglés intermedio','atuação em tecnologia e sistemas':'experiencia en tecnología y sistemas','4º semestre':'4.º semestre','3 projetos próprios':'3 proyectos propios','em desenvolvimento':'en desarrollo','Minha evolução':'Mi trayectoria','O primeiro laboratório':'El primer laboratorio','O salto técnico':'El salto técnico','O problema deixou de ser gerar código':'El problema dejó de ser escribir código','O percurso, em ordem':'El recorrido, en orden','Como eu desenvolvo':'Cómo desarrollo','A base que eu consulto':'La base que consulto','Uso atual':'Uso actual','Qualidade':'Calidad','Explorando nos projetos':'Explorando en los proyectos','Experiência e formação':'Experiencia y formación','Vamos conversar?':'¿Hablamos?','Site estático em HTML, CSS e JavaScript.':'Sitio estático en HTML, CSS y JavaScript.','Financeiro':'Finanzas','Buscar':'Buscar','Visão geral de recebimentos fictícios.':'Resumen de cobros ficticios.','Falta receber':'Pendiente de recibir','Recebido':'Recibido','Combinado':'Acordado','Panorama':'Resumen','Progresso':'Progreso','Prioridade':'Prioridad','DADOS DEMONSTRATIVOS':'DATOS ILUSTRATIVOS','DADOS DE EXEMPLO':'DATOS DE EJEMPLO','Início':'Inicio','Reproduzir demonstração':'Reproducir demostración','Pronto para reproduzir a operação demonstrativa.':'Listo para reproducir la operación ilustrativa.','Demonstração concluída.':'Demostración completada.','Beta fechado · dados fictícios':'Beta cerrado · datos ficticios','Projeto privado em evolução · dados demonstrativos':'Proyecto privado en evolución · datos ilustrativos','JavaScript: prática de programação':'JavaScript: práctica de programación','em andamento, conteúdo em inglês':'en curso, contenido en inglés','Lógica de Programação e JavaScript':'Lógica de Programación y JavaScript','Nativo':'Nativo','Intermediário':'Intermedio','E-mail':'Correo','Currículo':'Currículum','Baixar em PDF':'Descargar PDF','Ver case técnico':'Ver caso técnico','Dez/2021 a Set/2026':'Dic 2021 a Sep 2026','Out/2020 a Nov/2021':'Oct 2020 a Nov 2021','Set/2019 a Set/2020':'Sep 2019 a Sep 2020','Fev/2014 a Set/2019':'Feb 2014 a Sep 2019','Customer Success Specialist':'Especialista de Customer Success','Analista Pleno de Customer Experience':'Analista de Customer Experience','Analista de Controldesk Jr.':'Analista Jr. de Controldesk','Analista de Controldesk':'Analista de Controldesk','· Soluções Técnicas e Pré-vendas · Olos Tecnologia':'· Soluciones Técnicas y Preventa · Olos Tecnologia','Pré-vendas técnicas, análise de requisitos e desenho de soluções':'Preventa técnica, análisis de requisitos y diseño de soluciones','Formação, cursos e idiomas':'Formación, cursos e idiomas','Cursos':'Cursos','Vivência de seis meses em Dublin, Irlanda, e estudo contínuo de inglês técnico.':'Seis meses viviendo en Dublín, Irlanda, y estudio continuo de inglés técnico.','O assunto aqui é construir e manter software. Nada disso veio de metodologia: cada hábito abaixo nasceu de alguma coisa que deu errado enquanto eu construía esses projetos.':'Esto trata de construir y mantener software. Ninguno de estos hábitos nació de una metodología: cada uno surgió de algo que salió mal mientras construía estos proyectos.','Comecei pedindo alterações no chat e conferindo o resultado na tela. Funcionou enquanto os projetos eram pequenos.':'Empecé pidiendo cambios en el chat y comprobando el resultado en pantalla. Funcionó mientras los proyectos eran pequeños.','Testar rodando':'Probar ejecutando','Escopo pequeno por vez':'Alcance pequeño cada vez','Revisão de escopo estreito':'Revisión de alcance reducido','Contexto escrito':'Contexto escrito','Travas para o que é irreversível':'Controles para acciones irreversibles','A aprovação é minha':'La aprobación es mía','O que eu leio, altero e reviso no dia a dia dos projetos.':'Lo que leo, cambio y reviso cada día en los proyectos.','O que eu uso para verificar comportamento antes de dizer que está pronto.':'Lo que uso para verificar el comportamiento antes de considerarlo listo.','Em uso real, com apoio de documentação. Ainda consolidando.':'En uso real, con apoyo de documentación. Todavía consolidando.',"REGIÃO":"REGIÓN","Regiões da captura":"Regiones de la captura","Busca":"Búsqueda","Filtros":"Filtros","Ficha da peça":"Ficha de la pieza","Caixa":"Caja","Alocação":"Asignación","Parcelas":"Cuotas","Saldo":"Saldo","Atrasos":"Atrasos","Quitação":"Liquidación","Um único campo de busca aceita peça, código, marca ou modelo.":"Un único campo de búsqueda acepta pieza, código, marca o modelo.","Categoria, marca e ordenação, mais três chaves: somente disponíveis, instalação disponível e ofertas.":"Categoría, marca y orden, más tres interruptores: solo disponibles, instalación disponible y ofertas.","Cada peça declara marca, código e em quais modelos serve. O que está sem estoque aparece como indisponível, sem botão de adicionar.":"Cada pieza declara marca, código y en qué modelos sirve. Lo que está sin stock aparece como no disponible, sin botón de añadir.","Recebido, falta receber, vencido e previsto após taxas — quatro números derivados do mesmo conjunto de parcelas.":"Recibido, pendiente, vencido y previsto tras comisiones: cuatro cifras derivadas del mismo conjunto de cuotas.","A mesma soma em uma barra: recebido, a vencer e vencido, com o valor de cada faixa ao lado.":"La misma suma en una barra: recibido, por vencer y vencido, con el valor de cada franja al lado.","Cada parcela carrega caso, cliente, vencimento, valor, quanto já entrou e o status — inclusive paga em parte.":"Cada cuota lleva caso, cliente, vencimiento, importe, cuánto ha entrado y el estado, incluido pagada en parte.","Saldo em aberto, quanto já foi pago e a curva até zero, no mesmo bloco.":"Saldo pendiente, cuánto se ha pagado y la curva hasta cero, en el mismo bloque.","O que está em atraso vem separado do resto, com a próxima parcela do plano logo abaixo.":"Lo que está en mora se separa del resto, con la próxima cuota del plan justo debajo.","A data de quitação vem da agenda contratual: saldo depois de cada parcela registrada, não projeção de antecipação.":"La fecha de liquidación viene del calendario contractual: saldo tras cada cuota registrada, no una proyección de pago anticipado.","Captura da aplicação · nome e identidade da loja substituídos":"Captura de la aplicación · nombre e identidad de la tienda sustituidos","Captura do beta fechado · dados fictícios, declarados na própria tela":"Captura del beta cerrado · datos ficticios, declarados en la propia pantalla","Captura da aplicação · carteira sintética gerada pelos testes":"Captura de la aplicación · cartera sintética generada por las pruebas","Sem estoque":"Sin stock","Cada peça declara marca, código e em quais modelos serve.":"Cada pieza declara marca, código y en qué modelos sirve.","O que está sem estoque continua visível no catálogo, marcado como indisponível e sem botão de adicionar.":"Lo que está sin stock sigue visible en el catálogo, marcado como no disponible y sin botón de añadir.","Demonstração":"Demostración","A própria tela declara que os dados são fictícios e que nada é gravado.":"La propia pantalla declara que los datos son ficticios y que nada se guarda.","Cada parcela aparece com o caso, o cliente, o vencimento e há quantos dias está vencida.":"Cada cuota aparece con el caso, el cliente, el vencimiento y cuántos días lleva vencida.","O progresso é medido sobre o plano, e a data de quitação vem da agenda contratual.":"El progreso se mide sobre el plan, y la fecha de liquidación viene del calendario contractual.","Posição":"Posición","Prazos":"Plazos","Em atraso":"En mora","Quanto já entrou e quanto falta, com o total repartido entre recebido, a vencer e vencido.":"Cuánto ha entrado y cuánto falta, con el total repartido entre recibido, por vencer y vencido.","Os prazos repartidos em cumpridos, a vencer, vencidos e sem data suficiente, com a contagem de cada faixa.":"Los plazos repartidos en cumplidos, por vencer, vencidos y sin fecha suficiente, con el recuento de cada franja.","Cada parcela em atraso aparece com o caso, o cliente e há quantos dias venceu.":"Cada cuota en mora aparece con el caso, el cliente y cuántos días lleva vencida.","Captura do site público do produto · dados de exemplo":"Captura del sitio público del producto · datos de ejemplo"
+const $ = (s) => document.querySelector(s),
+  $$ = (s) => [...document.querySelectorAll(s)],
+  calmo = matchMedia('(prefers-reduced-motion:reduce)'),
+  solto = matchMedia('(max-height:600px),(prefers-reduced-motion:reduce)'),
+  lim = (x) => Math.max(0, Math.min(1, x));
+/* idioma: o português é o texto da página; inglês e espanhol trocam cada trecho pelo dicionário */
+const TR = {
+    'Keven Souza · Desenvolvimento web': ['Keven Souza · Web development', 'Keven Souza · Desarrollo web'],
+    'Ir para os projetos': ['Skip to projects', 'Ir a los proyectos'],
+    Seções: ['Sections', 'Secciones'],
+    Trajetória: ['Journey', 'Trayectoria'],
+    Painel: ['Painel', 'Painel'],
+    Loja: ['Store', 'Tienda'],
+    Contato: ['Contact', 'Contacto'],
+    Projetos: ['Projects', 'Proyectos'],
+    'Transformo problema do dia a dia em produto no ar.': [
+      'I turn everyday problems into live products.',
+      'Convierto problemas del día a día en productos en línea.',
+    ],
+    'Painel Jurídico, meu produto para escritórios de advocacia. Dados fictícios.': [
+      'Painel Jurídico, my product for law firms. Fictional data.',
+      'Painel Jurídico, mi producto para despachos de abogados. Datos ficticios.',
+    ],
+    'Vídeo curto feito no Radar Studio.': ['Short video made with Radar Studio.', 'Video corto hecho con Radar Studio.'],
+    'Coruja do Painel Jurídico: fazer acenar': ['Painel Jurídico owl: make it wave', 'Búho de Painel Jurídico: hacer que salude'],
+    'Estudo Análise e Desenvolvimento de Sistemas e já construo meus projetos com apoio de IA. Quero entrar na área e seguir carreira como desenvolvedor.':
+      [
+        'I study Systems Analysis and Development and already build my own projects with the help of AI. I want to join the field and grow a career as a developer.',
+        'Estudio Análisis y Desarrollo de Sistemas y ya construyo mis proyectos con apoyo de IA. Quiero entrar en el área y hacer carrera como desarrollador.',
+      ],
+    'Conhecer o Painel': ['See the Painel', 'Conocer el Painel'],
+    '(abre em outra aba)': ['(opens in a new tab)', '(se abre en otra pestaña)'],
+    'Baixar currículo': ['Download résumé', 'Descargar currículum'],
+    Procuro: ['Looking for', 'Busco'],
+    'Vaga júnior, web ou front-end': ['A junior role, web or front-end', 'Puesto júnior, web o front-end'],
+    'Trabalho com': ['I work with', 'Trabajo con'],
+    'React, TypeScript, JavaScript, HTML e CSS': [
+      'React, TypeScript, JavaScript, HTML and CSS',
+      'React, TypeScript, JavaScript, HTML y CSS',
+    ],
+    'Moro em': ['Based in', 'Vivo en'],
+    'São Paulo': ['São Paulo, Brazil', 'São Paulo, Brasil'],
+    Inglês: ['English', 'Inglés'],
+    'Intermediário, com seis meses em Dublin': ['Intermediate, with six months in Dublin', 'Intermedio, con seis meses en Dublín'],
+    'Passei 12 anos ouvindo quem usa. Agora eu construo.': [
+      'I spent 12 years listening to users. Now I build.',
+      'Pasé 12 años escuchando a los usuarios. Ahora construyo.',
+    ],
+    Agora: ['Now', 'Ahora'],
+    'Fases da trajetória': ['Stages of the journey', 'Etapas de la trayectoria'],
+    'Fev/2014 a Set/2019': ['Feb 2014 to Sep 2019', 'feb 2014 a sep 2019'],
+    'De operador a analista': ['From operator to analyst', 'De operador a analista'],
+    'Analista de Controldesk na System Interact e na Liderança Cobranças': [
+      'Controldesk Analyst at System Interact and Liderança Cobranças',
+      'Analista de Controldesk en System Interact y Liderança Cobranças',
+    ],
+    'Configurei discador, atendimento automático e CRM. Também treinei quem ia usar.': [
+      'I set up dialers, automated phone menus and CRM. I also trained the people who would use them.',
+      'Configuré marcadores, atención automática y CRM. También capacité a quienes los iban a usar.',
+    ],
+    'Set/2019 a Set/2020': ['Sep 2019 to Sep 2020', 'sep 2019 a sep 2020'],
+    'Achar onde quebrou': ['Finding what broke', 'Encontrar dónde falló'],
+    'Analista de Controldesk Jr. na Olos Tecnologia': [
+      'Junior Controldesk Analyst at Olos Tecnologia',
+      'Analista de Controldesk Jr. en Olos Tecnologia',
+    ],
+    'Eu investigava o problema, ajustava a configuração e acompanhava os números de discagem e atendimento.': [
+      'I investigated the problem, adjusted the setup and tracked dialing and service numbers.',
+      'Investigaba el problema, ajustaba la configuración y seguía los números de marcación y atención.',
+    ],
+    'Out/2020 a Nov/2021': ['Oct 2020 to Nov 2021', 'oct 2020 a nov 2021'],
+    'A ponte entre dois lados': ['A bridge between two sides', 'El puente entre dos lados'],
+    'Analista Pleno de Customer Experience na Olos': [
+      'Mid-level Customer Experience Analyst at Olos',
+      'Analista Semisenior de Customer Experience en Olos',
+    ],
+    'Eu ouvia o problema de quem operava e explicava para o time técnico. Também treinei clientes no uso da plataforma.': [
+      'I listened to the people running the operation and explained the problem to the technical team. I also trained clients on the platform.',
+      'Escuchaba el problema de quien operaba y se lo explicaba al equipo técnico. También capacité a clientes en el uso de la plataforma.',
+    ],
+    'Dez/2021 a Set/2026': ['Dec 2021 to Sep 2026', 'dic 2021 a sep 2026'],
+    'Do pedido ao SOW': ['From request to SOW', 'Del pedido al SOW'],
+    'Customer Success Specialist na Olos, em soluções e pré-vendas': [
+      'Customer Success Specialist at Olos, in solutions and pre-sales',
+      'Customer Success Specialist en Olos, en soluciones y preventa',
+    ],
+    'Cada pedido virava um SOW, o documento que define solução, regras, responsáveis e validação. O esforço eu estimava com o time técnico.':
+      [
+        'Each request became an SOW, the document that sets the solution, rules, owners and validation. I estimated effort with the technical team.',
+        'Cada pedido se convertía en un SOW, el documento que define solución, reglas, responsables y validación. El esfuerzo lo estimaba con el equipo técnico.',
+      ],
+    'Testar antes de prometer': ['Test before promising', 'Probar antes de prometer'],
+    'Eu lia a documentação e testava a integração antes de dizer que dava: APIs REST e SOAP, no Postman e no SoapUI.': [
+      'I read the documentation and tested the integration before saying it could be done: REST and SOAP APIs, in Postman and SoapUI.',
+      'Leía la documentación y probaba la integración antes de decir que era posible: APIs REST y SOAP, en Postman y SoapUI.',
+    ],
+    'Desde 2025': ['Since 2025', 'Desde 2025'],
+    'Faculdade e produto no ar': ['College and a live product', 'Universidad y producto en línea'],
+    'Análise e Desenvolvimento de Sistemas, 4º semestre': [
+      'Systems Analysis and Development, 4th semester',
+      'Análisis y Desarrollo de Sistemas, 4.º semestre',
+    ],
+    'Voltei a estudar para construir o que eu antes só explicava. Em 2026, coloquei o Painel Jurídico no ar.': [
+      'I went back to school to build what I used to only explain. In 2026, I launched Painel Jurídico.',
+      'Volví a estudiar para construir lo que antes solo explicaba. En 2026, puse Painel Jurídico en línea.',
+    ],
+    Ligações: ['Calls', 'Llamadas'],
+    Atendimento: ['Agents', 'Atención'],
+    Investigar: ['Investigate', 'Investigar'],
+    Configurar: ['Configure', 'Configurar'],
+    Validar: ['Validate', 'Validar'],
+    Operação: ['Operation', 'Operación'],
+    'Time técnico': ['Technical team', 'Equipo técnico'],
+    'Pedido do cliente': ['Client request', 'Pedido del cliente'],
+    'Escopo de trabalho': ['Statement of Work', 'Alcance del trabajo'],
+    'Solução proposta': ['Proposed solution', 'Solución propuesta'],
+    'Regras de negócio': ['Business rules', 'Reglas de negocio'],
+    'Critérios de validação': ['Validation criteria', 'Criterios de validación'],
+    'Revisão do cliente': ['Client review', 'Revisión del cliente'],
+    Aprovado: ['Approved', 'Aprobado'],
+    Requisição: ['Request', 'Solicitud'],
+    Resposta: ['Response', 'Respuesta'],
+    'Prazos, casos e honorários de um escritório de advocacia em um só lugar. Role para abrir o sistema por dentro.': [
+      'A law firm’s deadlines, cases and fees in one place. Scroll to open up the system.',
+      'Plazos, casos y honorarios de un despacho de abogados en un solo lugar. Desplázate para abrir el sistema por dentro.',
+    ],
+    'O que a pessoa vê': ['What people see', 'Lo que ve la persona'],
+    'O dia começa pelo que vence primeiro. Quem advoga não precisa procurar.': [
+      'The day starts with whatever is due first. Lawyers don’t have to go looking.',
+      'El día empieza por lo que vence primero. Quien ejerce no tiene que buscar.',
+    ],
+    'A conta por trás': ['The math behind it', 'La cuenta detrás'],
+    'Somo o dinheiro em centavos inteiros. Assim, nenhuma parcela perde um centavo no caminho.': [
+      'I add up money in whole cents, so no installment loses a cent along the way.',
+      'Sumo el dinero en centavos enteros. Así, ninguna cuota pierde un centavo en el camino.',
+    ],
+    'Quem pode ver': ['Who can see it', 'Quién puede ver'],
+    'O próprio banco confere se a pessoa faz parte do escritório, mesmo que a tela falhe.': [
+      'The database itself checks that the person belongs to the firm, even if the screen fails.',
+      'La propia base de datos verifica que la persona sea parte del despacho, aunque la pantalla falle.',
+    ],
+    'Como eu sei que funciona': ['How I know it works', 'Cómo sé que funciona'],
+    'São mais de 3.700 testes que rodam sozinhos. Estes três são do projeto.': [
+      'More than 3,700 tests run on their own. These three are from the project.',
+      'Son más de 3.700 pruebas que se ejecutan solas. Estas tres son del proyecto.',
+    ],
+    'Tela Hoje do Painel Jurídico, com vencidos no topo. Dados fictícios.': [
+      'Today screen of Painel Jurídico, with overdue items on top. Fictional data.',
+      'Pantalla Hoy de Painel Jurídico, con lo vencido arriba. Datos ficticios.',
+    ],
+    'Regra em TypeScript': ['A rule in TypeScript', 'Regla en TypeScript'],
+    'Permissão no PostgreSQL': ['Permission in PostgreSQL', 'Permiso en PostgreSQL'],
+    'Testes automatizados': ['Automated tests', 'Pruebas automatizadas'],
+    'converte para centavos inteiros sem erro de ponto flutuante': [
+      'converts to whole cents with no floating-point error',
+      'convierte a centavos enteros sin error de punto flotante',
+    ],
+    'recebido + vencido + a vencer = previsto após taxas': [
+      'received + overdue + upcoming = expected after fees',
+      'recibido + vencido + por vencer = previsto después de comisiones',
+    ],
+    'isolamento entre escritórios': ['isolation between firms', 'aislamiento entre despachos'],
+    'Teste uma regra do Painel': ['Try one of the Painel’s rules', 'Prueba una regla del Painel'],
+    'Dividir R$ 1.000 em 3 parece fácil, até sumir um centavo. No Painel, a última parcela acerta a diferença. O código desta conta aparece junto, em centavos.':
+      [
+        'Splitting R$ 1,000 into 3 looks easy, until a cent goes missing. In the Painel, the last installment makes up the difference. The code for this math shows up alongside, in cents.',
+        'Dividir R$ 1.000 en 3 parece fácil, hasta que desaparece un centavo. En el Painel, la última cuota ajusta la diferencia. El código de esta cuenta aparece al lado, en centavos.',
+      ],
+    Honorário: ['Fee', 'Honorario'],
+    Parcelas: ['Installments', 'Cuotas'],
+    'Menos uma parcela': ['One installment fewer', 'Una cuota menos'],
+    'Mais uma parcela': ['One more installment', 'Una cuota más'],
+    'Todas iguais somam': ['All equal, they add up to', 'Todas iguales suman'],
+    'Com a regra do Painel': ['With the Painel’s rule', 'Con la regla del Painel'],
+    'fecha exato': ['adds up exactly', 'cuadra exacto'],
+    'Código desta conta': ['Code for this math', 'Código de esta cuenta'],
+    'Recebimento errado não se apaga': ['A wrong payment is never erased', 'Un cobro equivocado no se borra'],
+    'O sistema registra um estorno e guarda a história. Dá mais trabalho, mas ninguém fica com um saldo sem explicação.': [
+      'The system records a reversal and keeps the history. It takes more work, but no one ends up with an unexplained balance.',
+      'El sistema registra una reversión y guarda la historia. Da más trabajo, pero nadie se queda con un saldo sin explicación.',
+    ],
+    'Demorei a anotar as decisões': ['I was slow to write decisions down', 'Tardé en anotar las decisiones'],
+    'Perdi tempo rediscutindo o que já estava resolvido. Hoje eu anotaria cada uma desde o primeiro dia.': [
+      'I lost time reopening what was already settled. Today I would write each one down from day one.',
+      'Perdí tiempo volviendo a discutir lo que ya estaba resuelto. Hoy anotaría cada una desde el primer día.',
+    ],
+    'Eu defini o produto e as regras, conduzi a implementação com apoio de IA, testei e revisei. O código é privado, mas dá para ler como ele foi construído.':
+      [
+        'I defined the product and its rules, led the implementation with the help of AI, tested and reviewed. The code is private, but you can read how it was built.',
+        'Definí el producto y las reglas, conduje la implementación con apoyo de IA, probé y revisé. El código es privado, pero se puede leer cómo fue construido.',
+      ],
+    'Ler como foi feito': ['Read how it was made', 'Leer cómo se hizo'],
+    'Loja de motopeças': ['Motorcycle parts store', 'Tienda de repuestos de moto'],
+    'Projeto de cliente. A loja vendia no balcão, com estoque e preço em um sistema antigo que não podia ser trocado. Construí a loja online e o painel da equipe em cima dele.':
+      [
+        'A client project. The shop sold over the counter, with stock and prices in an old system that couldn’t be replaced. I built the online store and the team’s dashboard on top of it.',
+        'Proyecto de cliente. La tienda vendía en el mostrador, con stock y precios en un sistema antiguo que no se podía cambiar. Construí la tienda en línea y el panel del equipo sobre él.',
+      ],
+    'Telas da loja': ['Store screens', 'Pantallas de la tienda'],
+    Início: ['Home', 'Inicio'],
+    Catálogo: ['Catalog', 'Catálogo'],
+    Equipe: ['Team', 'Equipo'],
+    'Início da loja: busca, categorias e a chamada Compre online, retire na loja. Nome e dados fictícios.': [
+      'Store home: search, categories and the message Buy online, pick up in store. Fictional name and data.',
+      'Inicio de la tienda: búsqueda, categorías y el mensaje Compra en línea, retira en la tienda. Nombre y datos ficticios.',
+    ],
+    'Catálogo com filtros por categoria, marca e disponibilidade.': [
+      'Catalog with filters by category, brand and availability.',
+      'Catálogo con filtros por categoría, marca y disponibilidad.',
+    ],
+    'Painel da equipe: pedidos atrasados, fila e próximos passos.': [
+      'Team dashboard: late orders, queue and next steps.',
+      'Panel del equipo: pedidos atrasados, cola y próximos pasos.',
+    ],
+    'Início da loja no celular.': ['Store home on a phone.', 'Inicio de la tienda en el celular.'],
+    'Catálogo no celular.': ['Catalog on a phone.', 'Catálogo en el celular.'],
+    'O navegador nunca decide o preço': ['The browser never sets the price', 'El navegador nunca decide el precio'],
+    'O pedido só nasce depois que o servidor confirma o pagamento no Mercado Pago e confere o estoque de novo.': [
+      'An order only exists after the server confirms the payment with Mercado Pago and checks the stock again.',
+      'El pedido solo nace después de que el servidor confirma el pago en Mercado Pago y vuelve a revisar el stock.',
+    ],
+    'Eu devia ter perguntado antes': ['I should have asked sooner', 'Debí haber preguntado antes'],
+    'Não havia API, e a integração precisou ser feita direto no banco de dados. Hoje essa seria a pergunta da primeira conversa.': [
+      'There was no API, so the integration had to go straight to the database. Today that would be the question in the first conversation.',
+      'No había API, y la integración tuvo que hacerse directamente en la base de datos. Hoy esa sería la pregunta de la primera conversación.',
+    ],
+    'React, TypeScript, Node e SQL. São 255 testes que conferem as regras e 134 que usam a loja no navegador, como um cliente. Nome e dados trocados, e o código é do cliente.':
+      [
+        'React, TypeScript, Node and SQL. 255 tests check the rules and 134 use the store in the browser, like a customer would. Name and data were changed, and the code belongs to the client.',
+        'React, TypeScript, Node y SQL. Son 255 pruebas que verifican las reglas y 134 que usan la tienda en el navegador, como un cliente. Nombre y datos cambiados, y el código es del cliente.',
+      ],
+    'Fazer um vídeo curto exige pular de programa em programa. Então criei o meu: ele vai do assunto ao vídeo agendado, e me espera quando preciso conferir.':
+      [
+        'Making a short video means jumping from app to app. So I built my own: it goes from topic to scheduled video, and waits for me when I need to check.',
+        'Hacer un video corto exige saltar de programa en programa. Entonces creé el mío: va del tema al video programado, y me espera cuando necesito revisar.',
+      ],
+    'Radar Studio: assuntos em alta, cada um com a sua temperatura. Canais e números inventados.': [
+      'Radar Studio: trending topics, each with its own temperature. Made-up channels and numbers.',
+      'Radar Studio: temas en tendencia, cada uno con su temperatura. Canales y números inventados.',
+    ],
+    'Vídeo curto feito no Radar Studio: a Terra vista do espaço no começo do verão.': [
+      'Short video made with Radar Studio: Earth seen from space at the start of summer.',
+      'Video corto hecho con Radar Studio: la Tierra vista desde el espacio al comienzo del verano.',
+    ],
+    Cena: ['Scene', 'Escena'],
+    Voz: ['Voice', 'Voz'],
+    Legenda: ['Captions', 'Subtítulos'],
+    Agenda: ['Schedule', 'Agenda'],
+    'Amanhã, 11:30': ['Tomorrow, 11:30', 'Mañana, 11:30'],
+    'O mesmo vídeo não sobe duas vezes': ['The same video never uploads twice', 'El mismo video no se sube dos veces'],
+    'Se o envio cai no meio, o app consulta o canal antes de tentar de novo.': [
+      'If an upload drops halfway, the app checks the channel before trying again.',
+      'Si el envío se corta a la mitad, la app consulta el canal antes de intentarlo de nuevo.',
+    ],
+    'No meu computador funcionava': ['It worked on my machine', 'En mi computadora funcionaba'],
+    'Ali tudo já estava liberado. Hoje eu testaria desde cedo como quem acabou de instalar, sem nenhuma permissão dada.': [
+      'Everything was already allowed there. Today I would test early on as someone who just installed it, with no permissions granted.',
+      'Ahí todo ya estaba autorizado. Hoy probaría desde temprano como quien acaba de instalarla, sin ningún permiso dado.',
+    ],
+    'Python, JavaScript, ffmpeg e a API do YouTube. Uso no dia a dia, e nada sai sem eu assistir. Na tela, canais e números são inventados.':
+      [
+        'Python, JavaScript, ffmpeg and the YouTube API. I use it every day, and nothing goes out before I watch it. On screen, channels and numbers are made up.',
+        'Python, JavaScript, ffmpeg y la API de YouTube. Lo uso a diario, y nada sale sin que yo lo vea. En la pantalla, los canales y números son inventados.',
+      ],
+    'Onde tudo começou': ['Where it all started', 'Donde todo empezó'],
+    'O Painel de Dívidas foi meu primeiro projeto. Mostra quanto falta e em que mês a dívida acaba, com HTML, CSS e JavaScript puros. As regras de dinheiro dele abriram caminho para o Painel Jurídico.':
+      [
+        'Painel de Dívidas, a debt tracker, was my first project. It shows how much is left and the month the debt ends, in plain HTML, CSS and JavaScript. Its money rules paved the way for Painel Jurídico.',
+        'Painel de Dívidas, un panel de deudas, fue mi primer proyecto. Muestra cuánto falta y en qué mes termina la deuda, con HTML, CSS y JavaScript puros. Sus reglas de dinero abrieron camino a Painel Jurídico.',
+      ],
+    'Painel de Dívidas, com saldo em aberto e próximas parcelas.': [
+      'Painel de Dívidas, with outstanding balance and upcoming installments.',
+      'Painel de Dívidas, con saldo pendiente y próximas cuotas.',
+    ],
+    'Uso no dia a dia': ['I use every day', 'Uso a diario'],
+    'JavaScript, TypeScript, React, HTML, CSS, Git e APIs REST. Para testar, Playwright e Vitest.': [
+      'JavaScript, TypeScript, React, HTML, CSS, Git and REST APIs. For testing, Playwright and Vitest.',
+      'JavaScript, TypeScript, React, HTML, CSS, Git y APIs REST. Para probar, Playwright y Vitest.',
+    ],
+    'Ler o código deste site': ['Read this site’s code', 'Leer el código de este sitio'],
+    'Estou aprofundando': ['I’m going deeper', 'Estoy profundizando'],
+    'Node.js, Supabase e PostgreSQL. Já uso nos projetos, com a documentação ao lado.': [
+      'Node.js, Supabase and PostgreSQL. I already use them in my projects, with the docs at hand.',
+      'Node.js, Supabase y PostgreSQL. Ya los uso en los proyectos, con la documentación al lado.',
+    ],
+    'IA com critério': ['AI with judgment', 'IA con criterio'],
+    'Escrevo o problema e a regra antes. Ela implementa comigo, e eu testo, reviso e decido.': [
+      'I write down the problem and the rule first. It implements with me, and I test, review and decide.',
+      'Escribo antes el problema y la regla. Ella implementa conmigo, y yo pruebo, reviso y decido.',
+    ],
+    'Bora conversar?': ['Shall we talk?', '¿Conversamos?'],
+    'Ainda estou estudando, e já aprendo construindo. Procuro minha primeira vaga como desenvolvedor, em um time onde eu possa crescer.': [
+      'I’m still studying, and already learning by building. I’m looking for my first role as a developer, on a team where I can grow.',
+      'Todavía estoy estudiando, y ya aprendo construyendo. Busco mi primer puesto como desarrollador, en un equipo donde pueda crecer.',
+    ],
+    'Currículo em PDF': ['Résumé in PDF', 'Currículum en PDF'],
+    'Pausar o fundo': ['Pause background', 'Pausar el fondo'],
+    'Ligar o fundo': ['Resume background', 'Activar el fondo'],
+    'Bom dia': ['Good morning', 'Buenos días'],
+    'Boa tarde': ['Good afternoon', 'Buenas tardes'],
+    'Boa noite': ['Good evening', 'Buenas noches'],
+    ', eu sou o Keven.': [', I’m Keven.', ', soy Keven.'],
+    'Ativar modo claro': ['Switch to light mode', 'Activar modo claro'],
+    'Ativar modo escuro': ['Switch to dark mode', 'Activar modo oscuro'],
+    'Reproduzir vídeo': ['Play video', 'Reproducir video'],
+    'Pausar vídeo': ['Pause video', 'Pausar video'],
+    'Copiar e-mail': ['Copy email', 'Copiar correo'],
+    'E-mail copiado': ['Email copied', 'Correo copiado'],
+    'Selecionado, é só copiar': ['Selected, just copy it', 'Seleccionado, solo falta copiar'],
+    'faltam ': ['missing ', 'faltan '],
+    'falta ': ['missing ', 'falta '],
+    'sobram ': ['over by ', 'sobran '],
+    'sobra ': ['over by ', 'sobra '],
+    ' centavos': [' cents', ' centavos'],
+    ' centavo': [' cent', ' centavo'],
+    'aqui a conta fecha': ['here it adds up', 'aquí la cuenta cuadra'],
+    ' reais': [' reais', ' reales'],
+    'ultima =': ['last   =', 'ultima ='],
+    ' parcelas': [' installments', ' cuotas'],
+    '1 parcela': ['1 installment', '1 cuota'],
+    'Com a regra': ['With the rule', 'Con la regla'],
+    Última: ['Last', 'Última'],
+    'Idioma: português': ['Language: English', 'Idioma: español'],
+    'Alô?': ['Hello?', '¿Hola?'],
+    'Caiu!': ['Dropped!', '¡Se cortó!'],
+    'Travou!': ['It froze!', '¡Se trabó!'],
+    'Dá para': ['Can it', '¿Se puede'],
+    'fazer?': ['be done?', 'hacer?'],
+    Solução: ['Solution', 'Solución'],
+    Regras: ['Rules', 'Reglas'],
+    Validação: ['Validation', 'Validación'],
+    Erro: ['Error', 'Error'],
+    'Eu configurava o discador': ['I set up the dialer', 'Yo configuraba el marcador'],
+    'O sistema fazia a ligação': ['The system placed the call', 'El sistema hacía la llamada'],
+    'O atendente conversava': ['The agent did the talking', 'El agente conversaba'],
+    'A ligação caía': ['Calls were dropping', 'La llamada se cortaba'],
+    'Eu achava a causa': ['I found the cause', 'Yo encontraba la causa'],
+    'Conferia nos números': ['I checked the numbers', 'Revisaba los números'],
+    'O cliente contava o problema': ['The client shared the problem', 'El cliente contaba el problema'],
+    'Eu organizava e explicava': ['I sorted and explained it', 'Yo ordenaba y explicaba'],
+    'O time técnico resolvia': ['The tech team solved it', 'El equipo técnico resolvía'],
+    'O cliente fazia o pedido': ['The client made a request', 'El cliente hacía el pedido'],
+    'Eu escrevia o SOW': ['I wrote the SOW', 'Yo escribía el SOW'],
+    'Ele revisava e aprovava': ['They reviewed and approved', 'Él revisaba y aprobaba'],
+    'Eu lia o manual': ['I read the manual', 'Yo leía el manual'],
+    'Testava a integração': ['I tested the integration', 'Probaba la integración'],
+    'E via se funcionava': ['And saw if it worked', 'Y veía si funcionaba'],
+  },
+  IDS = ['pt', 'en', 'es'];
+let idi = 'pt';
+const limpo = (s) => s.replace(/\s+/g, ' ').trim(),
+  t = (s, l = idi) => (l === 'pt' ? s : (TR[s]?.[l === 'en' ? 0 : 1] ?? s)),
+  loc = () => ({ pt: 'pt-BR', en: 'en-US', es: 'es-AR' })[idi];
+const nos = [];
+{
+  const w = document.createTreeWalker(document.body, 4);
+  while (w.nextNode()) {
+    const n = w.currentNode;
+    if (!n.parentElement.closest('script,.idi,.cvs a') && TR[limpo(n.data)]) nos.push([n, n.data]);
+  }
+}
+const ats = $$('[aria-label],[alt]').flatMap((e) =>
+  ['aria-label', 'alt'].filter((a) => TR[e.getAttribute(a)]).map((a) => [e, a, e.getAttribute(a)]),
+);
+/* cumprimento pela hora de quem visita */
+const h = new Date().getHours(),
+  oi = () =>
+    ($('#oi').textContent = t(h < 5 ? 'Boa noite' : h < 12 ? 'Bom dia' : h < 18 ? 'Boa tarde' : 'Boa noite') + t(', eu sou o Keven.'));
+oi();
+/* abertura: a câmera sai do detalhe, a tela ganha corpo e os outros entram em cena */
+if (!calmo.matches && !location.hash && scrollY < 10) {
+  const e = 'cubic-bezier(.22,.72,.18,1)',
+    c = innerWidth < 861,
+    a = (s, k, delay, duration = 900) => $(s).animate(k, { delay, duration, easing: e, fill: 'backwards' }),
+    T = (s) => getComputedStyle($(s)).transform;
+  a(
+    '.t1',
+    [
+      { transform: `translate3d(${c ? '-10%,10%' : '-22%,14%'},${c ? 420 : 700}px)`, opacity: 0 },
+      { transform: `translate3d(${c ? '-10%,10%' : '-22%,14%'},${c ? 420 : 700}px)`, opacity: 1, offset: 0.14 },
+      { transform: T('.t1'), opacity: 1 },
+    ],
+    0,
+    1700,
+  );
+  a(
+    '.t0',
+    [
+      { opacity: 0, transform: T('.t1') },
+      { opacity: 1, transform: T('.t0') },
+    ],
+    1150,
+    800,
+  );
+  a(
+    '.t2',
+    [
+      { opacity: 0, transform: 'translate3d(-60%,30%,0) rotateY(40deg)' },
+      { opacity: 1, transform: T('.t2') },
+    ],
+    1050,
+    950,
+  );
+  a(
+    '.mun .cor',
+    [
+      { opacity: 0, transform: 'translate3d(0,60%,60px) scale(.7)' },
+      { opacity: 1, transform: T('.mun .cor') },
+    ],
+    1350,
+    800,
+  );
+  $$('.her h1,.sob').forEach((x, i) =>
+    x.animate(
+      [
+        { opacity: 0, transform: 'translateY(26px)' },
+        { opacity: 1, transform: 'none' },
+      ],
+      { delay: 350 + i * 140, duration: 900, easing: e, fill: 'backwards' },
+    ),
+  );
+}
+/* a cena acompanha o mouse, de leve */
+if (matchMedia('(hover:hover) and (pointer:fine)').matches)
+  $('.her').addEventListener('pointermove', (e) => {
+    if (calmo.matches) return;
+    const m = $('.mun').style;
+    m.setProperty('--ry', (e.clientX / innerWidth - 0.5) * 7 + 'deg');
+    m.setProperty('--rx', (0.5 - e.clientY / innerHeight) * 5 + 'deg');
+  });
+const v0 = $('.t2 video');
+new IntersectionObserver((e) => (e[0].isIntersecting && !calmo.matches ? v0.play().catch(() => {}) : v0.pause())).observe(v0);
+/* entrada das partes */
+const io = new IntersectionObserver(
+  (es) =>
+    es.forEach((e) => {
+      if (e.isIntersecting) {
+        e.target.classList.add('vi');
+        io.unobserve(e.target);
+      }
+    }),
+  { rootMargin: '0px 0px -8%' },
+);
+$$('[data-s]').forEach((e) => io.observe(e));
+$$('.c4 li').forEach((l) =>
+  l.insertAdjacentHTML(
+    'afterbegin',
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" style="fill:var(--b)"/><path d="M7 12.5l3.4 3.4L17 9" fill="none" style="stroke:var(--bx)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  ),
+);
+/* Painel por dentro: a pilha abre e a camada da vez vem para a frente */
+const de = $('.dent'),
+  fx = $('.fx'),
+  cs = $$('.ca'),
+  li = $$('.et li'),
+  lin = $('.lin');
+let atual = -1;
+/* linha do tempo: a rolagem gira o ano, troca a cena e enche a barra na proporção de cada fase */
+const tr = $('.tra'),
+  pf0 = $('.pal0'),
+  fs = $$('.fs li'),
+  eb = $$('.ei button'),
+  PE = [1, 0.8, 0.8, 1.3, 1.1, 1.1],
+  SO = PE.reduce((a, b) => a + b),
+  IN = PE.map((_, i) => PE.slice(0, i).reduce((a, b) => a + b, 0) / SO),
+  AN = [
+    [2014, 2019],
+    [2019, 2020],
+    [2020, 2021],
+    [2021, 2022],
+    [2023, 2024],
+    [2026, 2026],
+  ],
+  EI = [0, 1, 2, 3, 3, 4],
+  PR = [0, 1, 2, 3, 5];
+let fa = -1,
+  an = 0;
+function tempo() {
+  if (solto.matches) {
+    if (fa !== -2) {
+      fa = -2;
+      fs.forEach((l) => (l.className = 'on'));
     }
+    return;
+  }
+  const r = tr.getBoundingClientRect(),
+    p = lim((68 - r.top) / (r.height - pf0.offsetHeight || 1));
+  let n = IN.findLastIndex((x) => p >= x - 1e-6);
+  const q = lim((p - IN[n]) / (PE[n] / SO));
+  if (n !== fa) {
+    fa = n;
+    fs.forEach((l, i) => (l.className = i === n ? 'on' : i < n ? 'antes' : ''));
+    eb.forEach((b, i) => (i === EI[n] ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current')));
+    $('.ano').classList.toggle('fim0', n === 5);
+  }
+  eb.forEach((b, i) =>
+    b.firstChild.style.setProperty('--q', i < EI[n] ? 1 : i === EI[n] ? (n === 3 ? q * 0.54 : n === 4 ? 0.54 + q * 0.46 : q) : 0),
+  );
+  const y = AN[n][0] + Math.min(AN[n][1] - AN[n][0], Math.floor(q * (AN[n][1] - AN[n][0] + 0.35)));
+  if (y !== an) {
+    an = y;
+    $$('.nu s').forEach((s, i) => s.style.setProperty('--d', String(y)[i]));
+  }
+}
+eb.forEach(
+  (b, i) =>
+    (b.onclick = () =>
+      scrollTo({
+        top: scrollY + tr.getBoundingClientRect().top - 68 + (tr.offsetHeight - pf0.offsetHeight) * (IN[PR[i]] + (0.2 * PE[PR[i]]) / SO),
+      })),
+);
+function pinta() {
+  tempo();
+  const r = de.getBoundingClientRect(),
+    t = lim((68 - r.top) / (r.height - fx.offsetHeight || 1)),
+    n = Math.min(3, Math.floor(t * 4)),
+    ab = t > 0.05,
+    mob = innerWidth < 861,
+    g = mob ? 30 : 104;
+  const ordem = (i, n) => (i > n ? i - 1 : i);
+  cs.forEach((c, i) => {
+    c.style.transform = !ab
+      ? `translateY(${i * (mob ? 5 : 12)}px) scale(${1 - i * 0.035})`
+      : i === n
+        ? `translate3d(${mob ? 0 : -3}%,${mob ? -6 : -19}%,${mob ? 90 : 150}px) rotateX(5deg) rotateZ(-2deg) scale(${mob ? 0.84 : 0.76})`
+        : `translate(${mob ? 3 : 8}%,${mob ? 9 : 24}%) rotateX(56deg) rotateZ(-26deg) translateZ(${(1 - ordem(i, n)) * g - (mob ? 20 : 40)}px) scale(${mob ? 0.68 : 0.8})`;
+    c.style.zIndex = !ab ? 9 - i : i === n ? 9 : 4 - i;
+  });
+  if (n !== atual && !solto.matches) {
+    atual = n;
+    li.forEach((l, i) => {
+      l.classList.toggle('on', i === n);
+      l.querySelector('button').setAttribute('aria-expanded', i === n);
+    });
+  }
+  if (solto.matches && atual !== -2) {
+    atual = -2;
+    li.forEach((l) => {
+      l.classList.add('on');
+      l.querySelector('button').setAttribute('aria-expanded', true);
+    });
+  }
+  const k = lin.getBoundingClientRect();
+  lin.style.setProperty('--p', (calmo.matches ? 1 : lim((innerHeight * 0.95 - k.top) / (innerHeight * 0.5))) * 100 + '%');
+}
+li.forEach(
+  (l, i) =>
+    (l.querySelector('button').onclick = () => {
+      if (solto.matches) return cs[i].scrollIntoView({ block: 'center' });
+      const y = scrollY + de.getBoundingClientRect().top - 68;
+      scrollTo({ top: y + (de.offsetHeight - fx.offsetHeight) * (i * 0.25 + 0.125) });
+    }),
+);
+const topo = $('.topo'),
+  zs = $$('main [data-z],footer'),
+  zona = () =>
+    zs.findLast((e) => e.offsetHeight && e.getBoundingClientRect().top <= (e.matches('.loj,.rad') ? (innerWidth < 861 ? 41 : 29) : 73)) ||
+    zs[0];
+let pe = 0;
+const pede = () => {
+  if (!pe)
+    pe = requestAnimationFrame(() => {
+      pe = 0;
+      pinta();
+      const z = zona().dataset.z;
+      if (z !== topo.dataset.z) {
+        topo.dataset.z = z;
+        tintas();
+      }
+    });
+};
+addEventListener('scroll', pede, { passive: true });
+addEventListener('resize', pede);
+pinta();
+/* regra das parcelas: base arredondada, a última leva a diferença (tudo em centavos) */
+const br = (c) => 'R$ ' + (c / 100).toLocaleString(loc(), { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: 'always' });
+let qtd = 3,
+  avt,
+  pronto = 0;
+function regra() {
+  const T = +$('#val').value * 100,
+    b = Math.round(T / qtd),
+    u = T - b * (qtd - 1),
+    d = b * qtd - T,
+    a = Math.abs(d);
+  $('#vo').textContent = br(T).slice(0, -3);
+  $('#qo').textContent = qtd;
+  $('#men').setAttribute('aria-disabled', qtd < 2);
+  $('#mai').setAttribute('aria-disabled', qtd > 11);
+  $('#chs').innerHTML = Array.from(
+    { length: qtd },
+    (_, i) =>
+      `<li${i === qtd - 1 ? ' class="ult"' : ''}>${i + 1}${idi === 'en' ? '' : 'ª'}<b>${br(i === qtd - 1 ? u : b).replace('R$ ', '<i>R$ </i>')}</b></li>`,
+  ).join('');
+  $('#chs').className = qtd < 7 ? 'gde' : '';
+  $('#cm').textContent = br(b * qtd);
+  $('#cd').textContent = d
+    ? t(d < 0 ? (a > 1 ? 'faltam ' : 'falta ') : a > 1 ? 'sobram ' : 'sobra ') + a + t(a > 1 ? ' centavos' : ' centavo')
+    : t('aqui a conta fecha');
+  $('#cd').style.color = d ? '' : 'var(--t)';
+  $('#rg').textContent = br(b * (qtd - 1) + u);
+  $('#val').style.setProperty('--v', (T / 100 - 500) / 95 + '%');
+  $('#val').setAttribute('aria-valuetext', (T / 100).toLocaleString(loc()) + t(' reais'));
+  $('#cta').innerHTML = `base   = Math.round(${T} / ${qtd})\n<i>// ${b}</i>\n${t('ultima =')} ${T} - ${b} * ${qtd - 1}\n<i>// ${u}</i>`;
+  clearTimeout(avt);
+  if (pronto)
+    avt = setTimeout(
+      () =>
+        ($('#avr').textContent =
+          `${qtd > 1 ? qtd + t(' parcelas') : t('1 parcela')}. ${t('Todas iguais somam')} ${br(b * qtd)}. ${t('Com a regra')}, ${br(T)}. ${t('Última')}: ${br(u)}.`),
+      600,
+    );
+}
+$('#val').oninput = regra;
+$('#men').onclick = () => {
+  if (qtd > 1) {
+    qtd--;
+    regra();
+  }
+};
+$('#mai').onclick = () => {
+  if (qtd < 12) {
+    qtd++;
+    regra();
+  }
+};
+regra();
+pronto = 1;
+/* telas da loja */
+const ab = $$('.abas button');
+ab.forEach(
+  (x, i) =>
+    (x.onclick = () => {
+      ab.forEach((y, j) => y.setAttribute('aria-pressed', i === j));
+      $$('.gr img').forEach((y, j) => y.classList.toggle('on', i === j));
+      $$('.pq img').forEach((y, j) => y.classList.toggle('on', Math.min(i, 1) === j));
+      $('.pq').classList.toggle('some', i === 2);
+    }),
+);
+/* voz */
+const v = $('.voz');
+for (let i = 0; i < 64; i++) {
+  const e = document.createElement('i');
+  e.style.height = 18 + Math.abs(Math.sin(i * 0.9) * Math.cos(i * 0.23)) * 80 + '%';
+  v.append(e);
+}
+/* video: toca só quando aparece */
+const vd = $('.fone video'),
+  pb = $('.pau');
+let parou = calmo.matches;
+const ic = () => {
+  pb.setAttribute('aria-label', t(vd.paused ? 'Reproduzir vídeo' : 'Pausar vídeo'));
+  pb.querySelector('path').setAttribute('d', vd.paused ? 'M7 4l13 8-13 8z' : 'M6 4h4v16H6zM14 4h4v16h-4z');
+};
+vd.onplay = vd.onpause = ic;
+pb.onclick = () => {
+  parou = !vd.paused;
+  vd.paused ? vd.play().catch(() => {}) : vd.pause();
+};
+new IntersectionObserver((e) => (e[0].isIntersecting ? parou || calmo.matches || vd.play().catch(() => {}) : vd.pause()), {
+  threshold: 0.3,
+}).observe(vd);
+calmo.addEventListener('change', () => {
+  if (!calmo.matches) return;
+  v0.pause();
+  vd.pause();
+});
+/* coruja */
+const co = $('.cor');
+let q = 0,
+  rel = 0;
+const acena = () => {
+  if (rel) return;
+  if (calmo.matches) {
+    q = q ? 0 : 12;
+    co.style.backgroundPosition = `${((q % 8) / 7) * 100}% ${(Math.floor(q / 8) / 8) * 100}%`;
+    return;
+  }
+  rel = setInterval(() => {
+    if (++q > 64) {
+      q = 0;
+      clearInterval(rel);
+      rel = 0;
+    }
+    co.style.backgroundPosition = `${((q % 8) / 7) * 100}% ${(Math.floor(q / 8) / 8) * 100}%`;
+  }, 55);
+};
+co.onclick = acena;
+if (!calmo.matches) setTimeout(acena, 2000);
+/* fundo vivo: um campo de traços que se vira para o ponteiro ou o dedo, inclina com a rolagem e abre em onda no toque */
+const cv = $('.campo'),
+  cx = cv.getContext('2d'),
+  dedo = matchMedia('(hover:none)').matches;
+let L = 0,
+  A = 0,
+  cores = [],
+  px = -999,
+  py = -999,
+  fx0 = 0,
+  forca = 0,
+  alvo = 0,
+  ult = -9e9,
+  incl = 0,
+  sy = scrollY,
+  ondas = [],
+  para = false,
+  rf = 0;
+const tintas = () => {
+  cores = zs.map((z) => {
+    const e = getComputedStyle(z);
+    return [e.getPropertyValue('--tx').trim(), e.getPropertyValue('--b').trim()];
+  });
+  $('meta[name=theme-color]').content = getComputedStyle(topo).getPropertyValue('--bg').trim() || '#fff';
+};
+const txt = $$('main :is(h1,h2,h3,p,dl,.elo,.em,.per,.ano,.cvs,.ei,.b2),footer .w>*');
+const mede = () => {
+  const d = Math.min(devicePixelRatio || 1, 2);
+  if (innerWidth === L && cv.offsetHeight === A) return;
+  L = innerWidth;
+  A = cv.offsetHeight;
+  cv.width = L * d;
+  cv.height = A * d;
+  cx.setTransform(d, 0, 0, d, 0, 0);
+};
+let tp = 0;
+function traca(t) {
+  if (para || calmo.matches) {
+    t = tp || (tp = t);
+    forca = fx0 = incl = 0;
+    ondas = [];
+  } else tp = 0;
+  cx.clearRect(0, 0, L, A);
+  const g = L < 861 ? 38 : 52,
+    R = L < 861 ? 140 : 210,
+    q = zs.map((z) => {
+      const r = z.getBoundingClientRect();
+      return r.height ? [r.top, r.bottom] : [1e9, 1e9];
+    }),
+    tb = [],
+    n = q.map(() => new Path2D()),
+    f = q.map(() => new Path2D());
+  let X = px,
+    Y = py;
+  if (dedo && !tp && t - ult > 1200) {
+    X = L * (0.5 + 0.42 * Math.sin(t * 0.00031));
+    Y = A * (0.5 + 0.4 * Math.cos(t * 0.00023));
+    alvo = 0.75;
+  } else alvo = tp ? 0 : t - ult < 4000 ? 1 : 0.35;
+  forca += (alvo - forca) * 0.06;
+  fx0 += (incl - fx0) * 0.12;
+  incl *= 0.9;
+  ondas = ondas.filter((o) => t - o.t < 1600);
+  for (const e of txt) {
+    const r = e.getBoundingClientRect();
+    if (r.width && r.bottom > -20 && r.top < A + 20) tb.push([r.left - 24, r.top - 16, r.right + 24, r.bottom + 16]);
+  }
+  for (let y = g / 2; y < A; y += g) {
+    if (y < 82) continue;
+    let z = 0;
+    for (let i = 0; i < q.length; i++) if (q[i][0] <= y) z = i;
+    for (let x = (L % g) / 2 + g / 2; x < L; x += g) {
+      if (tb.some((b) => x > b[0] && x < b[2] && y > b[1] && y < b[3])) continue;
+      const dx = X - x,
+        dy = Y - y,
+        d = Math.hypot(dx, dy);
+      let k = d < R ? (1 - d / R) * forca : 0,
+        a = Math.sin(x * 0.0042 + t * 0.00028) * 0.9 + Math.cos(y * 0.0051 - t * 0.00021) * 0.9 - 0.5 + fx0;
+      if (k) {
+        let v = Math.atan2(dy, dx) - a;
+        v = Math.atan2(Math.sin(v), Math.cos(v));
+        a += v * Math.min(1, k * 1.7);
+      }
+      for (const o of ondas) {
+        const p = (t - o.t) / 1600,
+          w = Math.abs(Math.hypot(o.x - x, o.y - y) - p * Math.hypot(L, A));
+        if (w < 90) k = Math.max(k, (1 - w / 90) * (1 - p));
+      }
+      const c = 5.5 + k * 9,
+        m = Math.cos(a) * c,
+        s = Math.sin(a) * c,
+        P = k > 0.22 ? f[z] : n[z];
+      P.moveTo(x - m, y - s);
+      P.lineTo(x + m, y + s);
+    }
+  }
+  cx.lineCap = 'round';
+  cores.forEach((c, i) => {
+    cx.lineWidth = 1.6;
+    cx.globalAlpha = 0.2;
+    cx.strokeStyle = c[0];
+    cx.stroke(n[i]);
+    cx.lineWidth = 2.4;
+    cx.globalAlpha = 0.55;
+    cx.strokeStyle = c[1];
+    cx.stroke(f[i]);
+  });
+}
+const roda = (t) => {
+    rf = 0;
+    traca(t);
+    if (!para && !calmo.matches && !document.hidden) rf = requestAnimationFrame(roda);
+  },
+  vai = () => {
+    if (!rf) rf = requestAnimationFrame(roda);
   };
-
-  function tr(texto) {
-    if (idioma === 'pt') return texto;
-    var mapa = traducoes[idioma];
-    return (mapa && mapa[texto]) || texto;
+const segue = (x, y) => {
+  px = x;
+  py = y;
+  ult = performance.now();
+};
+addEventListener('pointermove', (e) => segue(e.clientX, e.clientY), { passive: true });
+addEventListener('touchmove', (e) => segue(e.touches[0].clientX, e.touches[0].clientY), { passive: true });
+const onda = (x, y) => {
+  if (ondas.length < 4) ondas.push({ x, y, t: performance.now() });
+};
+addEventListener(
+  'pointerdown',
+  (e) => {
+    segue(e.clientX, e.clientY);
+    onda(e.clientX, e.clientY);
+  },
+  { passive: true },
+);
+addEventListener(
+  'scroll',
+  () => {
+    incl = Math.max(-1.3, Math.min(1.3, incl + (scrollY - sy) * 0.012));
+    sy = scrollY;
+    vai();
+  },
+  { passive: true },
+);
+addEventListener('resize', () => {
+  mede();
+  vai();
+});
+document.addEventListener('visibilitychange', vai);
+calmo.addEventListener('change', vai);
+document.addEventListener('transitionend', (e) => {
+  if (e.target.matches('[data-s]')) vai();
+});
+const rotf = () => ($('#pf').textContent = t(para ? 'Ligar o fundo' : 'Pausar o fundo'));
+$('#pf').onclick = (e) => {
+  para = !para;
+  guarda('fundo-parado', para ? '1' : '');
+  rotf();
+  vai();
+};
+const mostra = () => ($('#pf').hidden = calmo.matches);
+mostra();
+calmo.addEventListener('change', mostra);
+try {
+  if (localStorage.getItem('fundo-parado')) {
+    para = true;
+    rotf();
   }
-
-  function aplicarIdioma() {
-    if (idioma === 'pt') return;
-    var mapa = traducoes[idioma];
-    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-    var no;
-    while ((no = walker.nextNode())) {
-      var original = no.nodeValue;
-      var normalizado = original.replace(/\s+/g, ' ').trim();
-      if (!normalizado || !mapa[normalizado]) continue;
-      var inicio = original.search(/\S|$/);
-      var fim = original.search(/\s*$/);
-      no.nodeValue = original.slice(0, inicio) + mapa[normalizado] + original.slice(fim < inicio ? original.length : fim);
-    }
-    raiz.lang = idioma === 'en' ? 'en' : 'es';
-    document.title = idioma === 'en' ? 'Keven Souza | Web Development' : 'Keven Souza | Desarrollo Web';
-    var meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute('content', idioma === 'en' ? 'Keven Souza, web development in progress. Technology and systems experience with personal projects in JavaScript, React and TypeScript, testing and APIs.' : 'Keven Souza, desarrollo web en formación. Experiencia en tecnología y sistemas con proyectos propios en JavaScript, React y TypeScript, pruebas y APIs.');
-    var locale = document.querySelector('meta[property="og:locale"]');
-    if (locale) locale.setAttribute('content', idioma === 'en' ? 'en_US' : 'es_ES');
-    var urlBase = window.location.origin + window.location.pathname;
-    var idiomaUrl = urlBase + '?lang=' + idioma;
-    var canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.setAttribute('href', idiomaUrl);
-    var ogUrl = document.querySelector('meta[property="og:url"]');
-    if (ogUrl) ogUrl.setAttribute('content', idiomaUrl);
-    var ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.setAttribute('content', document.title);
-    var ogDescription = document.querySelector('meta[property="og:description"]');
-    if (ogDescription && meta) ogDescription.setAttribute('content', meta.getAttribute('content'));
-    var navPrincipal = document.getElementById('nav-principal');
-    if (navPrincipal) navPrincipal.setAttribute('aria-label', idioma === 'en' ? 'Main navigation' : 'Navegación principal');
-    var seletorIdioma = document.querySelector('.language-switcher');
-    if (seletorIdioma) seletorIdioma.setAttribute('aria-label', idioma === 'en' ? 'Portfolio language' : 'Idioma del portafolio');
-    document.querySelectorAll('[data-language]').forEach(function (link) {
-      var ativo = link.getAttribute('data-language') === idioma;
-      link.classList.toggle('is-active', ativo);
-      if (ativo) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
-    });
-
-    var blocos = {
-      en: {
-        '.hero-text p': [
-          'A professional with more than 12 years of experience in technology and systems. I started in technical roles: platform configuration, testing, operational support, training and operations planning.',
-          'In recent years, my work has included technical pre-sales, requirements discovery, solution design, APIs, testing and acceptance in SaaS environments. I am now studying Systems Analysis and Development and deepening that experience through practice: defining logic and rules, guiding implementation with AI support, testing and reviewing the result in personal projects.'
-        ],
-        '#evolucao .section-intro': ['I did not learn development in a straight line. I learned by solving the problems my own projects created. Each phase began when the previous one was no longer enough.'],
-        '#projetos .section-intro': ['Three personal projects in active development. They drive what I study: every new feature brings a technical problem I had not faced before.'],
-        '#metodo .section-intro': ['This is about building and maintaining software. None of these habits came from a methodology: each one was born from something that went wrong while I was building these projects.'],
-        '#stack .section-intro': ['Separated by level of real use. I do not have the same depth in everything, and that distinction feels more honest to anyone evaluating me.'],
-        '#experiencia .section-intro': ['I do not come from outside technology, but I did not come from development either. I started by configuring platforms, testing, providing technical support and analysing operations. In recent years I moved into requirements discovery, solution design and delivery acceptance.', 'Over twelve years I learned dialers, IVR, CRM and entire SaaS platforms from scratch, inside live projects, with deadlines and a client on the other side. Stepping into a stack I do not know yet and starting to deliver is the part of my career that repeats the most. That is what I bring to development, along with the reading of requirements and business rules.'],
-        '.phase-jump': ['<span class="mono">The technical leap</span> Interface, state and the first calculation rules I had to define and verify.','<span class="mono">The technical leap</span> Business rules separated from the interface, tests, persistence, database and security.','<span class="mono">The technical leap</span> Persistent context, recorded decisions, guardrails and human gates.','<span class="mono">The technical leap</span> Components, typing, end-to-end tests, accessibility, CI and preparation for future integrations.'],
-        '.phase-body > p:not(.phase-jump)': ['A panel to organise debts, instalments and payments. The flow was simple: an idea, a file change, then checking the screen. That was where I first encountered interface, state, local persistence and calculation rules.','A workspace for independent lawyers and small firms. Cases, deadlines, fees, instalments, receipts, reversals and transfers no longer fit inside interface functions. I separated what decides from what draws: the rule became a pure, testable Node.js module, and the database began validating and isolating data.','As the project grew, generating code stopped being the bottleneck. The cost became re-explaining context every session, revisiting decisions and trusting a green test that did not exercise the real path. I started recording decisions and learnings in a personal base consulted before work begins.','A web application for the discovery, ordering and in-person pickup journey in a motorcycle-parts operation. Not everything I had learned applied, so each lesson entered with a reason or stayed out. Here, types became part of the design: order contracts and states are described in TypeScript before any real integration exists.'],
-        '.project-feature .project-lead': ['A demonstrative web application for discovering parts, placing orders and arranging in-person pickup.','A legal workspace in progress, currently a closed beta with fictional data, for organising cases, deadlines, clients, collaboration and financial routines.','The Phase 01 project, which never stopped. A demonstrative web application for organising debts, instalments and payments while following the path to payoff, today with the rules separated from the presentation and browser tests.'],
-        '.method-text > p': ['I started by asking for changes in chat and checking the result on screen. It worked while the projects were small.','As they grew, the problems moved elsewhere. I had to re-explain context every session. Decisions that had already been made came back for discussion. Documentation could drift from the code without anyone noticing. And a green test did not always mean the right behaviour had been exercised.','So I started writing down what had been decided, what had gone wrong and why. Then I organised it so AI tools could consult it before starting work.','Today the cycle is: understand the problem, review what has already been decided, define the expected behaviour, guide implementation with AI support, change only what is needed, test by running it, review the result sceptically and keep the final decision with me.'],
-        '.mechanisms dt': ['Small scope at a time','Test by running it','Narrow-scope review','Written context','Guardrails for irreversible actions','Approval stays with me'],
-        '.mechanisms dd': ['An area that already works only comes back to the table for a reason: a change affecting it, a test pointing to a problem or a new requirement. A large diff hides errors.','Previous results are not proof. If behaviour changes, I run it again. I distrust a test that passes without exercising the real path.','I ask for a second reading of one specific piece: this diff, this screen or this access policy. A generic review misses things.','A personal base with the decisions I have made, the mistakes I have already paid for and the concepts that repeat across projects. It is what I read before returning to code.','Publishing, writing to a remote environment and deleting data only happen with my explicit authorisation for that request. Without it, the command does not run.','I created a visual-critique routine after realising that a screen can be technically correct and still look wrong. AI can reject; only I approve.'],
-        '.brain-cols p': ['A personal Markdown base where I record decisions, learnings and reusable concepts from my projects. It exists for a practical reason: every session and every AI tool starts without knowing what came before, and only what is written survives.','General knowledge and reusable learning move across projects. A specific decision, architecture and current state stay where they were born. What does not apply is recorded too, with the reason. That is what stopped me from taking a legal-system design into an e-commerce project just because it had worked before.'],
-        '.contact-head p.lead': ['I am looking for opportunities to grow my software career, especially in junior web and front-end development roles. I am interested in environments where I can keep building, testing and learning through practice.'],
-        '.contact-sub': ['I can present my projects and explain how I turn an idea into a solution by defining logic, rules and tests, and guiding implementation with AI support.']
-      },
-      es: {
-        '.hero-text p': ['Profesional con más de 12 años de experiencia en tecnología y sistemas. Empecé en funciones técnicas: configuración de plataformas, pruebas, soporte operativo, formación y planificación de operaciones.','En los últimos años trabajé con preventa técnica, levantamiento de requisitos, diseño de soluciones, APIs, pruebas y homologación en entornos SaaS. Ahora estudio Análisis y Desarrollo de Sistemas y profundizo esa experiencia en la práctica: defino la lógica y las reglas, conduzco la implementación con apoyo de IA, pruebo y reviso el resultado en proyectos propios.'],
-        '#evolucao .section-intro': ['No aprendí desarrollo de forma lineal. Aprendí resolviendo los problemas que crearon mis propios proyectos. Cada fase comenzó cuando la anterior dejó de ser suficiente.'],
-        '#projetos .section-intro': ['Tres proyectos propios en desarrollo activo. Ellos guían lo que estudio: cada funcionalidad nueva trae un problema técnico que todavía no había enfrentado.'],
-        '#metodo .section-intro': ['Esto trata de construir y mantener software. Ninguno de estos hábitos nació de una metodología: cada uno surgió de algo que salió mal mientras construía estos proyectos.'],
-        '#stack .section-intro': ['Separada por nivel de uso real. No tengo la misma profundidad en todo, y esa distinción me parece más honesta para quien me evalúe.'],
-        '#experiencia .section-intro': ['No vengo de fuera de la tecnología, pero tampoco vengo del desarrollo. Empecé configurando plataformas, probando, dando soporte técnico y analizando operaciones. En los últimos años pasé a levantar requisitos, diseñar soluciones y homologar entregas.', 'En doce años aprendí marcadores predictivos, IVR, CRM y plataformas SaaS enteras desde cero, dentro de proyectos reales, con plazos y un cliente del otro lado. Entrar en una stack que todavía no conozco y empezar a producir es la parte de mi carrera que más se repite. Eso es lo que llevo al desarrollo, junto con la lectura de requisitos y reglas de negocio.'],
-        '.phase-jump': ['<span class="mono">El salto técnico</span> Interfaz, estado y las primeras reglas de cálculo que tuve que definir y comprobar.','<span class="mono">El salto técnico</span> Reglas de negocio separadas de la interfaz, pruebas, persistencia, base de datos y seguridad.','<span class="mono">El salto técnico</span> Contexto persistente, decisiones registradas, guardrails y controles humanos.','<span class="mono">El salto técnico</span> Componentes, tipado, pruebas end-to-end, accesibilidad, CI y preparación para futuras integraciones.'],
-        '.phase-body > p:not(.phase-jump)': ['Un panel para organizar deudas, cuotas y pagos. El flujo era simple: una idea, un cambio en los archivos y la comprobación en pantalla. Allí conocí por primera vez la interfaz, el estado, la persistencia local y las reglas de cálculo.','Un espacio de trabajo para abogados independientes y pequeños despachos. Casos, plazos, honorarios, cuotas, cobros, reversiones y repartos ya no cabían en las funciones de la interfaz. Separé lo que decide de lo que dibuja: la regla se convirtió en un módulo puro y comprobable en Node.js, y la base de datos empezó a validar y aislar los datos.','Cuando el proyecto creció, generar código dejó de ser el cuello de botella. El coste pasó a ser repetir el contexto en cada sesión, rediscutir decisiones y confiar en una prueba verde que no ejercitaba el camino real. Empecé a registrar decisiones y aprendizajes en una base personal que consulto antes de trabajar.','Aplicación web para el recorrido de descubrimiento, pedido y retiro presencial en una operación de repuestos de moto. No todo lo aprendido antes se aplicó, así que cada aprendizaje entró con una razón o quedó fuera. Aquí el tipado pasó a formar parte del diseño: los contratos y estados del pedido se describen en TypeScript antes de cualquier integración real.'],
-        '.project-feature .project-lead': ['Aplicación web demostrativa para descubrir piezas, hacer pedidos y coordinar el retiro presencial.','Espacio jurídico en evolución, actualmente en beta cerrada con datos ficticios, para organizar casos, plazos, clientes, colaboración y rutinas financieras.','El proyecto de la Fase 01, que nunca se detuvo. Aplicación web demostrativa para organizar deudas, cuotas y pagos y acompañar el camino hasta liquidarlas, hoy con las reglas separadas de la presentación y pruebas de navegador.'],
-        '.method-text > p': ['Empecé pidiendo cambios en el chat y comprobando el resultado en pantalla. Funcionó mientras los proyectos eran pequeños.','Cuando crecieron, los problemas cambiaron de lugar. Tenía que repetir el contexto en cada sesión. Las decisiones ya tomadas volvían a discutirse. La documentación podía divergir del código sin que nadie lo notara. Y una prueba verde no siempre significaba que se hubiera ejercitado el comportamiento correcto.','Entonces empecé a escribir lo que ya se había decidido, lo que había salido mal y por qué. Después lo organicé para que las herramientas de IA pudieran consultarlo antes de empezar a trabajar.','Hoy el ciclo es: entender el problema, revisar lo ya decidido, definir el comportamiento esperado, conducir la implementación con apoyo de IA, cambiar solo lo necesario, probar ejecutando, revisar el resultado con desconfianza y mantener conmigo la decisión final.'],
-        '.mechanisms dt': ['Alcance pequeño cada vez','Probar ejecutando','Revisión de alcance reducido','Contexto escrito','Controles para acciones irreversibles','La aprobación es mía'],
-        '.mechanisms dd': ['Un área que ya funciona solo vuelve a la mesa por un motivo: un cambio que la afecte, una prueba que señale un problema o un requisito nuevo. Un diff grande oculta errores.','El resultado anterior no es una prueba. Si cambia el comportamiento, vuelvo a ejecutarlo. Desconfío de una prueba que pasa sin ejercitar el camino real.','Pido una segunda lectura de una parte concreta: este diff, esta pantalla o esta política de acceso. Una revisión genérica no encuentra nada.','Una base personal con las decisiones que he tomado, los errores que ya he pagado y los conceptos que se repiten entre proyectos. Es lo que leo antes de volver al código.','Publicar, escribir en un entorno remoto y borrar datos solo ocurren con mi autorización explícita para esa solicitud. Sin ella, el comando no se ejecuta.','Creé una rutina de crítica visual después de entender que una pantalla puede ser técnicamente correcta y aun así verse mal. La IA puede reprobar; aprobar, solo yo.'],
-        '.brain-cols p': ['Una base personal en Markdown donde registro decisiones, aprendizajes y conceptos reutilizables de mis proyectos. Existe por una razón práctica: cada sesión y cada herramienta de IA empieza sin saber lo anterior, y solo sobrevive lo que queda escrito.','El conocimiento general y los aprendizajes reutilizables circulan entre proyectos. Una decisión específica, la arquitectura y el estado actual se quedan donde nacieron. También registro lo que no aplica y el motivo. Eso me impidió llevar el diseño de un sistema jurídico a un e-commerce solo porque había funcionado antes.'],
-        '.contact-head p.lead': ['Busco oportunidades para desarrollar mi carrera en software, especialmente en puestos júnior de desarrollo web y front-end. Me interesan entornos donde pueda seguir construyendo, probando y aprendiendo en la práctica.'],
-        '.contact-sub': ['Puedo presentar mis proyectos y explicar cómo transformo una idea en una solución, definiendo lógica, reglas y pruebas, y conduciendo la implementación con apoyo de IA.']
-      }
-    }[idioma];
-    Object.keys(blocos).forEach(function (seletor) {
-      var elementos = document.querySelectorAll(seletor);
-      var valores = blocos[seletor];
-      elementos.forEach(function (elemento, indice) {
-        if (valores[indice] === undefined) return;
-        if (valores[indice].indexOf('<') >= 0) elemento.innerHTML = valores[indice];
-        else elemento.textContent = valores[indice];
-      });
-    });
-  }
-  aplicarIdioma();
-
-  function atualizarDownloadsCurriculo() {
-    var arquivos = {
-      pt: 'assets/Keven-Souza-CV.pdf',
-      en: 'assets/Keven-Souza-CV-EN.pdf',
-      es: 'assets/Keven-Souza-CV-ES.pdf'
+} catch {}
+/* claro e escuro: a troca nasce no botão e revela o novo tema em círculo */
+const raiz = document.documentElement,
+  te = $('.tema'),
+  guarda = (k, v) => {
+    try {
+      localStorage.setItem(k, v);
+    } catch {}
+  },
+  rotulo = () => te.setAttribute('aria-label', t(raiz.dataset.theme === 'dark' ? 'Ativar modo claro' : 'Ativar modo escuro'));
+const troca = (el, fn) => {
+  const r = el.getBoundingClientRect(),
+    x = r.left + r.width / 2,
+    y = r.top + r.height / 2,
+    faz = () => {
+      raiz.classList.add('seco');
+      fn();
+      tintas();
+      rotulo();
+      vai();
+      void raiz.offsetHeight;
+      raiz.classList.remove('seco');
     };
-    var arquivo = arquivos[idioma] || arquivos.pt;
-    document.querySelectorAll('[data-cv-download]').forEach(function (link) {
-      link.setAttribute('href', arquivo);
-      link.setAttribute('download', arquivo.split('/').pop());
+  raiz.style.setProperty('--tx0', x + 'px');
+  raiz.style.setProperty('--ty0', y + 'px');
+  if (calmo.matches || !document.startViewTransition) return faz();
+  raiz.classList.add('troca');
+  const v = document.startViewTransition(faz);
+  v.finished.finally(() => raiz.classList.remove('troca'));
+};
+const sis = matchMedia('(prefers-color-scheme:dark)'),
+  CH = 'keven-portfolio-theme';
+te.onclick = () =>
+  troca(te, () => {
+    const n = raiz.dataset.theme === 'dark' ? 'light' : 'dark';
+    raiz.dataset.theme = n;
+    try {
+      n === (sis.matches ? 'dark' : 'light') ? localStorage.removeItem(CH) : localStorage.setItem(CH, n);
+    } catch {}
+  });
+sis.addEventListener('change', (e) => {
+  let g;
+  try {
+    g = localStorage.getItem(CH);
+  } catch {}
+  if (!g)
+    troca(te, () => {
+      raiz.dataset.theme = e.matches ? 'dark' : 'light';
     });
+});
+rotulo();
+mede();
+tintas();
+vai();
+pede();
+/* e-mail */
+const m = $('#mail');
+let tm;
+m.onclick = async () => {
+  let ok = true;
+  try {
+    await navigator.clipboard.writeText('keven.souza@icloud.com');
+  } catch {
+    ok = false;
+    const s = getSelection(),
+      r = document.createRange();
+    r.selectNodeContents($('.em'));
+    s.removeAllRanges();
+    s.addRange(r);
+    try {
+      ok = document.execCommand('copy');
+    } catch {}
   }
-  atualizarDownloadsCurriculo();
-
-  /* A troca de idioma recarrega a página para partir sempre do conteúdo-base em
-     português. Guardamos a seção e o deslocamento antes disso para não devolver
-     quem está lendo ao topo. */
-  var chavePosicaoIdioma = 'keven-portfolio-language-position-' + idioma;
-  function lerPosicaoDeLeitura() {
-    var secoes = Array.prototype.slice.call(document.querySelectorAll('main > section[id]'));
-    var primeiraSecao = secoes[0] || null;
-    if (!primeiraSecao || window.scrollY < primeiraSecao.offsetTop - 8) {
-      return { secao: '', deslocamento: 0, y: window.scrollY };
-    }
-    var secaoAtual = primeiraSecao;
-    secoes.forEach(function (secao) {
-      if (secao.offsetTop <= window.scrollY + 8) secaoAtual = secao;
-    });
-    return {
-      secao: secaoAtual ? secaoAtual.id : '',
-      deslocamento: secaoAtual ? Math.max(0, window.scrollY - secaoAtual.offsetTop) : window.scrollY,
-      y: window.scrollY
+  m.textContent = t(ok ? 'E-mail copiado' : 'Selecionado, é só copiar');
+  $('#av').textContent = '';
+  $('#av').textContent = m.textContent;
+  clearTimeout(tm);
+  tm = setTimeout(() => (m.textContent = t('Copiar e-mail')), 3000);
+};
+/* troca de idioma: menu, currículo certo, endereço com ?lang e a mesma altura de leitura */
+const ib = $('.ib'),
+  im = $('#idm'),
+  menu = (a, f) => {
+    im.hidden = !a;
+    ib.setAttribute('aria-expanded', a);
+    if (f) (a ? im.querySelector('[aria-current]') : ib).focus({ preventScroll: true });
+  },
+  titulo = document.title;
+function fala(l) {
+  idi = l;
+  document.documentElement.lang = l === 'pt' ? 'pt-BR' : l;
+  document.title = t(titulo);
+  for (const [n, o] of nos) n.data = l === 'pt' ? o : o.match(/^\s*/)[0] + t(limpo(o)) + o.match(/\s*$/)[0];
+  for (const [e, a, o] of ats) e.setAttribute(a, t(o));
+  eb.forEach((b, i) => b.setAttribute('aria-label', b.textContent + ': ' + t(b.dataset.n)));
+  $('.cv').href = 'assets/Keven-Souza-CV' + (l === 'pt' ? '' : '-' + l.toUpperCase()) + '.pdf';
+  ib.firstChild.textContent = l.toUpperCase();
+  ib.setAttribute('aria-label', t('Idioma: português'));
+  $$('#idm button').forEach((b) => (b.dataset.l === l ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')));
+  clearTimeout(tm);
+  m.textContent = t('Copiar e-mail');
+  oi();
+  rotulo();
+  rotf();
+  ic();
+  pronto = 0;
+  regra();
+  pronto = 1;
+  pede();
+}
+const muda = (l) => {
+  menu(false, true);
+  if (l === idi) return;
+  const Y = innerHeight * 0.4,
+    z =
+      $$('main section,.dep').find((e) => {
+        const q = e.getBoundingClientRect();
+        return q.top <= Y && q.bottom > Y;
+      }) || $('.her'),
+    a = z.getBoundingClientRect(),
+    k = (a.top - 68) / a.height,
+    faz = () => {
+      fala(l);
+      const b = z.getBoundingClientRect();
+      scrollBy({ top: b.top - 68 - k * b.height, behavior: 'instant' });
+      vai();
     };
+  guarda('keven-idioma', l);
+  const u = new URL(location);
+  l === 'pt' ? u.searchParams.delete('lang') : u.searchParams.set('lang', l);
+  history.replaceState(null, '', u);
+  calmo.matches || !document.startViewTransition ? faz() : document.startViewTransition(faz);
+};
+ib.onclick = () => menu(im.hidden, true);
+im.onclick = (e) => {
+  const b = e.target.closest('button');
+  if (b) muda(b.dataset.l);
+};
+document.addEventListener('pointerdown', (e) => {
+  if (!im.hidden && !e.target.closest('.idi')) menu(false);
+});
+$('.idi').addEventListener('focusout', (e) => {
+  if (e.relatedTarget && !e.relatedTarget.closest('.idi')) menu(false);
+});
+$('.idi').addEventListener('keydown', (e) => {
+  if (im.hidden) return;
+  if (e.key === 'Escape') menu(false, true);
+  const b = $$('#idm button'),
+    i = b.indexOf(document.activeElement);
+  if (/Arrow(Up|Down)/.test(e.key)) {
+    e.preventDefault();
+    b[(i + (e.key === 'ArrowDown' ? 1 : -1) + 3) % 3].focus({ preventScroll: true });
   }
-  function restaurarPosicaoDeLeitura() {
-    var item;
-    try { item = window.sessionStorage.getItem(chavePosicaoIdioma); } catch (erro) { return; }
-    if (!item) return;
-    try { item = JSON.parse(item); } catch (erro) { return; }
-    var destino = item.y || 0;
-    if (item.secao) {
-      var secao = document.getElementById(item.secao);
-      if (secao) destino = secao.offsetTop + (item.deslocamento || 0);
-    }
-    /* scroll-behavior:smooth é bom para a navegação da página, mas não para
-       restaurar leitura após trocar o idioma. Aqui a posição precisa ser exata. */
-    var comportamentoAnterior = raiz.style.scrollBehavior;
-    raiz.style.scrollBehavior = 'auto';
-    window.scrollTo(0, destino);
-    window.requestAnimationFrame(function () { raiz.style.scrollBehavior = comportamentoAnterior; });
-    try { window.sessionStorage.removeItem(chavePosicaoIdioma); } catch (erro) {}
-    return item;
-  }
-  function animarTextoDeIdioma(posicao) {
-    if (reduzido) return;
-    var alvo = posicao && posicao.secao
-      ? document.querySelector('#' + posicao.secao + ' h2')
-      : document.querySelector('.hero-role');
-    if (!alvo) return;
-    var textoFinal = alvo.textContent.trim();
-    if (!textoFinal) return;
-    var glifos = 'ABCDEFGHJKLMNPQRSTUVWXYZ0123456789#%&@$?/';
-    var inicio = performance.now();
-    var duracao = Math.min(720, Math.max(400, textoFinal.length * 27));
-    var ultimoQuadro = 0;
-    function desenhar(agora) {
-      if (agora - ultimoQuadro >= 40) {
-        ultimoQuadro = agora;
-        var progresso = Math.min(1, (agora - inicio) / duracao);
-        var resolvidos = Math.floor(progresso * textoFinal.length);
-        alvo.textContent = Array.prototype.map.call(textoFinal, function (caractere, indice) {
-          if (indice < resolvidos || /\s/.test(caractere)) return caractere;
-          return glifos.charAt(Math.floor(Math.random() * glifos.length));
-        }).join('');
-      }
-      if (agora - inicio < duracao) window.requestAnimationFrame(desenhar);
-      else alvo.textContent = textoFinal;
-    }
-    window.requestAnimationFrame(desenhar);
-  }
-  document.querySelectorAll('[data-language]').forEach(function (link) {
-    link.addEventListener('click', function (evento) {
-      if (evento.button !== 0 || evento.metaKey || evento.ctrlKey || evento.shiftKey || evento.altKey) return;
-      var proximoIdioma = link.getAttribute('data-language');
-      if (!proximoIdioma || proximoIdioma === idioma) return;
-      try {
-        window.sessionStorage.setItem(
-          'keven-portfolio-language-position-' + proximoIdioma,
-          JSON.stringify(lerPosicaoDeLeitura())
-        );
-        window.sessionStorage.setItem('keven-portfolio-language-animation', proximoIdioma);
-      } catch (erro) {}
-    });
-  });
-  window.addEventListener('load', function () {
-    window.requestAnimationFrame(function () {
-      window.requestAnimationFrame(function () {
-        var posicao = restaurarPosicaoDeLeitura();
-        var trocaDeIdioma;
-        try {
-          trocaDeIdioma = window.sessionStorage.getItem('keven-portfolio-language-animation');
-          window.sessionStorage.removeItem('keven-portfolio-language-animation');
-        } catch (erro) {}
-        if (trocaDeIdioma) animarTextoDeIdioma(posicao);
-      });
-    });
-  }, { once: true });
-
-  var linkTopo = document.querySelector('[data-scroll-top]');
-  if (linkTopo) {
-    linkTopo.addEventListener('click', function (evento) {
-      if (evento.button !== 0 || evento.metaKey || evento.ctrlKey || evento.shiftKey || evento.altKey) return;
-      evento.preventDefault();
-      window.scrollTo({ top: 0, behavior: reduzido ? 'auto' : 'smooth' });
-    });
-  }
-
-  /* tema: a troca começa no próprio botão e revela o novo ambiente a partir do clique. */
-  var botaoTema = document.querySelector('[data-theme-toggle]');
-  var temaAtual = raiz.dataset.theme === 'dark' ? 'dark' : 'light';
-  function atualizarBotaoTema() {
-    if (!botaoTema) return;
-    var escuro = temaAtual === 'dark';
-    botaoTema.setAttribute('aria-pressed', String(escuro));
-    var rotuloClaro = idioma === 'en' ? 'Enable light mode' : idioma === 'es' ? 'Activar modo claro' : 'Ativar modo claro';
-    var rotuloEscuro = idioma === 'en' ? 'Enable space theme' : idioma === 'es' ? 'Activar tema espacial' : 'Ativar tema espacial';
-    botaoTema.setAttribute('aria-label', escuro ? rotuloClaro : rotuloEscuro);
-  }
-  function aplicarTema(tema) {
-    temaAtual = tema === 'dark' ? 'dark' : 'light';
-    raiz.dataset.theme = temaAtual;
-    atualizarBotaoTema();
-    atualizarCampoEspacial();
-    try { localStorage.setItem('keven-portfolio-theme', temaAtual); } catch (erro) {}
-  }
-  atualizarBotaoTema();
-  if (botaoTema) {
-    botaoTema.addEventListener('click', function () {
-      var caixa = botaoTema.getBoundingClientRect();
-      var proximo = temaAtual === 'dark' ? 'light' : 'dark';
-      raiz.style.setProperty('--theme-x', (caixa.left + caixa.width / 2) + 'px');
-      raiz.style.setProperty('--theme-y', (caixa.top + caixa.height / 2) + 'px');
-      if (!reduzido && typeof document.startViewTransition === 'function') {
-        raiz.classList.add('theme-transition');
-        document.startViewTransition(function () { aplicarTema(proximo); }).finished.finally(function () {
-          raiz.classList.remove('theme-transition');
-        });
-      } else {
-        aplicarTema(proximo);
-      }
-    });
-  }
-
-  var reduzido = window.matchMedia &&
-    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var observadorDisponivel = typeof window.IntersectionObserver === 'function';
-  var ano = document.querySelector('[data-ano]');
-  if (ano) ano.textContent = String(new Date().getFullYear());
-
-  /* campo espacial global: discreto, responsivo ao ponteiro e ativo apenas no tema escuro. */
-  var campoEspacial = document.querySelector('[data-space-field]');
-  var frameEspacial = 0, larguraEspacial = 0, alturaEspacial = 0, ultimoEspacial = 0;
-  var ponteiroEspacial = { x:.5, y:.5 };
-  var estrelas = Array.from({ length: 74 }, function (_, indice) {
-    return { x:(indice * 47 % 101) / 100, y:(indice * 71 % 103) / 102, r:indice % 9 === 0 ? 1.45 : .65 + (indice % 3) * .18, p:(indice % 11) / 11 };
-  });
-  function redimensionarCampoEspacial() {
-    if (!campoEspacial) return;
-    var proporcao = Math.min(window.devicePixelRatio || 1, 2);
-    larguraEspacial = window.innerWidth;
-    alturaEspacial = window.innerHeight;
-    campoEspacial.width = Math.max(1, Math.round(larguraEspacial * proporcao));
-    campoEspacial.height = Math.max(1, Math.round(alturaEspacial * proporcao));
-    campoEspacial.getContext('2d').setTransform(proporcao, 0, 0, proporcao, 0, 0);
-  }
-  function desenharCampoEspacial(agora) {
-    frameEspacial = 0;
-    if (!campoEspacial || document.hidden || reduzido) return;
-    if (agora - ultimoEspacial < 45) { frameEspacial = requestAnimationFrame(desenharCampoEspacial); return; }
-    ultimoEspacial = agora;
-    var contextoEspacial = campoEspacial.getContext('2d');
-    contextoEspacial.clearRect(0, 0, larguraEspacial, alturaEspacial);
-    var escuroEspacial = raiz.dataset.theme === 'dark';
-    var raioLuz = Math.min(190, Math.max(140, Math.min(larguraEspacial, alturaEspacial) * .24));
-    var brilho = contextoEspacial.createRadialGradient(ponteiroEspacial.x * larguraEspacial, ponteiroEspacial.y * alturaEspacial, 0, ponteiroEspacial.x * larguraEspacial, ponteiroEspacial.y * alturaEspacial, raioLuz);
-    brilho.addColorStop(0, escuroEspacial ? 'rgba(66,190,233,.055)' : 'rgba(24,119,160,.15)');
-    brilho.addColorStop(1, escuroEspacial ? 'rgba(7,21,33,0)' : 'rgba(238,248,252,0)');
-    contextoEspacial.fillStyle = brilho; contextoEspacial.fillRect(0, 0, larguraEspacial, alturaEspacial);
-    estrelas.forEach(function (estrela, indice) {
-      var deslocamentoX = (ponteiroEspacial.x - .5) * (10 + estrela.r * 8);
-      var deslocamentoY = (ponteiroEspacial.y - .5) * (10 + estrela.r * 8);
-      var pulso = .45 + .35 * Math.sin(agora / 1500 + estrela.p * 8);
-      contextoEspacial.beginPath();
-      contextoEspacial.arc(estrela.x * larguraEspacial - deslocamentoX, estrela.y * alturaEspacial - deslocamentoY, estrela.r, 0, Math.PI * 2);
-      contextoEspacial.fillStyle = escuroEspacial ? 'rgba(156,231,255,' + pulso.toFixed(2) + ')' : 'rgba(20,111,151,' + (pulso * .52).toFixed(2) + ')';
-      contextoEspacial.fill();
-      if (indice % 12 === 0) {
-        contextoEspacial.strokeStyle = escuroEspacial ? 'rgba(95,178,208,.08)' : 'rgba(24,119,160,.14)';
-        contextoEspacial.beginPath();
-        contextoEspacial.moveTo(estrela.x * larguraEspacial - deslocamentoX, estrela.y * alturaEspacial - deslocamentoY);
-        contextoEspacial.lineTo(((estrela.x + .16) % 1) * larguraEspacial - deslocamentoX, ((estrela.y + .1) % 1) * alturaEspacial - deslocamentoY);
-        contextoEspacial.stroke();
-      }
-    });
-    frameEspacial = requestAnimationFrame(desenharCampoEspacial);
-  }
-  function atualizarCampoEspacial() {
-    if (!campoEspacial) return;
-    var deveAnimar = !document.hidden && !reduzido;
-    if (deveAnimar && !frameEspacial) frameEspacial = requestAnimationFrame(desenharCampoEspacial);
-    if (!deveAnimar && frameEspacial) { cancelAnimationFrame(frameEspacial); frameEspacial = 0; }
-  }
-  if (campoEspacial) {
-    redimensionarCampoEspacial();
-    atualizarCampoEspacial();
-    window.addEventListener('resize', redimensionarCampoEspacial);
-    window.addEventListener('pointermove', function (evento) {
-      ponteiroEspacial.x = evento.clientX / Math.max(1, window.innerWidth);
-      ponteiroEspacial.y = evento.clientY / Math.max(1, window.innerHeight);
-    }, { passive:true });
-    document.addEventListener('visibilitychange', atualizarCampoEspacial);
-  }
-
-  /* navegação */
-  var toggle = document.querySelector('.nav-toggle');
-  var nav = document.getElementById('nav-principal');
-  function fecharMenu() {
-    if (!toggle || !nav) return;
-    nav.classList.remove('is-open');
-    toggle.setAttribute('aria-expanded', 'false');
-  }
-  if (toggle && nav) {
-    toggle.addEventListener('click', function () {
-      var aberto = nav.classList.toggle('is-open');
-      toggle.setAttribute('aria-expanded', String(aberto));
-    });
-    nav.addEventListener('click', function (evento) {
-      if (evento.target.closest('a')) fecharMenu();
-    });
-    document.addEventListener('keydown', function (evento) {
-      if (evento.key === 'Escape') fecharMenu();
-    });
-    window.addEventListener('resize', function () {
-      if (window.innerWidth > 900) fecharMenu();
-    });
-  }
-
-  var cabecalho = document.querySelector('.site-header');
-  var scrollPendente = false;
-  function atualizarCabecalho() {
-    if (cabecalho) cabecalho.classList.toggle('is-scrolled', window.scrollY > 18);
-    if (cabecalho) {
-      var maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-      cabecalho.style.setProperty('--scroll-progress', (window.scrollY / maxScroll).toFixed(4));
-    }
-    scrollPendente = false;
-  }
-  if (cabecalho) {
-    atualizarCabecalho();
-    window.addEventListener('scroll', function () {
-      if (scrollPendente) return;
-      scrollPendente = true;
-      window.requestAnimationFrame(atualizarCabecalho);
-    }, { passive: true });
-  }
-
-  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
-  if (links.length && observadorDisponivel) {
-    var mapaLinks = {};
-    var secoes = [];
-    var heroNav = document.querySelector('.hero');
-    function limparLinkAtual() {
-      links.forEach(function (link) { link.removeAttribute('aria-current'); });
-    }
-    function dentroDoHero() {
-      return heroNav && window.scrollY < heroNav.offsetHeight - 66;
-    }
-    function atualizarExtremosNav() {
-      if (dentroDoHero()) {
-        limparLinkAtual();
-        return;
-      }
-      if (window.scrollY + window.innerHeight >= raiz.scrollHeight - 2) {
-        limparLinkAtual();
-        if (mapaLinks.contato) mapaLinks.contato.setAttribute('aria-current', 'true');
-      }
-    }
-    links.forEach(function (link) {
-      var id = link.getAttribute('href').slice(1);
-      var secao = document.getElementById(id);
-      if (!secao) return;
-      mapaLinks[id] = link;
-      secoes.push(secao);
-    });
-    var navObserver = new IntersectionObserver(function (entradas) {
-      if (dentroDoHero()) {
-        limparLinkAtual();
-        return;
-      }
-      entradas.forEach(function (entrada) {
-        if (!entrada.isIntersecting) return;
-        limparLinkAtual();
-        if (mapaLinks[entrada.target.id]) {
-          mapaLinks[entrada.target.id].setAttribute('aria-current', 'true');
-        }
-      });
-      atualizarExtremosNav();
-    }, { rootMargin: '-66px 0px -66% 0px', threshold: 0 });
-    secoes.forEach(function (secao) { navObserver.observe(secao); });
-    window.addEventListener('scroll', atualizarExtremosNav, { passive: true });
-    atualizarExtremosNav();
-  }
-
-  /* retrato com fallback */
-  var retrato = document.querySelector('[data-portrait]');
-  if (retrato) {
-    var foto = retrato.querySelector('img');
-    function mostrarFoto() { retrato.classList.add('has-photo'); }
-    if (foto && foto.complete && foto.naturalWidth > 0) mostrarFoto();
-    else if (foto) foto.addEventListener('load', mostrarFoto, { once: true });
-  }
-
-  /* cenas progressivas */
-  if (!reduzido && observadorDisponivel && !document.hidden) {
-    raiz.classList.add('systems-ready');
-    var cenas = Array.prototype.slice.call(document.querySelectorAll(
-      '.section-head,.phase,.phase-link,.path,.project-feature,.method-grid,.brain,.stack-grid,.role,.xp-side,.contact-links'
-    ));
-    cenas.forEach(function (cena) { cena.classList.add('v4-scene'); });
-    var sceneObserver = new IntersectionObserver(function (entradas, observador) {
-      entradas.forEach(function (entrada) {
-        if (!entrada.isIntersecting) return;
-        entrada.target.classList.add('is-visible');
-        observador.unobserve(entrada.target);
-      });
-    }, { rootMargin: '0px 0px -7% 0px', threshold: 0.04 });
-    cenas.forEach(function (cena) { sceneObserver.observe(cena); });
-    function liberarFim() {
-      if (window.scrollY + window.innerHeight < raiz.scrollHeight - 2) return;
-      cenas.forEach(function (cena) { cena.classList.add('is-visible'); });
-      window.removeEventListener('scroll', liberarFim);
-    }
-    window.addEventListener('scroll', liberarFim, { passive: true });
-    liberarFim();
-    document.addEventListener('visibilitychange', function () {
-      if (!document.hidden) return;
-      sceneObserver.disconnect();
-      window.removeEventListener('scroll', liberarFim);
-      raiz.classList.remove('systems-ready');
-    }, { once: true });
-  }
-
-  /* profundidade por pointer, limitada ao palco e nunca aplicada ao texto */
-  var pointerPreciso = window.matchMedia &&
-    window.matchMedia('(hover:hover) and (pointer:fine)').matches && window.innerWidth > 900;
-  function ativarProfundidade(palco) {
-    if (reduzido || !pointerPreciso) return;
-    var alvoX = 0, alvoY = 0, atualX = 0, atualY = 0, frame = 0;
-    var planos = palco.querySelectorAll('.hero-plane');
-    function render() {
-      atualX += (alvoX - atualX) * .08;
-      atualY += (alvoY - atualY) * .08;
-      palco.style.setProperty('--stage-rx', (-atualY * 3).toFixed(2) + 'deg');
-      palco.style.setProperty('--stage-ry', (atualX * 5).toFixed(2) + 'deg');
-      planos.forEach(function (plano, indice) {
-        var intensidade = (.35 + indice * .18) * 10;
-        plano.style.setProperty('--plane-x', (atualX * intensidade).toFixed(2) + 'px');
-        plano.style.setProperty('--plane-y', (atualY * intensidade).toFixed(2) + 'px');
-      });
-      if (Math.abs(alvoX - atualX) > .002 || Math.abs(alvoY - atualY) > .002) {
-        frame = requestAnimationFrame(render);
-      } else frame = 0;
-    }
-    function pedirFrame() { if (!frame) frame = requestAnimationFrame(render); }
-    palco.addEventListener('pointermove', function (evento) {
-      var caixa = palco.getBoundingClientRect();
-      alvoX = Math.max(-1, Math.min(1, ((evento.clientX - caixa.left) / caixa.width) * 2 - 1));
-      alvoY = Math.max(-1, Math.min(1, ((evento.clientY - caixa.top) / caixa.height) * 2 - 1));
-      pedirFrame();
-    });
-    palco.addEventListener('pointerleave', function () {
-      alvoX = 0; alvoY = 0; palco.style.transitionDuration = '700ms'; pedirFrame();
-    });
-  }
-  Array.prototype.forEach.call(document.querySelectorAll('[data-depth-stage]'), ativarProfundidade);
-
-  /* luz de cursor no hero: reação espacial sutil, apenas com ponteiro preciso. */
-  if (!reduzido && pointerPreciso) {
-    var heroAlvo = document.querySelector('.hero');
-    if (heroAlvo) {
-      var luzCursor = document.createElement('span');
-      luzCursor.className = 'hero-cursor-light';
-      luzCursor.setAttribute('aria-hidden', 'true');
-      heroAlvo.appendChild(luzCursor);
-      heroAlvo.addEventListener('pointermove', function (evento) {
-        var caixa = heroAlvo.getBoundingClientRect();
-        luzCursor.style.left = (evento.clientX - caixa.left) + 'px';
-        luzCursor.style.top = (evento.clientY - caixa.top) + 'px';
-        heroAlvo.classList.add('has-cursor-light');
-      });
-      heroAlvo.addEventListener('pointerleave', function () {
-        heroAlvo.classList.remove('has-cursor-light');
-      });
-    }
-  }
-
-  /* inclinação dos palcos de projeto: transforma hover em leitura de profundidade. */
-  if (!reduzido && pointerPreciso) {
-    Array.prototype.forEach.call(document.querySelectorAll('.project-stage'), function (palco) {
-      var alvoX = 0, alvoY = 0, atualX = 0, atualY = 0, frame = 0;
-      function renderizar() {
-        frame = 0;
-        atualX += (alvoX - atualX) * .1;
-        atualY += (alvoY - atualY) * .1;
-        palco.style.setProperty('--stage-rx', (-atualY * 2.4).toFixed(2) + 'deg');
-        palco.style.setProperty('--stage-ry', (atualX * 3.2).toFixed(2) + 'deg');
-        if (Math.abs(alvoX - atualX) > .002 || Math.abs(alvoY - atualY) > .002) frame = requestAnimationFrame(renderizar);
-      }
-      palco.addEventListener('pointermove', function (evento) {
-        var caixa = palco.getBoundingClientRect();
-        alvoX = Math.max(-1, Math.min(1, ((evento.clientX - caixa.left) / caixa.width) * 2 - 1));
-        alvoY = Math.max(-1, Math.min(1, ((evento.clientY - caixa.top) / caixa.height) * 2 - 1));
-        if (!frame) frame = requestAnimationFrame(renderizar);
-      });
-      palco.addEventListener('pointerleave', function () {
-        alvoX = 0; alvoY = 0;
-        if (!frame) frame = requestAnimationFrame(renderizar);
-      });
-    });
-  }
-
-  /* deslocamento local do hero; não altera o scroll da página */
-  var hero = document.querySelector('.hero');
-  var heroMain = document.querySelector('.hero-main');
-  var heroVisivel = true;
-  if (!reduzido && observadorDisponivel && hero && heroMain) {
-    new IntersectionObserver(function (entradas) {
-      heroVisivel = entradas[0].isIntersecting;
-    }, { threshold: 0 }).observe(hero);
-    var heroFrame = 0;
-    function atualizarHero() {
-      heroFrame = 0;
-      if (!heroVisivel) return;
-      var caixa = hero.getBoundingClientRect();
-      var progresso = Math.max(0, Math.min(1, -caixa.top / Math.max(1, caixa.height)));
-      heroMain.style.setProperty('--hero-copy-y', (progresso * 18).toFixed(1) + 'px');
-    }
-    window.addEventListener('scroll', function () {
-      if (!heroFrame) heroFrame = requestAnimationFrame(atualizarHero);
-    }, { passive: true });
-    atualizarHero();
-  }
-
-  /* Canvas 2D decorativo: orçamento fixo, tempo limitado e pausa real. */
-  var canvas = document.querySelector('[data-hero-canvas]');
-  if (!reduzido && observadorDisponivel && canvas && canvas.getContext) {
-    var contexto = canvas.getContext('2d');
-    var canvasAtivo = true;
-    var canvasInicio = performance.now();
-    var canvasUltimo = 0;
-    var canvasFrame = 0;
-    var mobile = window.innerWidth <= 600;
-    var pontos = [];
-    var totalPontos = mobile ? 12 : 28;
-    var intervalo = 1000 / (mobile ? 24 : 30);
-    for (var p = 0; p < totalPontos; p += 1) {
-      pontos.push({ x: (p * 47 % 101) / 100, y: (p * 67 % 97) / 96, r: 1 + (p % 3) * .45 });
-    }
-    function redimensionarCanvas() {
-      var proporcao = mobile ? 1 : Math.min(1.5, window.devicePixelRatio || 1);
-      var caixa = canvas.getBoundingClientRect();
-      canvas.width = Math.max(1, Math.round(caixa.width * proporcao));
-      canvas.height = Math.max(1, Math.round(caixa.height * proporcao));
-      contexto.setTransform(proporcao, 0, 0, proporcao, 0, 0);
-    }
-    function desenharCanvas(agora) {
-      canvasFrame = 0;
-      if (!canvasAtivo || document.hidden || agora - canvasInicio > 10000) return;
-      if (agora - canvasUltimo < intervalo) { canvasFrame = requestAnimationFrame(desenharCanvas); return; }
-      canvasUltimo = agora;
-      var largura = canvas.clientWidth, altura = canvas.clientHeight;
-      contexto.clearRect(0, 0, largura, altura);
-      var luz = contexto.createRadialGradient(largura * .78, altura * .3, 0, largura * .78, altura * .3, largura * .34);
-      luz.addColorStop(0, 'rgba(95,178,208,.12)'); luz.addColorStop(1, 'rgba(95,178,208,0)');
-      contexto.fillStyle = luz; contexto.fillRect(0, 0, largura, altura);
-      contexto.strokeStyle = 'rgba(142,212,236,.15)'; contexto.lineWidth = 1;
-      for (var c = 0; c < (mobile ? 3 : 5); c += 1) {
-        var deslocamento = Math.sin(agora / 1400 + c) * 8;
-        contexto.beginPath(); contexto.moveTo(-20, altura * (.18 + c * .16));
-        contexto.bezierCurveTo(largura * .28, altura * (.04 + c * .18) + deslocamento, largura * .62, altura * (.34 + c * .09), largura + 20, altura * (.12 + c * .16));
-        contexto.stroke();
-      }
-      contexto.fillStyle = 'rgba(142,212,236,.48)';
-      pontos.forEach(function (ponto) {
-        contexto.beginPath(); contexto.arc(ponto.x * largura, ponto.y * altura, ponto.r, 0, Math.PI * 2); contexto.fill();
-      });
-      canvasFrame = requestAnimationFrame(desenharCanvas);
-    }
-    redimensionarCanvas();
-    new IntersectionObserver(function (entradas) {
-      canvasAtivo = entradas[0].isIntersecting;
-      if (canvasAtivo && !canvasFrame && performance.now() - canvasInicio < 10000) canvasFrame = requestAnimationFrame(desenharCanvas);
-      if (!canvasAtivo && canvasFrame) { cancelAnimationFrame(canvasFrame); canvasFrame = 0; }
-    }, { threshold: 0 }).observe(canvas);
-    window.addEventListener('resize', redimensionarCanvas);
-    document.addEventListener('visibilitychange', function () {
-      if (!document.hidden && canvasAtivo && !canvasFrame && performance.now() - canvasInicio < 10000) canvasFrame = requestAnimationFrame(desenharCanvas);
-    });
-    canvasFrame = requestAnimationFrame(desenharCanvas);
-  }
-
-  /* prancha: abas de região sobre a captura real. Sem autoplay. */
-  /* so em aparelho com mouse de verdade: no toque, pointerenter dispara junto
-     com o toque e roubaria o clique. */
-  var ponteiroFino = window.matchMedia('(hover: hover) and (pointer: fine)');
-
-  function criarPrancha(prancha) {
-    var img = prancha.querySelector('.plate-img');
-    var caixaAbas = prancha.querySelector('[data-plate-tabs]');
-    var eyebrow = prancha.querySelector('[data-plate-eyebrow]');
-    var texto = prancha.querySelector('[data-plate-text]');
-    if (!img || !caixaAbas || !eyebrow || !texto) return;
-    var regioes;
-    try { regioes = JSON.parse(prancha.getAttribute('data-plate-regions')); }
-    catch (erro) { return; }
-    if (!regioes || regioes.length < 2) return;
-
-    var id = prancha.getAttribute('data-plate-id') || 'prancha';
-    var total = String(regioes.length).padStart(2, '0');
-    var botoes = [];
-    var atual = 0;
-    var relogioHover = 0;
-
-    function selecionar(indice, focar) {
-      atual = indice;
-      var r = regioes[indice];
-      prancha.style.setProperty('--fx', r.fx + '%');
-      prancha.style.setProperty('--fy', r.fy + '%');
-      prancha.style.setProperty('--fxm', r.fxm + '%');
-      prancha.style.setProperty('--fym', r.fym + '%');
-      prancha.style.setProperty('--z', r.z);
-      prancha.style.setProperty('--zm', r.zm);
-      eyebrow.textContent = tr('REGIÃO') + ' ' + String(indice + 1).padStart(2, '0') + ' / ' + total + ' · ' + tr(r.rotulo).toUpperCase();
-      texto.textContent = tr(r.legenda);
-      botoes.forEach(function (botao, i) {
-        var ativo = i === indice;
-        botao.setAttribute('aria-selected', ativo ? 'true' : 'false');
-        botao.tabIndex = ativo ? 0 : -1;
-      });
-      if (focar) botoes[indice].focus();
-    }
-
-    regioes.forEach(function (r, i) {
-      var botao = document.createElement('button');
-      botao.type = 'button';
-      botao.className = 'plate-tab';
-      botao.id = id + '-aba-' + i;
-      botao.setAttribute('role', 'tab');
-      botao.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
-      botao.tabIndex = i === 0 ? 0 : -1;
-      botao.textContent = tr(r.rotulo);
-      botao.addEventListener('click', function () {
-        clearTimeout(relogioHover);
-        selecionar(i, false);
-      });
-      /* o mouse tambem troca a regiao: o pequeno atraso evita trocar tudo
-         quando o cursor so atravessa a fila de abas a caminho de outro ponto. */
-      botao.addEventListener('pointerenter', function (evento) {
-        if (evento.pointerType !== 'mouse' || !ponteiroFino.matches) return;
-        clearTimeout(relogioHover);
-        relogioHover = setTimeout(function () { selecionar(i, false); }, 90);
-      });
-      botao.addEventListener('pointerleave', function () { clearTimeout(relogioHover); });
-      botao.addEventListener('keydown', function (evento) {
-        var passo = evento.key === 'ArrowRight' ? 1 : evento.key === 'ArrowLeft' ? -1 : 0;
-        if (passo) { evento.preventDefault(); selecionar((atual + passo + regioes.length) % regioes.length, true); }
-        else if (evento.key === 'Home') { evento.preventDefault(); selecionar(0, true); }
-        else if (evento.key === 'End') { evento.preventDefault(); selecionar(regioes.length - 1, true); }
-      });
-      caixaAbas.appendChild(botao);
-      botoes.push(botao);
-    });
-
-    caixaAbas.setAttribute('role', 'tablist');
-    caixaAbas.setAttribute('aria-label', tr('Regiões da captura'));
-    caixaAbas.hidden = false;
-    var painel = prancha.querySelector('.plate-frame');
-    if (painel) {
-      painel.setAttribute('role', 'tabpanel');
-      painel.setAttribute('aria-live', 'polite');
-      painel.id = id + '-painel';
-      botoes.forEach(function (botao) { botao.setAttribute('aria-controls', painel.id); });
-    }
-    selecionar(0, false);
-  }
-  Array.prototype.forEach.call(document.querySelectorAll('[data-plate]'), criarPrancha);
-
-})();
+});
+{
+  let l = new URLSearchParams(location.search).get('lang');
+  try {
+    l = l || localStorage.getItem('keven-idioma');
+  } catch {}
+  fala(IDS.includes(l) ? l : 'pt');
+}

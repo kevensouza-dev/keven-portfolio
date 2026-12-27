@@ -1,701 +1,118 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Keven Souza · Desenvolvimento web</title><meta name="theme-color" content="#CFE0EC">
 
-<!-- ============================================================
-     SEO / METADADOS — edite os textos desta seção livremente
-     ============================================================ -->
-<title>Keven Souza | Desenvolvimento Web</title>
-<meta name="description" content="Keven Souza, desenvolvimento web em formação. Mais de 12 anos de atuação em tecnologia e sistemas e projetos próprios em JavaScript, React e TypeScript, com testes e APIs.">
+<script>{const d=document.documentElement;d.classList.add('js');let t;try{t=localStorage.getItem('keven-portfolio-theme')}catch{}d.dataset.theme=t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400..600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<meta name="description" content="Estudo Análise e Desenvolvimento de Sistemas e já construo meus projetos com apoio de IA. Procuro vaga júnior, web ou front-end, em São Paulo.">
 <meta name="author" content="Keven Souza">
 <link rel="canonical" href="https://kevensouza.vercel.app/">
-
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Keven Souza">
 <meta property="og:url" content="https://kevensouza.vercel.app/">
-<meta property="og:title" content="Keven Souza | Desenvolvimento Web">
-<meta property="og:description" content="Desenvolvimento web em formação. Mais de 12 anos de atuação em tecnologia e sistemas e projetos próprios em JavaScript, React e TypeScript, com testes e APIs.">
-<meta property="og:image" content="https://kevensouza.vercel.app/assets/images/og-keven-souza.png">
+<meta property="og:title" content="Keven Souza · Desenvolvimento web">
+<meta property="og:description" content="Estudo Análise e Desenvolvimento de Sistemas e já construo meus projetos com apoio de IA. Procuro vaga júnior, web ou front-end, em São Paulo.">
+<meta property="og:image" content="https://kevensouza.vercel.app/assets/images/og-portfolio.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Keven Souza, desenvolvimento web em formação">
+<meta property="og:image:alt" content="Keven Souza, desenvolvimento web, com a tela do Painel Jurídico">
 <meta name="twitter:card" content="summary_large_image">
-
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/icons/favicon.svg">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/styles.css?v=2026-12-27b"></head><body>
+<a class="pula" href="#painel">Ir para os projetos</a>
+<canvas class="campo" aria-hidden="true"></canvas>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=2026-12-pranchas-v3">
-<script>
-  try {
-    var temaSalvo = localStorage.getItem('keven-portfolio-theme');
-    if (temaSalvo === 'dark' || temaSalvo === 'light') document.documentElement.dataset.theme = temaSalvo;
-  } catch (erro) {}
-</script>
-</head>
+<header class="topo" data-z="h"><div class="w"><a class="eu" href="#inicio"><img src="assets/site/keven-rosto2.jpg" width="160" height="160" alt=""><b>Keven<span> Souza</span></b></a><nav aria-label="Seções"><a href="#historia">Trajetória</a><a href="#painel">Painel</a><a href="#loja">Loja</a><a href="#radar">Radar</a><div class="idi"><button class="ib" aria-expanded="false" aria-controls="idm" aria-label="Idioma: português"><span>PT</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><ul id="idm" hidden>
+<li><button data-l="pt" lang="pt-BR">Português</button></li>
+<li><button data-l="en" lang="en">English</button></li>
+<li><button data-l="es" lang="es">Español</button></li></ul></div><button class="tema" aria-label="Ativar modo escuro"><svg class="lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 15.6A8.7 8.7 0 0 1 8.4 3.4 8.9 8.9 0 1 0 20.6 15.6Z"/></svg><svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></svg></button><a class="bt b1" href="#contato">Contato</a></nav></div></header>
 
-<body>
-<canvas class="space-field" data-space-field aria-hidden="true"></canvas>
+<main id="inicio">
 
-<a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+<section class="her" data-z="h"><div class="w"><h1><small id="oi">Oi, eu sou o Keven.</small>Transformo problema do dia a dia em produto no&nbsp;ar.</h1>
+<div class="cena"><div class="mun"><div class="t0" aria-hidden="true"></div><figure class="t1"><img src="assets/site/pj-exec.webp" width="2200" height="1375" alt="Painel Jurídico, meu produto para escritórios de advocacia. Dados fictícios." fetchpriority="high"></figure><figure class="t2"><video src="assets/site/short.mp4" poster="assets/site/short.jpg" muted playsinline preload="metadata" aria-label="Vídeo curto feito no Radar Studio."></video></figure><button class="cor" aria-label="Coruja do Painel Jurídico: fazer acenar"></button></div></div>
+<div class="sob"><p class="sub">Estudo Análise e Desenvolvimento de Sistemas e já construo meus projetos com apoio de IA. Quero entrar na área e seguir carreira como desenvolvedor.</p>
+<div class="ac"><a class="bt b1" href="https://painel.isolutsoft.com.br/site/" target="_blank" rel="noopener">Conhecer o Painel<span class="so"> (abre em outra aba)</span></a><a class="bt b2 cv" href="assets/Keven-Souza-CV.pdf" download>Baixar currículo</a></div></div></div></section>
+<nav class="ir" data-z="h" aria-label="Projetos"><a href="#painel">Painel</a><a href="#loja">Loja</a><a href="#radar">Radar</a></nav>
+<div class="fat" data-z="h"><div class="w"><dl><div><dt>Procuro</dt><dd>Vaga júnior, web ou front-end</dd></div><div><dt>Trabalho com</dt><dd>React, TypeScript, JavaScript, HTML e CSS</dd></div><div><dt>Moro em</dt><dd>São Paulo</dd></div><div><dt>Inglês</dt><dd>Intermediário, com seis meses em Dublin</dd></div></dl></div></div>
 
-<!-- ============================================================
-     CABEÇALHO / NAVEGAÇÃO
-     ============================================================ -->
-<header class="site-header" id="topo">
-  <div class="wrap header-inner">
-    <a class="brand" href="#topo" data-scroll-top>
-      <span class="brand-mark" aria-hidden="true">
-        <span class="brand-mark-text">KS</span>
-        <img class="brand-avatar-photo" src="assets/images/keven-souza.jpg" alt="">
-      </span>
-      <span class="brand-name">Keven Souza</span>
-    </a>
+<section class="vir" data-z="f" id="historia"><div class="w"><h2 data-s>Passei 12 anos ouvindo quem usa. Agora eu construo.</h2></div>
+<div class="tra"><div class="pal0"><div class="w tg"><div class="ano" aria-hidden="true"><div class="nu"><span><s><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></s></span><span><s><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></s></span><span><s><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></s></span><span><s><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></s></span></div><div class="ag">Agora</div></div>
+<ol class="fs">
+<li class="on"><div class="fx0"><p class="qd">Fev/2014 a Set/2019</p><h3>De operador a analista</h3><p class="cg">Analista de Controldesk na System Interact e na Liderança Cobranças</p><p>Configurei discador, atendimento automático e CRM. Também treinei quem ia usar.</p></div><div class="ce" aria-hidden="true"><div class="hq"><svg class="des" viewBox="0 0 480 256" preserveAspectRatio="xMidYMax meet"><path class="ch" d="M6 252H474"/><g transform="translate(80 68)"><g class="e1"><rect class="tl" x="-66" y="-52" width="132" height="104" rx="14"/><g transform="translate(0 -26)"><rect class="zi " x="-46" y="-3" width="46" height="7" rx="3.5"/><rect class="tr0" x="14" y="-10" width="34" height="20" rx="10"/><circle class="kn kn0" cx="38" r="7"/></g><g transform="translate(0 2)"><rect class="zi " x="-46" y="-3" width="46" height="7" rx="3.5"/><rect class="tr0" x="14" y="-10" width="34" height="20" rx="10"/><circle class="kn kn1" cx="38" r="7"/></g><g transform="translate(0 30)"><rect class="zi " x="-46" y="-3" width="46" height="7" rx="3.5"/><rect class="tr0" x="14" y="-10" width="34" height="20" rx="10"/><circle class="kn kn2" cx="38" r="7"/></g></g></g><g transform="translate(80 172)"><g class="e1"><path class="co eu" d="M-46 78V62C-46 42-32 34-14 32H14C32 34 46 42 46 62V78Z"/><path class="p1 pz" d="M-9 16H9V33Q0 44-9 33Z"/><ellipse class="p1" rx="21" ry="25"/><path class="cb" d="M-22 1C-28-34 27-36 22 1C19-9 17-13 8-14C-3-11-13-14-17-10C-20-7-21-4-22 1Z"/><path class="cb" d="M-22-1C-23 34 23 34 22-1C20 9 17 13 11 11C5 8-5 8-11 11C-17 13-20 9-22-1Z"/><path class="so0" d="M-12-8q4-3 8-1M12-8q-4-3-8-1"/><g class="olho"><circle cx="-8" r="2.5"/><circle cx="8" r="2.5"/></g><path class="boca bk" d="M-6 13Q0 19 6 13"/></g></g><path class="zf" d="M152 84H196"/><path class="zg f1" pathLength="100" d="M152 84H196"/><g transform="translate(240 132)"><g class="e2 toca"><rect class="ap" x="-40" y="-76" width="80" height="150" rx="16"/><rect class="tl" x="-33" y="-66" width="66" height="130" rx="9"/><g class="zb"><circle r="25" cy="-18"/></g><g class="zc" transform="translate(0 -18)"><path d="M-11-9c-3 3-2 10 5 16s14 7 17 4l1-4-6-4-4 2c-3-1-6-4-7-7l2-4-4-6Z"/></g><rect class="zi " x="-20" y="26" width="40" height="7" rx="3.5"/><rect class="zi " x="-13" y="42" width="26" height="7" rx="3.5"/></g></g><path class="on0 e2" d="M186 88q-10 28 0 56M294 88q10 28 0 56"/><path class="zf" d="M304 84H340"/><path class="zg f2" pathLength="100" d="M304 84H340"/><g transform="translate(400 72)"><g class="e3"><path class="zn" d="M-38.0 -24.0H38.0a14 14 0 0 1 14 14V10.0a14 14 0 0 1-14 14H8L0 37.0L-8 24.0H-38.0a14 14 0 0 1-14-14V-10.0a14 14 0 0 1 14-14Z"/><text x="0" y="8" text-anchor="middle" data-w="94" class="zt">Alô?</text></g></g><g transform="translate(400 172)"><g class="e3"><path class="cc" d="M-27 44C-34-46 34-46 27 44Z"/><path class="co" d="M-46 78V62C-46 42-32 34-14 32H14C32 34 46 42 46 62V78Z"/><path class="p2 pz" d="M-9 16H9V33Q0 44-9 33Z"/><ellipse class="p2" rx="21" ry="25"/><path class="cc" d="M-23 6C-30-36 30-36 23 6C22-6 14-13 2-15C-8-12-20-8-23 6Z"/><g class="olho"><circle cx="-8" r="2.5"/><circle cx="8" r="2.5"/></g><path class="boca" d="M-6 13Q0 19 6 13"/><path class="fn" d="M-24 2V-6A24 26 0 0 1 24-6V2M-24 10Q-24 24-8 23"/><rect class="fr" x="-29" y="-6" width="9" height="19" rx="4.5"/><rect class="fr" x="20" y="-6" width="9" height="19" rx="4.5"/></g></g></svg><div class="lg"><b style="--n:0">Eu configurava o discador</b><b style="--n:1">O sistema fazia a ligação</b><b style="--n:2">O atendente conversava</b></div></div></div></li>
 
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principal">
-      <span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i></span>
-      <span class="nav-toggle-text">Menu</span>
-    </button>
+<li class=""><div class="fx0"><p class="qd">Set/2019 a Set/2020</p><h3>Achar onde quebrou</h3><p class="cg">Analista de Controldesk Jr. na Olos Tecnologia</p><p>Eu investigava o problema, ajustava a configuração e acompanhava os números de discagem e atendimento.</p></div><div class="ce" aria-hidden="true"><div class="hq"><svg class="des" viewBox="0 0 480 256" preserveAspectRatio="xMidYMax meet"><path class="ch" d="M6 252H474"/><g transform="translate(80 72)"><g class="e1"><path class="zr" d="M-52.0 -24.0H52.0a14 14 0 0 1 14 14V10.0a14 14 0 0 1-14 14H8L0 37.0L-8 24.0H-52.0a14 14 0 0 1-14-14V-10.0a14 14 0 0 1 14-14Z"/><text x="0" y="8" text-anchor="middle" data-w="118" class="zw">Caiu!</text></g></g><g transform="translate(80 172)"><g class="e1"><path class="cc" d="M-27 44C-34-46 34-46 27 44Z"/><path class="co" d="M-46 78V62C-46 42-32 34-14 32H14C32 34 46 42 46 62V78Z"/><path class="p2 pz" d="M-9 16H9V33Q0 44-9 33Z"/><ellipse class="p2" rx="21" ry="25"/><path class="cc" d="M-23 6C-30-36 30-36 23 6C22-6 14-13 2-15C-8-12-20-8-23 6Z"/><g class="olho"><circle cx="-8" r="2.5"/><circle cx="8" r="2.5"/></g><path class="boca" d="M-6 17Q0 11 6 17"/><path class="fn" d="M-24 2V-6A24 26 0 0 1 24-6V2M-24 10Q-24 24-8 23"/><rect class="fr" x="-29" y="-6" width="9" height="19" rx="4.5"/><rect class="fr" x="20" y="-6" width="9" height="19" rx="4.5"/></g></g><path class="zf" d="M154 72H176"/><path class="zg f1" pathLength="100" d="M154 72H176"/><path class="cano e2" d="M184 66H218M262 66H296"/><g transform="translate(240 66)"><g class="e2"><path class="caq" d="M-16-6L-4 5L4-6L16 5"/><path class="cok" d="M-22 0H22"/></g></g><path class="nos e2" d="M184 66h.1M296 66h.1"/><g transform="translate(240 66)"><g class="lupa"><circle class="lp" r="39"/><path class="lc" d="M28 28L50 50"/></g></g><g transform="translate(240 172)"><g class="e2"><path class="co eu" d="M-46 78V62C-46 42-32 34-14 32H14C32 34 46 42 46 62V78Z"/><path class="p1 pz" d="M-9 16H9V33Q0 44-9 33Z"/><ellipse class="p1" rx="21" ry="25"/><path class="cb" d="M-22 1C-28-34 27-36 22 1C19-9 17-13 8-14C-3-11-13-14-17-10C-20-7-21-4-22 1Z"/><path class="cb" d="M-22-1C-23 34 23 34 22-1C20 9 17 13 11 11C5 8-5 8-11 11C-17 13-20 9-22-1Z"/><path class="so0" d="M-12-8q4-3 8-1M12-8q-4-3-8-1"/><g class="olho"><circle cx="-8" r="2.5"/><circle cx="8" r="2.5"/></g><path class="boca bk" d="M-6 13Q0 19 6 13"/></g></g><path class="zf" d="M306 72H330"/><path class="zg f2" pathLength="100" d="M306 72H330"/><g transform="translate(400 142)"><g class="e3"><rect class="tl" x="-64" y="-92" width="128" height="152" rx="14"/><path class="pe0" d="M0 62V104M-30 107H30"/><rect class="ba" style="--i:0" x="-48" y="-40" width="19" height="82" rx="5"/><rect class="ba" style="--i:1" x="-22" y="12" width="19" height="30" rx="5"/><rect class="ba" style="--i:2" x="4" y="-22" width="19" height="64" rx="5"/><rect class="ba" style="--i:3" x="30" y="-40" width="19" height="82" rx="5"/></g></g><g transform="translate(456 50) scale(1.25)"><g class="zp e4"><circle class="zb" r="12"/><path class="zv" d="M-5.5 .5l3.8 3.8L5.5-4"/></g></g></svg><div class="lg"><b style="--n:0">A ligação caía</b><b style="--n:1">Eu achava a causa</b><b style="--n:2">Conferia nos números</b></div></div></div></li>
 
-    <nav class="nav" id="nav-principal" aria-label="Navegação principal">
-      <ul>
-        <li><a href="#evolucao">Evolução</a></li>
-        <li><a href="#projetos">Projetos</a></li>
-        <li><a href="#metodo">Método</a></li>
-        <li><a href="#stack">Stack</a></li>
-        <li><a href="#experiencia">Experiência</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </nav>
+<li class=""><div class="fx0"><p class="qd">Out/2020 a Nov/2021</p><h3>A ponte entre dois lados</h3><p class="cg">Analista Pleno de Customer Experience na Olos</p><p>Eu ouvia o problema de quem operava e explicava para o time técnico. Também treinei clientes no uso da plataforma.</p></div><div class="ce" aria-hidden="true"><div class="hq"><svg class="des" viewBox="0 0 480 256" preserveAspectRatio="xMidYMax meet"><path class="ch" d="M6 252H474"/><g transform="translate(80 70)"><g class="e1"><path class="zn" d="M-52.0 -28.0H52.0a14 14 0 0 1 14 14V14.0a14 14 0 0 1-14 14H8L0 41.0L-8 28.0H-52.0a14 14 0 0 1-14-14V-14.0a14 14 0 0 1 14-14Z"/><text x="0" y="8" text-anchor="middle" data-w="118" class="zt">Travou!</text></g></g><g transform="translate(80 172)"><g class="e1"><path class="cc" d="M-27 44C-34-46 34-46 27 44Z"/><path class="co" d="M-46 78V62C-46 42-32 34-14 32H14C32 34 46 42 46 62V78Z"/><path class="p2 pz" d="M-9 16H9V33Q0 44-9 33Z"/><ellipse class="p2" rx="21" ry="25"/><path class="cc" d="M-23 6C-30-36 30-36 23 6C22-6 14-13 2-15C-8-12-20-8-23 6Z"/><g class="olho"><circle cx="-8" r="2.5"/><circle cx="8" r="2.5"/></g><path class="boca" d="M-6 17Q0 11 6 17"/></g></g><path class="zf" d="M152 70H172"/><path class="zg f1" pathLength="100" d="M152 70H172"/><g transform="translate(240 68)"><g class="e2"><rect class="tl" x="-62" y="-58" width="124" height="116" rx="14"/><path class="rab" d="M-42-20q10-22 20 0t20 0t20 0t20 0M-42 14q10-22 20 0t20 0t20 0t20 0"/><g class="it" style="--i:0"><circle class="zb" cx="-40" cy="-30" r="8"/><path class="zv" d="M-44 -30l3 3l5-6"/><rect class="zi " x="-22" y="-33.5" width="66" height="7" rx="3.5"/></g><g class="it" style="--i:1"><circle class="zb" cx="-40" cy="0" r="8"/><path class="zv" d="M-44 0l3 3l5-6"/><rect class="zi " x="-22" y="-3.5" width="48" height="7" rx="3.5"/></g><g class="it" style="--i:2"><circle class="zb" cx="-40" cy="30" r="8"/><path class="zv" d="M-44 30l3 3l5-6"/><rect class="zi " x="-22" y="26.5" width="58" height="7" rx="3.5"/></g></g></g><g transform="translate(240 172)"><g class="e2"><path class="co eu" d="M-46 78V62C-46 42-32 34-14 32H14C32 34 46 42 46 62V78Z"/><path class="p1 pz" d="M-9 16H9V33Q0 44-9 33Z"/><ellipse class="p1" rx="21" ry="25"/><path class="cb" d="M-22 1C-28-34 27-36 22 1C19-9 17-13 8-14C-3-11-13-14-17-10C-20-7-21-4-22 1Z"/><path class="cb" d="M-22-1C-23 34 23 34 22-1C20 9 17 13 11 11C5 8-5 8-11 11C-17 13-20 9-22-1Z"/><path class="so0" d="M-12-8q4-3 8-1M12-8q-4-3-8-1"/><g class="olho"><circle cx="-8" r="2.5"/><circle cx="8" r="2.5"/></g><path class="boca bk" d="M-6 13Q0 19 6 13"/></g></g><path class="zf" d="M308 70H330"/><path class="zg f2" pathLength="100" d="M308 70H330"/><g transform="translate(400 70)"><g class="e3"><rect class="tl" x="-64" y="-56" width="128" height="112" rx="14"/><path class="cd0" d="M-20-14L-38 6L-20 26M20-14L38 6L20 26M7-20L-7 32"/></g></g><g transform="translate(400 172)"><g class="e3"><path class="co" d="M-46 78V62C-46 42-32 34-14 32H14C32 34 46 42 46 62V78Z"/><path class="p3 pz" d="M-9 16H9V33Q0 44-9 33Z"/><ellipse class="p3" rx="21" ry="25"/><path class="cc" d="M-23 0C-30-26-14-36 0-32C16-38 30-24 23 0C20-12 12-12 6-17C-2-10-16-14-23 0Z"/><g class="olho"><circle cx="-8" r="2.5"/><circle cx="8" r="2.5"/></g><path class="boca" d="M-6 13Q0 19 6 13"/><path class="fn" d="M-15-1a7 6 0 1 0 14 0a7 6 0 1 0-14 0M1-1a7 6 0 1 0 14 0a7 6 0 1 0-14 0" style="stroke-width:2.2"/></g></g><g transform="translate(456 20) scale(1.25)"><g class="zp e4"><circle class="zb" r="12"/><path class="zv" d="M-5.5 .5l3.8 3.8L5.5-4"/></g></g></svg><div class="lg"><b style="--n:0">O cliente contava o problema</b><b style="--n:1">Eu organizava e explicava</b><b style="--n:2">O time técnico resolvia</b></div></div></div></li>
 
-    <div class="language-switcher" aria-label="Idioma do portfólio">
-      <span class="language-label mono">Idioma</span>
-      <a class="language-option is-active" href="?lang=pt" data-language="pt" aria-current="true" aria-label="Português, idioma atual">PT</a>
-      <a class="language-option" href="?lang=en" data-language="en" aria-label="English">EN</a>
-      <a class="language-option" href="?lang=es" data-language="es" aria-label="Español">ES</a>
-    </div>
-    <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Ativar tema espacial">
-      <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 15.6A8.7 8.7 0 0 1 8.4 3.4 8.9 8.9 0 1 0 20.6 15.6Z"></path></svg>
-      <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>
-    </button>
-  </div>
-</header>
+<li class=""><div class="fx0"><p class="qd">Dez/2021 a Set/2026</p><h3>Do pedido ao SOW</h3><p class="cg">Customer Success Specialist na Olos, em soluções e pré-vendas</p><p>Cada pedido virava um SOW, o documento que define solução, regras, responsáveis e validação. O esforço eu estimava com o time técnico.</p></div><div class="ce" aria-hidden="true"><div class="hq"><svg class="des" viewBox="0 0 480 256" preserveAspectRatio="xMidYMax meet"><path class="ch" d="M6 252H474"/><g transform="translate(76 64)"><g class="e1"><path class="zn" d="M-52.0 -38.0H52.0a14 14 0 0 1 14 14V24.0a14 14 0 0 1-14 14H8L0 51.0L-8 38.0H-52.0a14 14 0 0 1-14-14V-24.0a14 14 0 0 1 14-14Z"/><text x="0" y="-6" text-anchor="middle" data-w="120" class="zt">Dá para</text><text x="0" y="22" text-anchor="middle" data-w="120" class="zt">fazer?</text></g></g><g transform="translate(76 172)"><g class="e1"><path class="co" d="M-46 78V62C-46 42-32 34-14 32H14C32 34 46 42 46 62V78Z"/><path class="p1 pz" d="M-9 16H9V33Q0 44-9 33Z"/><ellipse class="p1" rx="21" ry="25"/><path class="cg0" d="M-22-2C-24-34 24-34 22-2C18-14 10-17 0-17C-10-17-18-14-22-2Z"/><g class="olho"><circle cx="-8" r="2.5"/><circle cx="8" r="2.5"/></g><path class="boca" d="M-5 15H5"/></g></g><path class="zf" d="M148 66H160"/><path class="zg f1" pathLength="100" d="M148 66H160"/><g transform="translate(240 70)"><g class="e2"><path class="pap" d="M-70-66H48L72-42V66H-70Z"/><path class="dob" d="M48-66V-42H72Z"/><text x="-56" y="-33" text-anchor="start" data-w="90" class="zt zk">SOW</text><g class="it" style="--i:0"><text x="-56" y="-4" text-anchor="start" data-w="96" class="zt zl0">Solução</text><path class="zv0" d="M46 -10l5 5l9-10"/></g><g class="it" style="--i:1"><text x="-56" y="24" text-anchor="start" data-w="96" class="zt zl0">Regras</text><path class="zv0" d="M46 18l5 5l9-10"/></g><g class="it" style="--i:2"><text x="-56" y="52" text-anchor="start" data-w="96" class="zt zl0">Validação</text><path class="zv0" d="M46 46l5 5l9-10"/></g></g></g><g transform="translate(240 172)"><g class="e2"><path class="co eu" d="M-46 78V62C-46 42-32 34-14 32H14C32 34 46 42 46 62V78Z"/><path class="p1 pz" d="M-9 16H9V33Q0 44-9 33Z"/><ellipse class="p1" rx="21" ry="25"/><path class="cb" d="M-22 1C-28-34 27-36 22 1C19-9 17-13 8-14C-3-11-13-14-17-10C-20-7-21-4-22 1Z"/><path class="cb" d="M-22-1C-23 34 23 34 22-1C20 9 17 13 11 11C5 8-5 8-11 11C-17 13-20 9-22-1Z"/><path class="so0" d="M-12-8q4-3 8-1M12-8q-4-3-8-1"/><g class="olho"><circle cx="-8" r="2.5"/><circle cx="8" r="2.5"/></g><path class="boca bk" d="M-6 13Q0 19 6 13"/></g></g><g transform="translate(296 166)"><g class="lap"><g transform="rotate(38)"><rect class="lz" x="-6" y="-40" width="12" height="44" rx="3"/><path class="lz2" d="M-6-40L0-54L6-40Z"/></g></g></g><path class="zf" d="M320 66H336"/><path class="zg f2" pathLength="100" d="M320 66H336"/><g transform="translate(404 62)"><g class="car"><rect class="cbo" x="-64" y="-23" width="128" height="46" rx="11"/><text x="0" y="8" text-anchor="middle" data-w="114" class="zt">Aprovado</text></g></g><g transform="translate(404 172)"><g class="e3"><path class="co" d="M-46 78V62C-46 42-32 34-14 32H14C32 34 46 42 46 62V78Z"/><path class="p1 pz" d="M-9 16H9V33Q0 44-9 33Z"/><ellipse class="p1" rx="21" ry="25"/><path class="cg0" d="M-22-2C-24-34 24-34 22-2C18-14 10-17 0-17C-10-17-18-14-22-2Z"/><g class="olho"><circle cx="-8" r="2.5"/><circle cx="8" r="2.5"/></g><path class="boca" d="M-6 13Q0 19 6 13"/></g></g></svg><div class="lg"><b style="--n:0">O cliente fazia o pedido</b><b style="--n:1">Eu escrevia o SOW</b><b style="--n:2">Ele revisava e aprovava</b></div></div></div></li>
 
-<main id="conteudo">
+<li class=""><div class="fx0"><p class="qd">Dez/2021 a Set/2026</p><h3>Testar antes de prometer</h3><p class="cg">Customer Success Specialist na Olos, em soluções e pré-vendas</p><p>Eu lia a documentação e testava a integração antes de dizer que dava: APIs REST e SOAP, no Postman e no SoapUI.</p></div><div class="ce" aria-hidden="true"><div class="hq"><svg class="des" viewBox="0 0 480 256" preserveAspectRatio="xMidYMax meet"><path class="ch" d="M6 252H474"/><g transform="translate(80 68)"><g class="e1"><path class="pap" d="M-52-58H34L54-38V60H-52Z"/><path class="dob" d="M34-58V-38H54Z"/><text x="-38" y="-22" text-anchor="start" data-w="60" class="zt zk">API</text><rect class="zi le" style="--i:0" x="-38" y="-4" width="76" height="7" rx="3.5"/><rect class="zi le" style="--i:1" x="-38" y="14" width="58" height="7" rx="3.5"/><rect class="zi le" style="--i:2" x="-38" y="32" width="70" height="7" rx="3.5"/></g></g><g transform="translate(80 172)"><g class="e1"><path class="co eu" d="M-46 78V62C-46 42-32 34-14 32H14C32 34 46 42 46 62V78Z"/><path class="p1 pz" d="M-9 16H9V33Q0 44-9 33Z"/><ellipse class="p1" rx="21" ry="25"/><path class="cb" d="M-22 1C-28-34 27-36 22 1C19-9 17-13 8-14C-3-11-13-14-17-10C-20-7-21-4-22 1Z"/><path class="cb" d="M-22-1C-23 34 23 34 22-1C20 9 17 13 11 11C5 8-5 8-11 11C-17 13-20 9-22-1Z"/><path class="so0" d="M-12-8q4-3 8-1M12-8q-4-3-8-1"/><g class="olho"><circle cx="-8" r="2.5"/><circle cx="8" r="2.5"/></g><path class="boca bk" d="M-6 13Q0 19 6 13"/></g></g><path class="zf" d="M144 100H164"/><path class="zg f1" pathLength="100" d="M144 100H164"/><g transform="translate(240 118)"><g class="e2"><rect class="tl" x="-70" y="-84" width="140" height="162" rx="14"/><path class="pe0" d="M0 80V128M-32 131H32"/><rect class="et0" x="-60" y="-68" width="56" height="30" rx="8"/><text x="-32" y="-46" text-anchor="middle" data-w="54" class="zm">REST</text><rect class="et0" x="4" y="-68" width="56" height="30" rx="8"/><text x="32" y="-46" text-anchor="middle" data-w="54" class="zm">SOAP</text><rect class="zi " x="-56" y="-22" width="100" height="7" rx="3.5"/><rect class="zi " x="-56" y="-4" width="72" height="7" rx="3.5"/><rect class="zb env" x="-56" y="24" width="112" height="38" rx="11"/><path class="sv" d="M-14 43H12M3 34l10 9l-10 9"/></g></g><path class="zf" d="M318 138H346"/><path class="zg f2" pathLength="100" d="M318 138H346"/><path class="zf" d="M318 156H346"/><path class="zg f3" pathLength="100" d="M346 156H318"/><g transform="translate(408 176)"><g class="e3"><rect class="rk" x="-56" y="-46" width="112" height="34" rx="9"/><circle class="zb led" style="--i:0" cx="-38" cy="-29" r="5"/><rect class="zi " x="-20" y="-32.5" width="58" height="7" rx="3.5"/><rect class="rk" x="-56" y="-6" width="112" height="34" rx="9"/><circle class="zb led" style="--i:1" cx="-38" cy="11" r="5"/><rect class="zi " x="-20" y="7.5" width="58" height="7" rx="3.5"/><rect class="rk" x="-56" y="34" width="112" height="34" rx="9"/><circle class="zb led" style="--i:2" cx="-38" cy="51" r="5"/><rect class="zi " x="-20" y="47.5" width="58" height="7" rx="3.5"/></g></g><g transform="translate(408 74)"><g class="er4"><rect class="zr" x="-52" y="-24" width="104" height="48" rx="12"/><text x="0" y="9" text-anchor="middle" data-w="92" class="zw zm">Erro</text></g></g><g transform="translate(408 74)"><g class="ok2"><rect class="zb" x="-62" y="-24" width="124" height="48" rx="12"/><text x="0" y="9" text-anchor="middle" data-w="114" class="zo zm">200 OK</text></g></g></svg><div class="lg"><b style="--n:0">Eu lia o manual</b><b style="--n:1">Testava a integração</b><b style="--n:2">E via se funcionava</b></div></div></div></li>
 
-  <!-- ============================================================
-       HERO
-       ============================================================ -->
-  <section class="hero" aria-labelledby="hero-titulo">
-    <canvas class="hero-canvas" data-hero-canvas aria-hidden="true"></canvas>
-    <div class="wrap hero-grid">
+<li class=""><div class="fx0"><p class="qd">Desde 2025</p><h3>Faculdade e produto no ar</h3><p class="cg">Análise e Desenvolvimento de Sistemas, 4º semestre</p><p>Voltei a estudar para construir o que eu antes só explicava. Em 2026, coloquei o Painel Jurídico no ar.</p></div><div class="ce" aria-hidden="true"><div class="q5"><pre><span style="--n:0"><i>const</i> <em>cents</em> = (value) =&gt;</span>
+<span style="--n:1">  Math.<em>round</em>(</span>
+<span style="--n:2">    <em>Number</em>(value) * 100</span>
+<span style="--n:3">  );</span>
+<span style="--n:4"><i>if</i> (row.state === "overdue")</span>
+<span style="--n:5">  overdue += <em>cents</em>(row.pending_amount);</span></pre><img src="assets/site/pj-hoje.webp" width="2200" height="1375" loading="lazy" alt=""></div></div></li></ol>
+<div class="ei" role="group" aria-label="Fases da trajetória"><button aria-label="2014: De operador a analista" data-n="De operador a analista"><i></i><span>2014</span></button><button aria-label="2019: Achar onde quebrou" data-n="Achar onde quebrou"><i></i><span>2019</span></button><button aria-label="2020: A ponte entre dois lados" data-n="A ponte entre dois lados"><i></i><span>2020</span></button><button aria-label="2021: Do pedido ao SOW" data-n="Do pedido ao SOW"><i></i><span>2021</span></button><button aria-label="2025: Faculdade e produto no ar" data-n="Faculdade e produto no ar"><i></i><span>2025</span></button></div></div></div></div></section>
 
-      <div class="hero-main">
-        <h1 id="hero-titulo">Keven Souza</h1>
-        <p class="hero-role">Desenvolvimento Web em formação</p>
-        <p class="mono hero-stack">JavaScript · React · TypeScript · APIs · Testes · Git</p>
+<section class="dent" data-z="f2" id="painel"><div class="fx"><div class="w g"><div><h2>Painel Jurídico</h2><p class="in">Prazos, casos e honorários de um escritório de advocacia em um só lugar. Role para abrir o sistema por dentro.</p><ol class="et">
 
-        <div class="hero-text">
-          <p class="lead">
-            Profissional com mais de 12 anos de atuação em tecnologia e
-            sistemas. Minha trajetória começou em funções técnicas: configuração
-            de plataformas, testes, suporte operacional, treinamento e
-            planejamento de estratégias de operação.
-          </p>
-          <p>
-            Nos últimos anos, minha atuação passou a envolver pré-vendas
-            técnicas, levantamento de requisitos, desenho de soluções, APIs,
-            testes e homologação em ambientes SaaS. Hoje curso Análise e
-            Desenvolvimento de Sistemas e aprofundo essa experiência na prática:
-            defino a lógica e as regras, conduzo a implementação com apoio de IA,
-            testo e reviso o resultado em projetos próprios.
-          </p>
-        </div>
+<li class="on"><h3><button>O que a pessoa vê</button></h3><div class="d"><p>O dia começa pelo que vence primeiro. Quem advoga não precisa procurar.</p></div></li>
 
-        <div class="cta-row">
-          <a class="btn btn-primary" href="#projetos">Ver projetos</a>
-          <a class="btn" href="assets/Keven-Souza-CV.pdf" download data-cv-download>Baixar currículo</a>
-        </div>
-      </div>
+<li><h3><button>A conta por trás</button></h3><div class="d"><p>Somo o dinheiro em centavos inteiros. Assim, nenhuma parcela perde um centavo no caminho.</p></div></li>
 
-      
+<li><h3><button>Quem pode ver</button></h3><div class="d"><p>O próprio banco confere se a pessoa faz parte do escritório, mesmo que a tela falhe.</p></div></li>
 
-    </div>
+<li><h3><button>Como eu sei que funciona</button></h3><div class="d"><p>São mais de 3.700 testes que rodam sozinhos. Estes três são do projeto.</p></div></li></ol></div>
+<div class="pilha">
+<div class="ca c1"><picture><source media="(max-width:860px)" srcset="assets/site/m-pj-hoje.webp"><img src="assets/site/pj-hoje.webp" alt="Tela Hoje do Painel Jurídico, com vencidos no topo. Dados fictícios."></picture></div>
+<div class="ca c2 cod"><b>Regra em TypeScript</b><pre><i>const</i> <em>cents</em> = (value: <i>string</i>) =>
+  Math.<em>round</em>(<em>Number</em>(value) * 100);
 
-    <div class="wrap">
-      <ul class="figures">
-        <li><strong>+12 anos</strong><span>atuação em tecnologia e sistemas</span></li>
-        <li><strong>ADS</strong><span>4º semestre</span></li>
-        <li><strong>3 projetos próprios</strong><span>em desenvolvimento</span></li>
-      </ul>
-    </div>
-  </section>
+<i>if</i> (row.state === "overdue")
+  overdue += <em>cents</em>(
+    row.pending_amount);</pre></div>
+<div class="ca c3 cod"><b>Permissão no PostgreSQL</b><pre><i>create policy</i>
+  "legal_clients_member_select"
+  <i>on</i> public.legal_clients
+  <i>for select to</i> authenticated
+  <i>using</i> (<em>is_workspace_member</em>(
+    workspace_id));</pre></div>
+<div class="ca c4 cod"><b>Testes automatizados</b><ul>
+<li>converte para centavos inteiros sem erro de ponto flutuante</li>
+<li>recebido + vencido + a vencer = previsto após taxas</li>
+<li>isolamento entre escritórios</li></ul></div></div></div></div></section>
+<div class="dep" data-z="f2"><div class="w">
+<div class="reg" data-s><div><h3>Teste uma regra do Painel</h3><p>Dividir R$ 1.000 em 3 parece fácil, até sumir um centavo. No Painel, a última parcela acerta a diferença. O código desta conta aparece junto, em centavos.</p>
+<div class="ctl sj"><label for="val"><span id="vl">Honorário</span> <output id="vo" for="val" aria-live="off">R$ 1.000</output></label><input type="range" id="val" aria-labelledby="vl" aria-valuetext="1.000 reais" min="500" max="10000" step="500" value="1000"><div class="qt"><span id="ql">Parcelas</span><button id="men" aria-label="Menos uma parcela">−</button><output id="qo" aria-labelledby="ql" aria-live="off">3</output><button id="mai" aria-label="Mais uma parcela">+</button></div></div></div>
+<div class="res"><ol id="chs" class="gde">
+<li>1ª<b>R$ 333,33</b></li>
+<li>2ª<b>R$ 333,33</b></li>
+<li class="ult">3ª<b>R$ 333,34</b></li></ol><dl><div><dt>Todas iguais somam</dt><dd id="cm">R$ 999,99</dd><dd class="mn" id="cd">falta 1 centavo</dd></div><div class="ok"><dt>Com a regra do Painel</dt><dd id="rg">R$ 1.000,00</dd><dd class="mn">fecha exato</dd></div></dl><pre class="cta" aria-label="Código desta conta"><code id="cta">base   = Math.round(100000 / 3)  // 33333
+ultima = 100000 - 33333 * 2      // 33334</code></pre><span class="so" aria-live="polite" id="avr"></span></div></div>
+<div class="not" data-s><div><h3>Recebimento errado não se apaga</h3><p>O sistema registra um estorno e guarda a história. Dá mais trabalho, mas ninguém fica com um saldo sem explicação.</p></div><div><h3>Demorei a anotar as decisões</h3><p>Perdi tempo rediscutindo o que já estava resolvido. Hoje eu anotaria cada uma desde o primeiro dia.</p></div></div>
+<div class="lk" data-s><p>Eu defini o produto e as regras, conduzi a implementação com apoio de IA, testei e revisei. O código é privado, mas dá para ler como ele foi construído.</p><div class="ac"><a class="bt b3" href="https://painel.isolutsoft.com.br/site/" target="_blank" rel="noopener">Conhecer o Painel<span class="so"> (abre em outra aba)</span></a><a class="bt b2" href="https://github.com/kevensouza-dev/painel-juridico-showcase" target="_blank" rel="noopener">Ler como foi feito</a></div></div></div></div>
 
-  <!-- ============================================================
-       01 · MINHA EVOLUÇÃO — seção central do site
-       ============================================================ -->
-  <section class="section" id="evolucao" aria-labelledby="evolucao-titulo">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="section-index mono">01</p>
-        <h2 id="evolucao-titulo">Minha evolução</h2>
-        <p class="section-intro">
-          Não aprendi desenvolvimento de forma linear. Aprendi resolvendo os
-          problemas que os meus próprios projetos criaram. Cada fase começou
-          quando a anterior deixou de dar conta.
-        </p>
-      </div>
+<section class="loj" data-z="c1" id="loja"><div class="w"><div class="cab"><h2 data-s>Loja de motopeças</h2><p data-s>Projeto de cliente. A loja vendia no balcão, com estoque e preço em um sistema antigo que não podia ser trocado. Construí a loja online e o painel da equipe em cima dele.</p></div>
+<div class="abas sj" role="group" aria-label="Telas da loja" data-s><button aria-pressed="true">Início</button><button aria-pressed="false">Catálogo</button><button aria-pressed="false">Equipe</button></div>
+<div class="vit" data-s><div class="gr"><img class="on" src="assets/site/lj-inicio.webp" width="1800" height="1125" alt="Início da loja: busca, categorias e a chamada Compre online, retire na loja. Nome e dados fictícios."><img loading="lazy" src="assets/site/lj-catalogo.webp" width="1800" height="1125" alt="Catálogo com filtros por categoria, marca e disponibilidade."><img loading="lazy" src="assets/site/lj-equipe.webp" width="1800" height="1125" alt="Painel da equipe: pedidos atrasados, fila e próximos passos."></div><div class="pq"><img class="on" src="assets/site/lj-m-inicio.webp" alt="Início da loja no celular."><img loading="lazy" src="assets/site/lj-m-catalogo.webp" alt="Catálogo no celular."></div></div>
+<div class="not" data-s><div><h3>O navegador nunca decide o preço</h3><p>O pedido só nasce depois que o servidor confirma o pagamento no Mercado Pago e confere o estoque de novo.</p></div><div><h3>Eu devia ter perguntado antes</h3><p>Não havia API, e a integração precisou ser feita direto no banco de dados. Hoje essa seria a pergunta da primeira conversa.</p></div></div>
+<div class="lk" data-s><p>React, TypeScript, Node e SQL. São 255 testes que conferem as regras e 134 que usam a loja no navegador, como um cliente. Nome e dados trocados, e o código é do cliente.</p><div class="ac"><a class="bt b3" href="https://github.com/kevensouza-dev/portfolio-loja-motopecas" target="_blank" rel="noopener">Ler como foi feito</a></div></div></div></section>
 
-      <ol class="timeline">
+<section class="rad" data-z="c2" id="radar"><div class="w"><div class="cab"><h2 data-s>Radar Studio</h2><p data-s>Fazer um vídeo curto exige pular de programa em programa. Então criei o meu: ele vai do assunto ao vídeo agendado, e me espera quando preciso conferir.</p></div>
+<div class="apa" data-s><div class="tl"><picture><source media="(max-width:860px)" srcset="assets/site/m-rs-busca.webp"><img loading="lazy" src="assets/site/rs-busca.webp" width="2200" height="1375" alt="Radar Studio: assuntos em alta, cada um com a sua temperatura. Canais e números inventados."></picture></div><div class="fone"><video src="assets/site/short.mp4" poster="assets/site/short.jpg" muted loop playsinline preload="metadata" aria-label="Vídeo curto feito no Radar Studio: a Terra vista do espaço no começo do verão."></video><button class="pau" aria-label="Reproduzir vídeo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button></div></div>
+<div class="lin" aria-hidden="true"><div class="fa">Cena<div class="tr"><img src="assets/site/c0.jpg" alt=""><img src="assets/site/c7.jpg" alt=""><img src="assets/site/c1.jpg" alt=""><img src="assets/site/c6.jpg" alt=""><img src="assets/site/c3.jpg" alt=""></div></div><div class="fa">Voz<div class="tr voz"></div></div><div class="fa">Legenda<div class="tr leg"><b>Hoje, às 17h50</b><b>horário de Brasília</b><b>começa o verão</b></div></div><div class="fa">Agenda<div class="tr pub"><b>Amanhã, 11:30</b></div></div></div>
+<div class="not"><div><h3>O mesmo vídeo não sobe duas vezes</h3><p>Se o envio cai no meio, o app consulta o canal antes de tentar de novo.</p></div><div><h3>No meu computador funcionava</h3><p>Ali tudo já estava liberado. Hoje eu testaria desde cedo como quem acabou de instalar, sem nenhuma permissão dada.</p></div></div>
+<div class="lk"><p>Python, JavaScript, ffmpeg e a API do YouTube. Uso no dia a dia, e nada sai sem eu assistir. Na tela, canais e números são inventados.</p></div></div></section>
 
-        <!-- FASE 1 -->
-        <li class="phase">
-          <div class="phase-meta">
-            <p class="mono phase-number">Fase 01</p>
-            <h3 class="phase-project">Painel de Dívidas</h3>
-            <p class="mono phase-stack">HTML · CSS · JavaScript</p>
-          </div>
-          <div class="phase-body">
-            <h4 class="phase-title">O primeiro laboratório</h4>
-            <p class="phase-jump"><span class="mono">O salto técnico</span> Interface, estado e as primeiras regras de cálculo que eu precisei definir e conferir.</p>
-            <p>
-              Um painel para organizar dívidas, parcelas e pagamentos. O fluxo
-              era simples: ideia, alteração nos arquivos, conferência na tela.
-              Foi ali que encostei pela primeira vez em interface, estado,
-              persistência local e regra de cálculo.
-            </p>
-            <ul class="marks">
-              <li>HTML, CSS e JavaScript diretos, sem framework e sem build.</li>
-              <li>Estado da aplicação e persistência local no navegador.</li>
-              <li>Primeiros fluxos e regras: parcelas, saldos e pagamentos.</li>
-            </ul>
-          </div>
-        </li>
+<section class="fim" data-z="f"><div class="w"><div class="div"><div data-s><h2>Onde tudo começou</h2><p>O Painel de Dívidas foi meu primeiro projeto. Mostra quanto falta e em que mês a dívida acaba, com HTML, CSS e JavaScript puros. As regras de dinheiro dele abriram caminho para o Painel Jurídico.</p></div><div class="ft" data-s><img loading="lazy" src="assets/site/plate-vertice-2000.webp" alt="Painel de Dívidas, com saldo em aberto e próximas parcelas."></div></div>
+<div class="sab"><div data-s><h3>Uso no dia a dia</h3><p>JavaScript, TypeScript, React, HTML, CSS, Git e APIs REST. Para testar, Playwright e Vitest.</p><a class="elo" href="https://github.com/kevensouza-dev/keven-portfolio" target="_blank" rel="noopener">Ler o código deste site</a></div><div data-s><h3>Estou aprofundando</h3><p>Node.js, Supabase e PostgreSQL. Já uso nos projetos, com a documentação ao lado.</p></div><div data-s><h3>IA com critério</h3><p>Escrevo o problema e a regra antes. Ela implementa comigo, e eu testo, reviso e decido.</p></div></div></div></section>
 
-        <!-- FASE 2 -->
-        <li class="phase">
-          <div class="phase-meta">
-            <p class="mono phase-number">Fase 02</p>
-            <h3 class="phase-project">Painel Jurídico</h3>
-            <p class="mono phase-stack">JavaScript · Supabase · PostgreSQL · Vitest · Playwright</p>
-          </div>
-          <div class="phase-body">
-            <h4 class="phase-title">Quando a regra saiu da tela</h4>
-            <p class="phase-jump"><span class="mono">O salto técnico</span> Regra de negócio separada da interface, testes, persistência, banco e segurança.</p>
-            <p>
-              Um workspace para advogado autônomo e escritório pequeno. Casos,
-              prazos, honorários, parcelas, recebimentos, estornos e repasses
-              não cabiam mais dentro das funções da interface. Separei o que
-              decide do que desenha: a regra virou módulo puro, testável em
-              Node.js, e o banco passou a validar e isolar os dados.
-            </p>
-            <ul class="marks">
-              <li>Regra de negócio fora da interface, em módulos puros com teste unitário.</li>
-              <li>Histórico financeiro append-only: erro se corrige por registro novo, nunca por sobrescrita.</li>
-              <li>PostgreSQL com isolamento por conta e políticas de acesso por linha.</li>
-            </ul>
-          </div>
-        </li>
-
-        <!-- FASE 3 -->
-        <li class="phase phase--branch phase--branch-a">
-          <div class="phase-meta">
-            <p class="mono phase-number">Fase 03</p>
-            <h3 class="phase-project">Segundo Cérebro</h3>
-            <p class="mono phase-stack">Decisions · Lessons · Skills · Agents</p>
-          </div>
-          <div class="phase-body">
-            <h4 class="phase-title">O problema deixou de ser gerar código</h4>
-            <p class="phase-jump"><span class="mono">O salto técnico</span> Contexto persistente, decisões registradas, guardrails e gates humanos.</p>
-            <p>
-              Com o projeto grande, gerar código deixou de ser o gargalo. O
-              custo passou a ser reexplicar contexto a cada sessão, rediscutir
-              decisão já tomada e confiar em teste verde que não exercitava o
-              caminho real.
-              Passei a registrar decisões e aprendizados em uma base própria,
-              consultada antes de começar.
-            </p>
-            <ul class="marks">
-              <li>Decisão registrada com contexto, alternativas e consequência.</li>
-              <li>Guardrails para bloquear o que não pode acontecer sem autorização minha.</li>
-              <li>Gates humanos onde automação não deve decidir sozinha.</li>
-            </ul>
-          </div>
-        </li>
-
-        <!-- Conector: as fases 3 e 4 correram em paralelo -->
-        <li class="phase-link phase-link--branch">
-          <p>
-            As fases 3 e 4 amadureceram em paralelo. O e-commerce foi o primeiro
-            projeto a crescer já absorvendo os aprendizados que o Painel
-            Jurídico custou para produzir.
-          </p>
-        </li>
-
-        <!-- FASE 4 -->
-        <li class="phase phase--branch phase--branch-b">
-          <div class="phase-meta">
-            <p class="mono phase-number">Fase 04</p>
-            <h3 class="phase-project">E-commerce de Motopeças</h3>
-            <p class="mono phase-stack">React · TypeScript · Vite · Playwright · GitHub Actions</p>
-          </div>
-          <div class="phase-body">
-            <h4 class="phase-title">React e TypeScript com as lições já pagas</h4>
-            <p class="phase-jump"><span class="mono">O salto técnico</span> Componentização, tipagem, testes ponta a ponta, acessibilidade, CI e preparo para integrações.</p>
-            <p>
-              Aplicação web para a jornada de descoberta, pedido e retirada em
-              uma operação de motopeças. Nem tudo o que eu tinha aprendido antes
-              se aplicou, então cada aprendizado entrou com justificativa ou
-              ficou de fora. Aqui a tipagem passou a fazer parte do desenho:
-              contratos e estados de pedido estão descritos em TypeScript antes
-              de existir qualquer integração real.
-            </p>
-            <ul class="marks">
-              <li>React com componentes, hooks e providers; services, repositories e adapters separados.</li>
-              <li>Testes ponta a ponta com Playwright e verificação de acessibilidade com Axe.</li>
-              <li>Integração contínua no GitHub Actions e fronteira única preparada para ERP e gateway futuros.</li>
-            </ul>
-          </div>
-        </li>
-      </ol>
-
-      <!-- Resumo do percurso -->
-      <div class="path">
-        <h3 class="path-title mono">O percurso, em ordem</h3>
-        <ol class="path-steps mono">
-          <li>HTML, CSS e JavaScript</li>
-          <li>regras de negócio</li>
-          <li>interface separada da lógica</li>
-          <li>testes</li>
-          <li>persistência, banco e segurança</li>
-          <li>processo e contexto de trabalho</li>
-          <li>React e TypeScript</li>
-          <li>testes ponta a ponta, acessibilidade e CI</li>
-          <li>fronteiras para integração futura</li>
-        </ol>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       02 · PROJETOS
-       ============================================================ -->
-  <section class="section section-alt" id="projetos" aria-labelledby="projetos-titulo">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="section-index mono">02</p>
-        <h2 id="projetos-titulo">Projetos</h2>
-        <p class="section-intro">
-          Três projetos próprios em desenvolvimento ativo. São eles que puxam o que eu
-          estudo: cada funcionalidade nova traz um problema técnico que eu ainda
-          não tinha enfrentado.
-        </p>
-      </div>
-
-      <!-- ---------- PROJETO: E-COMMERCE DE MOTOPEÇAS ---------- -->
-      <article class="project-feature">
-        <div class="project-copy">
-          <p class="mono project-number">01</p>
-          <h3>E-commerce de Motopeças</h3>
-          <p class="mono project-stack">React · TypeScript · Vite · Playwright</p>
-          <p class="project-lead">
-            Aplicação web demonstrativa para descoberta de peças, pedido e retirada presencial.
-          </p>
-          <ul class="marks">
-            <li>Fluxo de catálogo, carrinho, checkout e retirada como parte de uma mesma jornada.</li>
-            <li>Regras de cotação tratadas antes de qualquer confirmação de pedido.</li>
-            <li>Testes, acessibilidade e GitHub Actions como apoio à validação.</li>
-          </ul>
-          <p class="project-case"><a class="link-arrow" href="https://github.com/kevensouza-dev/portfolio-loja-motopecas" target="_blank" rel="noopener noreferrer">Ver case técnico</a></p>
-        </div>
-        <div class="project-stage">
-        <div class="plate" data-plate data-plate-id="motopecas" data-plate-regions='[{"rotulo": "Filtros", "fx": 0, "fy": 82, "z": 2.4, "zm": 2.8, "legenda": "Categoria, marca e ordenação, mais três chaves: somente disponíveis, instalação disponível e ofertas.", "fxm": 0, "fym": 79}, {"rotulo": "Ficha da peça", "fx": 34, "fy": 79, "z": 2.6, "zm": 4.0, "legenda": "Cada peça declara marca, código e em quais modelos serve.", "fxm": 30, "fym": 84}, {"rotulo": "Sem estoque", "fx": 97, "fy": 79, "z": 2.6, "zm": 4.0, "legenda": "O que está sem estoque continua visível no catálogo, marcado como indisponível e sem botão de adicionar.", "fxm": 80, "fym": 84}]' style="--fx:0%;--fy:82%;--fxm:0%;--fym:79%;--z:2.4;--zm:2.8">
-          <figure class="plate-frame">
-            <div class="plate-viewport">
-              <img class="plate-img" src="assets/projects/plate-motopecas-1200.webp" srcset="assets/projects/plate-motopecas-1200.webp 1200w, assets/projects/plate-motopecas-2000.webp 2000w" sizes="(max-width: 860px) 92vw, 620px" width="2000" height="1250" alt="Catálogo da aplicação de motopeças: busca no topo, coluna de filtros à esquerda e grade de peças com marca, código, compatibilidade e preço." loading="lazy" decoding="async">
-            </div>
-            <figcaption class="plate-caption">
-              <span class="mono plate-eyebrow" data-plate-eyebrow>REGIÃO 01 / 03 · FILTROS</span>
-              <span class="plate-text" data-plate-text>Categoria, marca e ordenação, mais três chaves: somente disponíveis, instalação disponível e ofertas.</span>
-            </figcaption>
-          </figure>
-          <div class="plate-tabs" data-plate-tabs hidden></div>
-          <p class="mono plate-nota">Captura da aplicação · nome e identidade da loja substituídos</p>
-        </div>
-        </div>
-      </article>
-
-      <!-- ---------- PROJETO: PAINEL JURÍDICO ---------- -->
-      <article class="project-feature project-feature--reversed">
-        <div class="project-copy">
-          <p class="mono project-number">02</p>
-          <h3>Painel Jurídico</h3>
-          <p class="mono project-stack">React · TypeScript · Supabase · PostgreSQL · Vitest · Playwright</p>
-          <p class="project-lead">
-            Workspace jurídico em evolução, hoje em beta fechado com dados fictícios, para organizar casos, prazos, clientes, colaboração e rotinas financeiras.
-          </p>
-          <ul class="marks">
-            <li>Interface Lente em React para casos, prazos, clientes, parceiros e relatórios.</li>
-            <li>Financeiro por caso com parcelas, recebimentos, estornos, repasses e evolução temporal atualizada após cada operação.</li>
-            <li>Beta fechado autenticado, publicado separadamente e limitado a dados fictícios.</li>
-          </ul>
-          <p class="project-status mono">Beta fechado · dados fictícios</p>
-          <p class="project-case"><a class="link-arrow" href="https://github.com/kevensouza-dev/painel-juridico-showcase" target="_blank" rel="noopener noreferrer">Ver case técnico</a></p>
-        </div>
-        <div class="project-stage">
-        <div class="plate" data-plate data-plate-id="juridico" data-plate-regions='[{"rotulo": "Posição", "fx": 0, "fy": 0, "z": 1.8, "zm": 2.5, "legenda": "Quanto já entrou e quanto falta, com o total repartido entre recebido, a vencer e vencido.", "fxm": 0, "fym": 0}, {"rotulo": "Prazos", "fx": 100, "fy": 50, "z": 2.4, "zm": 3.0, "legenda": "Os prazos repartidos em cumpridos, a vencer, vencidos e sem data suficiente, com a contagem de cada faixa.", "fxm": 100, "fym": 50}, {"rotulo": "Em atraso", "fx": 98, "fy": 100, "z": 1.8, "zm": 2.9, "legenda": "Cada parcela em atraso aparece com o caso, o cliente e há quantos dias venceu.", "fxm": 66, "fym": 100}]' style="--fx:0%;--fy:0%;--fxm:0%;--fym:0%;--z:1.8;--zm:2.5">
-          <figure class="plate-frame">
-            <div class="plate-viewport">
-              <img class="plate-img" src="assets/projects/plate-juridico-1200.webp" srcset="assets/projects/plate-juridico-1200.webp 1200w, assets/projects/plate-juridico-2000.webp 2000w" sizes="(max-width: 860px) 92vw, 620px" width="2000" height="1333" alt="Visão executiva do Painel Jurídico em tema escuro, com dados de exemplo: recebido, falta receber, vencido e total de casos; a barra de alocação do valor combinado; a evolução mensal; a situação dos prazos em um gráfico de rosca; e as parcelas em atraso." loading="lazy" decoding="async">
-            </div>
-            <figcaption class="plate-caption">
-              <span class="mono plate-eyebrow" data-plate-eyebrow>REGIÃO 01 / 03 · POSIÇÃO</span>
-              <span class="plate-text" data-plate-text>Quanto já entrou e quanto falta, com o total repartido entre recebido, a vencer e vencido.</span>
-            </figcaption>
-          </figure>
-          <div class="plate-tabs" data-plate-tabs hidden></div>
-          <p class="mono plate-nota">Captura do site público do produto · dados de exemplo</p>
-        </div>
-        </div>
-      </article>
-
-      <!-- ---------- PROJETO: PAINEL DE DÍVIDAS ---------- -->
-      <article class="project-feature project-feature--debts">
-        <div class="project-copy">
-          <p class="mono project-number">03</p>
-          <h3>Painel de Dívidas</h3>
-          <p class="mono project-stack">HTML · CSS · JavaScript · Playwright</p>
-          <p class="project-lead">
-            O projeto da Fase 01, que nunca parou. Aplicação web demonstrativa para organizar dívidas, parcelas e pagamentos e acompanhar a trajetória de quitação, hoje com as regras separadas da apresentação e testes de navegador.
-          </p>
-          <ul class="marks">
-            <li>Panorama com saldo, próxima parcela, prioridades e o caminho até zero.</li>
-            <li>Regras financeiras separadas da apresentação, exercitadas com carteiras sintéticas.</li>
-            <li>Cadastro, pagamentos e histórico preservados em uma experiência local de demonstração.</li>
-          </ul>
-          <p class="project-status mono">Projeto privado em evolução · dados demonstrativos</p>
-        </div>
-        <div class="project-stage">
-        <div class="plate" data-plate data-plate-id="vertice" data-plate-regions='[{"rotulo": "Saldo", "fx": 43, "fy": 59, "z": 1.9, "zm": 2.8, "legenda": "Saldo em aberto, quanto já foi pago e a curva até zero, no mesmo bloco.", "fxm": 32, "fym": 47}, {"rotulo": "Atrasos", "fx": 100, "fy": 50, "z": 2.3, "zm": 3.4, "legenda": "O que está em atraso vem separado do resto, com a próxima parcela do plano logo abaixo.", "fxm": 100, "fym": 39}, {"rotulo": "Quitação", "fx": 32, "fy": 66, "z": 2.8, "zm": 4.0, "legenda": "O progresso é medido sobre o plano, e a data de quitação vem da agenda contratual.", "fxm": 30, "fym": 68}]' style="--fx:43%;--fy:59%;--fxm:32%;--fym:47%;--z:1.9;--zm:2.8">
-          <figure class="plate-frame">
-            <div class="plate-viewport">
-              <img class="plate-img" src="assets/projects/plate-vertice-1200.webp" srcset="assets/projects/plate-vertice-1200.webp 1200w, assets/projects/plate-vertice-2000.webp 2000w" sizes="(max-width: 860px) 92vw, 620px" width="2000" height="1250" alt="Panorama do Painel de Dívidas com carteira sintética: saldo total em aberto, bloco do que precisa de ação e lista de dívidas por prioridade." loading="lazy" decoding="async">
-            </div>
-            <figcaption class="plate-caption">
-              <span class="mono plate-eyebrow" data-plate-eyebrow>REGIÃO 01 / 03 · SALDO</span>
-              <span class="plate-text" data-plate-text>Saldo em aberto, quanto já foi pago e a curva até zero, no mesmo bloco.</span>
-            </figcaption>
-          </figure>
-          <div class="plate-tabs" data-plate-tabs hidden></div>
-          <p class="mono plate-nota">Captura da aplicação · carteira sintética gerada pelos testes</p>
-        </div>
-        </div>
-      </article>
-
-      <p class="note">
-        Os projetos principais são mantidos em repositórios privados. Os cases
-        públicos apresentam arquitetura, decisões, funcionalidades, testes e
-        aprendizados sem expor código ou informações sensíveis.
-      </p>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       03 · COMO EU DESENVOLVO  (bloco invertido)
-       ============================================================ -->
-  <section class="section section-dark" id="metodo" aria-labelledby="metodo-titulo">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="section-index mono">03</p>
-        <h2 id="metodo-titulo">Como eu desenvolvo</h2>
-        <p class="section-intro">
-          O assunto aqui é construir e manter software. Nada disso veio de
-          metodologia: cada hábito abaixo nasceu de alguma coisa que deu errado
-          enquanto eu construía esses projetos.
-        </p>
-      </div>
-
-      <div class="method-grid">
-        <div class="method-text">
-          <p>
-            Comecei pedindo alterações no chat e conferindo o resultado na tela.
-            Funcionou enquanto os projetos eram pequenos.
-          </p>
-          <p>
-            Quando cresceram, os problemas mudaram de lugar. Eu reexplicava
-            contexto a cada sessão. Decisões já tomadas voltavam a ser
-            discutidas. A documentação podia divergir do código sem ninguém
-            perceber. E um teste verde nem sempre significava que o
-            comportamento certo tinha sido exercitado.
-          </p>
-          <p>
-            Então comecei a escrever o que já tinha sido decidido, o que tinha
-            dado errado e por quê. Depois organizei isso de um jeito que as
-            ferramentas de IA pudessem consultar antes de começar a trabalhar.
-          </p>
-          <p class="method-close">
-            Hoje o ciclo é: entender o problema, ver o que já foi decidido,
-            definir o comportamento esperado, conduzir a implementação com apoio
-            de IA, mexer só no que precisa, testar rodando, revisar o resultado
-            com desconfiança e manter a decisão final comigo.
-          </p>
-        </div>
-
-        <dl class="mechanisms">
-          <div>
-            <dt>Escopo pequeno por vez</dt>
-            <dd>Área que já funciona só volta para a mesa se houver motivo: uma mudança que a afete, um teste apontando problema ou um requisito novo. Diff grande esconde erro.</dd>
-          </div>
-          <div>
-            <dt>Testar rodando</dt>
-            <dd>Resultado anterior não vale como prova. Se o comportamento mudou, eu executo de novo. E desconfio de teste que passa sem exercitar o caminho real.</dd>
-          </div>
-          <div>
-            <dt>Revisão de escopo estreito</dt>
-            <dd>Peço uma segunda leitura sobre um pedaço específico: este diff, esta tela, esta política de acesso. Revisão genérica não encontra nada.</dd>
-          </div>
-          <div>
-            <dt>Contexto escrito</dt>
-            <dd>Uma base pessoal com as decisões que já tomei, os erros que já paguei e os conceitos que se repetem entre projetos. É o que eu leio antes de voltar ao código.</dd>
-          </div>
-          <div>
-            <dt>Travas para o que é irreversível</dt>
-            <dd>Publicar, escrever em ambiente remoto e apagar dado só acontecem com autorização minha, explícita, naquele pedido. Sem ela, o comando não roda.</dd>
-          </div>
-          <div>
-            <dt>A aprovação é minha</dt>
-            <dd>Criei uma rotina de crítica visual depois de perceber que uma tela podia estar tecnicamente correta e ainda assim ruim de olhar. A IA pode reprovar; aprovar, só eu.</dd>
-          </div>
-        </dl>
-      </div>
-
-      <div class="brain">
-        <h3>A base que eu consulto</h3>
-        <div class="brain-cols">
-          <p>
-            É uma base pessoal em Markdown onde registro decisões, aprendizados
-            e conceitos reutilizáveis dos meus projetos. Ela existe por um
-            motivo prático: cada sessão de trabalho e cada ferramenta de IA
-            começa sem saber nada do que veio antes, e o que sobrevive é só o
-            que está escrito.
-          </p>
-          <p>
-            Conhecimento geral e aprendizado reutilizável circulam entre
-            projetos. Decisão específica, arquitetura e estado atual de um
-            projeto ficam onde nasceram. O que não se aplica também fica
-            registrado, com o motivo. Foi isso que me impediu de levar o desenho
-            de um sistema jurídico para dentro de um e-commerce só porque tinha
-            funcionado antes.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       04 · STACK
-       ============================================================ -->
-  <section class="section" id="stack" aria-labelledby="stack-titulo">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="section-index mono">04</p>
-        <h2 id="stack-titulo">Stack</h2>
-        <p class="section-intro">
-          Separada por nível de uso real. Não tenho o mesmo domínio em tudo, e
-          essa distinção me parece mais honesta para quem for me avaliar.
-        </p>
-      </div>
-
-      <div class="stack-grid">
-        <section class="stack-col" aria-labelledby="stack-uso" tabindex="0">
-          <h3 id="stack-uso">Uso atual</h3>
-          <p class="stack-note">O que eu leio, altero e reviso no dia a dia dos projetos.</p>
-          <ul>
-            <li>JavaScript</li>
-            <li>TypeScript</li>
-            <li>React</li>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>Git e GitHub</li>
-            <li>APIs REST</li>
-          </ul>
-        </section>
-
-        <section class="stack-col" aria-labelledby="stack-qualidade" tabindex="0">
-          <h3 id="stack-qualidade">Qualidade</h3>
-          <p class="stack-note">O que eu uso para verificar comportamento antes de dizer que está pronto.</p>
-          <ul>
-            <li>Playwright</li>
-            <li>Vitest</li>
-            <li>ESLint</li>
-            <li>Axe</li>
-          </ul>
-        </section>
-
-        <section class="stack-col" aria-labelledby="stack-explorando" tabindex="0">
-          <h3 id="stack-explorando">Explorando nos projetos</h3>
-          <p class="stack-note">Em uso real, com apoio de documentação. Ainda consolidando.</p>
-          <ul>
-            <li>Node.js</li>
-            <li>Supabase</li>
-            <li>PostgreSQL</li>
-          </ul>
-        </section>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       05 · EXPERIÊNCIA E FORMAÇÃO
-       ============================================================ -->
-  <section class="section section-alt" id="experiencia" aria-labelledby="experiencia-titulo">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="section-index mono">05</p>
-        <h2 id="experiencia-titulo">Experiência e formação</h2>
-        <p class="section-intro">
-          Não venho de fora da tecnologia, mas também não vim do
-          desenvolvimento. Comecei configurando plataformas, testando, dando
-          suporte técnico e analisando operações. Nos últimos anos passei a
-          levantar requisitos, desenhar soluções e homologar entregas.
-        </p>
-        <p class="section-intro">
-          Em doze anos aprendi discadores, URA, CRM e plataformas SaaS inteiras
-          do zero, dentro de projeto, com prazo e cliente do outro lado. Entrar
-          numa stack que eu ainda não conheço e começar a produzir é a parte da
-          minha carreira que mais se repete. É isso que eu trago para o
-          desenvolvimento, junto com a leitura de requisito e de regra de
-          negócio.
-        </p>
-      </div>
-
-      <div class="xp-grid">
-
-        <div class="xp-main">
-          <ol class="roles">
-            <li class="role role-latest">
-              <p class="mono role-dates">Dez/2021 a Set/2026</p>
-              <h3>Customer Success Specialist <span class="role-org">· Soluções Técnicas e Pré-vendas · Olos Tecnologia</span></h3>
-              <p class="role-sub">Pré-vendas técnicas, análise de requisitos e desenho de soluções</p>
-              <ul class="marks">
-                <li>Levantamento e análise de requisitos com clientes e área comercial, avaliando viabilidade técnica de customizações e implantações.</li>
-                <li>Desenho funcional de soluções e elaboração de SOW, definindo escopo técnico, premissas e critérios de entrega.</li>
-                <li>Leitura de documentação técnica e de APIs, com testes em Postman: requests, responses, JSON e retornos de integração.</li>
-                <li>Testes funcionais, validações e homologações em projetos de implantação e customização da plataforma SaaS.</li>
-                <li>Interface entre cliente, Comercial, Desenvolvimento e Operações, traduzindo necessidades de negócio em requisitos técnicos.</li>
-              </ul>
-            </li>
-
-            <li class="role">
-              <p class="mono role-dates">Out/2020 a Nov/2021</p>
-              <h3>Analista Pleno de Customer Experience <span class="role-org">· Olos Tecnologia</span></h3>
-              <p class="role-sub">Análise de problemas envolvendo plataforma e operação, apoio à melhoria de processos e ponte entre as demandas de negócio e as equipes técnicas.</p>
-            </li>
-
-            <li class="role">
-              <p class="mono role-dates">Set/2019 a Set/2020</p>
-              <h3>Analista de Controldesk Jr. <span class="role-org">· Olos Tecnologia</span></h3>
-              <p class="role-sub">Suporte técnico e operacional à plataforma: configuração, validação, investigação de problemas e análise de indicadores da operação.</p>
-            </li>
-
-            <li class="role">
-              <p class="mono role-dates">Fev/2014 a Set/2019</p>
-              <h3>Analista de Controldesk <span class="role-org">· System Interact e Liderança</span></h3>
-              <p class="role-sub">Implantação e configuração de discadores, URA e CRM. Suporte técnico, treinamento de usuários, análise de dados e planejamento de estratégias de operação. Evolução de operador a analista ao longo do período.</p>
-            </li>
-          </ol>
-        </div>
-
-        <aside class="xp-side" aria-label="Formação, cursos e idiomas">
-          <section class="xp-block">
-            <h3>Formação</h3>
-            <p class="xp-item-title">Análise e Desenvolvimento de Sistemas</p>
-            <p class="xp-item-org">Gran Faculdade · 4º semestre em andamento</p>
-            <ul class="xp-list">
-              <li>Desenvolvimento Back-End</li>
-              <li>Algoritmos e Estrutura de Dados</li>
-              <li>Redes e Segurança da Informação</li>
-              <li>Modelagem e Gerenciamento de Processos de Negócio</li>
-            </ul>
-          </section>
-
-          <section class="xp-block">
-            <h3>Cursos</h3>
-            <p class="xp-item-title">JavaScript: prática de programação</p>
-            <p class="xp-item-org">Codédex · em andamento, conteúdo em inglês</p>
-            <p class="xp-item-title">Lógica de Programação e JavaScript</p>
-            <p class="xp-item-org">Alura</p>
-          </section>
-
-          <section class="xp-block">
-            <h3>Idiomas</h3>
-            <p class="xp-lang"><span>Português</span><span>Nativo</span></p>
-            <p class="xp-lang"><span>Inglês</span><span>Intermediário</span></p>
-            <p class="xp-item-org">Vivência de seis meses em Dublin, Irlanda, e estudo contínuo de inglês técnico.</p>
-          </section>
-        </aside>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       06 · CONTATO
-       ============================================================ -->
-  <section class="section" id="contato" aria-labelledby="contato-titulo">
-    <div class="wrap">
-      <div class="section-head contact-head">
-        <p class="section-index mono">06</p>
-        <h2 id="contato-titulo">Vamos conversar?</h2>
-        <p class="lead">
-          Estou buscando oportunidades para desenvolver minha carreira em
-          software, principalmente em posições júnior de desenvolvimento web e
-          front-end. Tenho interesse em ambientes onde eu possa continuar
-          construindo, testando e aprendendo na prática.
-        </p>
-        <p class="contact-sub">
-          Posso apresentar meus projetos e explicar como transformo uma ideia em
-          solução, definindo lógica, regras, testes e conduzindo a implementação
-          com apoio de IA.
-        </p>
-      </div>
-
-      <!-- LINKS — para atualizar, basta trocar os href abaixo. -->
-      <ul class="contact-links">
-        <li>
-          <span class="mono contact-label">E-mail</span>
-          <a href="mailto:keven.souza@icloud.com">keven.souza@icloud.com</a>
-        </li>
-        <li>
-          <span class="mono contact-label">LinkedIn</span>
-          <a href="https://linkedin.com/in/keven-souza-a89287110" target="_blank" rel="noopener">linkedin.com/in/<wbr>keven-souza-a89287110</a>
-        </li>
-        <li>
-          <span class="mono contact-label">GitHub</span>
-          <a href="https://github.com/kevensouza-dev" target="_blank" rel="noopener">github.com/kevensouza-dev</a>
-        </li>
-        <li>
-          <span class="mono contact-label">Currículo</span>
-          <a href="assets/Keven-Souza-CV.pdf" download data-cv-download>Baixar em PDF</a>
-        </li>
-      </ul>
-    </div>
-  </section>
-
+<section class="con" data-z="k" id="contato"><div class="w g"><h2>Bora conversar?</h2><div><div class="per"><img src="assets/site/keven-contato2.jpg" width="360" height="360" loading="lazy" alt="Keven Souza"><div><b>Keven Souza</b><span>São Paulo</span></div></div><p>Ainda estou estudando, e já aprendo construindo. Procuro minha primeira vaga como desenvolvedor, em um time onde eu possa crescer.</p><a class="em" href="mailto:keven.souza@icloud.com">keven.souza@icloud.com</a><div class="ac"><button class="bt b1" id="mail">Copiar e-mail</button><a class="bt b2" href="https://www.linkedin.com/in/keven-souza-a89287110" target="_blank" rel="noopener">LinkedIn</a><a class="bt b2" href="https://github.com/kevensouza-dev" target="_blank" rel="noopener">GitHub</a></div><p class="cvs"><span>Currículo em PDF</span><a href="assets/Keven-Souza-CV.pdf" download lang="pt-BR">Português</a><a href="assets/Keven-Souza-CV-EN.pdf" download lang="en">English</a><a href="assets/Keven-Souza-CV-ES.pdf" download lang="es">Español</a></p><span class="so" aria-live="polite" id="av"></span></div></div></section>
 </main>
+<footer data-z="c2"><div class="w"><span>Keven Souza, 2026</span><button id="pf">Pausar o fundo</button></div></footer>
 
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <p>Keven Souza · São Paulo · <span data-ano>2026</span></p>
-    <p class="mono">Site estático em HTML, CSS e JavaScript.</p>
-  </div>
-</footer>
-
-<script src="js/main.js?v=2026-12-pranchas-v3" defer></script>
-</body>
-</html>
+<script src="js/main.js?v=2026-12-27b"></script></body></html>

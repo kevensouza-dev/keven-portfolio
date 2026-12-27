@@ -12,12 +12,12 @@ build: o que está na pasta é exatamente o que vai para o ar.
 
 | Arquivo | Papel |
 |---|---|
-| `index.html` | todo o conteúdo, em HTML semântico |
+| `index.html` | todo o conteúdo, em português |
 | `css/styles.css` | toda a aparência, em blocos comentados |
-| `js/main.js` | ano do rodapé, menu do celular, seção ativa, foto e revelação no scroll |
+| `js/main.js` | tradução, linha do tempo, regra das parcelas, fundo e tema |
 
-Tipografia Inter e JetBrains Mono, servidas pelo Google Fonts, com fallback do
-sistema.
+Tipografia Host Grotesk e IBM Plex Mono, servidas pelo Google Fonts, com
+fallback do sistema.
 
 ## Estrutura
 
@@ -27,56 +27,41 @@ keven-portfolio/
 ├── css/styles.css
 ├── js/main.js
 ├── assets/
-│   ├── Keven-Souza-CV.pdf              currículo para download
-│   ├── images/keven-souza.jpg          foto do hero
-│   ├── icons/favicon.svg               ícone da aba
-│   └── projects/*.webp                 imagens dos cases
+│   ├── Keven-Souza-CV*.pdf     currículo em português, inglês e espanhol
+│   ├── images/og-portfolio.png imagem que aparece ao compartilhar o link
+│   ├── icons/                  ícone da aba e do celular
+│   └── site/                   telas, vídeo e fotos usadas na página
 └── README.md
 ```
 
 ## Seções
 
-Hero, Evolução (quatro fases), Projetos, Método, Stack, Experiência e Contato.
+Abertura, Trajetória, Painel Jurídico, Loja de motopeças, Radar Studio, primeiro
+projeto e Contato.
 
-A seção **Projetos** é editorial, não usa cards. Cada case é um
-`<article class="project-feature">` com duas colunas: texto e imagem. O segundo
-recebe também a classe `project-feature--reversed`, que inverte a ordem no
-desktop e espelha a proporção das colunas para que as duas imagens fiquem com a
-mesma largura. No celular tudo vira coluna única, sempre na ordem texto, CTA,
-imagem.
-
-Os dois cases apontam para repositórios públicos de showcase:
+As telas dos produtos usam nomes e números fictícios. Dois projetos têm um
+repositório público que explica como foram feitos:
 
 - https://github.com/kevensouza-dev/portfolio-loja-motopecas
 - https://github.com/kevensouza-dev/painel-juridico-showcase
 
-Cada case tem dois caminhos para o mesmo destino: o link "Ver case técnico" e a
-própria imagem.
-
 ## Manutenção
 
-**Textos.** Cada seção do `index.html` começa com um comentário em caixa alta
-(`01 · MINHA EVOLUÇÃO`, `02 · PROJETOS`, e assim por diante). É HTML comum.
+**Textos.** O português fica no `index.html`. Inglês e espanhol ficam no
+dicionário `TR`, no começo do `js/main.js`: a chave é o texto em português, igual
+ao da página. Mudou uma frase na página, mude a chave também, senão ela deixa de
+ser traduzida.
 
-**Foto.** Substitua `assets/images/keven-souza.jpg` por outro recorte quadrado.
-Se o arquivo faltar, entra um monograma discreto no lugar, nunca uma imagem
-quebrada.
+**Linha do tempo.** Cada fase é um `<li>` em `.fs`, com o texto e um desenho (SVG ou
+HTML). Duração, anos, posição na barra e destino do clique ficam em `PE`, `AN`,
+`EI` e `PR`, no `js/main.js`.
 
-**Currículo.** Substitua `assets/Keven-Souza-CV.pdf` mantendo o nome. Se trocar
-o nome, atualize os dois links do `index.html`: o botão do hero e a lista de
-contato.
+**Cores.** As variáveis do começo do `css/styles.css` definem o claro e o escuro.
+Cada parte da página escolhe o seu conjunto com `data-z`.
 
-**Imagens dos cases.** Use WebP, proporção 8:5, largura em torno de 1500 px.
-Atualize `src`, `width`, `height` e o `alt` da imagem correspondente. Para
-converter um PNG:
+**Currículo.** Substitua os PDFs em `assets/` mantendo os nomes.
 
-```bash
-npx sharp-cli -i entrada.png -o saida.webp -f webp -q 84
-```
-
-**Novo case.** Copie um bloco `<article class="project-feature">` inteiro,
-troque o conteúdo e alterne a classe `project-feature--reversed` para manter a
-alternância entre texto e imagem.
+**Cache.** Ao mudar o CSS ou o JavaScript, troque o `?v=` no `index.html`.
 
 ## Rodar localmente
 
@@ -98,8 +83,8 @@ processo de deploy manual.
 ## Acessibilidade
 
 O que já está aplicado e não deve se perder nas próximas edições: HTML
-semântico com landmarks, hierarquia de títulos sem pulos, link "Ir para o
-conteúdo", foco visível, alvos de toque de no mínimo 44 px, contraste acima de
+semântico com landmarks, hierarquia de títulos sem pulos, link "Ir para os
+projetos", foco visível, alvos de toque de no mínimo 44 px, contraste acima de
 4,5:1, `prefers-reduced-motion` respeitado e `alt` descritivo em toda imagem de
 conteúdo. Sem JavaScript, o site continua inteiro: o conteúdo é HTML, não é
 gerado por script.
