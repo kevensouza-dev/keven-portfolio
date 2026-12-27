@@ -59,7 +59,9 @@ HTML). Duração, anos, posição na barra e destino do clique ficam em `PE`, `A
 **Cores.** As variáveis do começo do `css/styles.css` definem o claro e o escuro.
 Cada parte da página escolhe o seu conjunto com `data-z`.
 
-**Currículo.** Substitua os PDFs em `assets/` mantendo os nomes.
+**Currículo.** Os três PDFs ficam em `assets/`. Ao trocar, mantenha os nomes e confira
+se o texto copiado do PDF sai legível e na ordem, porque é isso que os sistemas de
+recrutamento leem.
 
 **Cache.** Ao mudar o CSS ou o JavaScript, troque o `?v=` no `index.html`.
 
