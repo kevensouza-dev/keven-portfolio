@@ -50,7 +50,8 @@ repositório público que explica como foram feitos:
 **Textos.** O português fica no `index.html`. Inglês e espanhol ficam no
 dicionário `TR`, no começo do `js/main.js`: a chave é o texto em português, igual
 ao da página. Mudou uma frase na página, mude a chave também, senão ela deixa de
-ser traduzida.
+ser traduzida. A comparação ignora espaços repetidos, o espaço fixo e o `&#8288;` que segura
+a quebra de "Front-end": na chave, use espaço comum.
 
 **Linha do tempo.** Cada fase é um `<li>` em `.fs`, com o texto e um desenho (SVG ou
 HTML). Duração, anos, posição na barra e destino do clique ficam em `PE`, `AN`,

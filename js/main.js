@@ -5,7 +5,10 @@ const $ = (s) => document.querySelector(s),
   lim = (x) => Math.max(0, Math.min(1, x));
 /* idioma: o português é o texto da página; inglês e espanhol trocam cada trecho pelo dicionário */
 const TR = {
-    'Keven Souza · Desenvolvimento web': ['Keven Souza · Web development', 'Keven Souza · Desarrollo web'],
+    'Keven Souza · Desenvolvedor Júnior | Front-end ou Full Stack': [
+      'Keven Souza · Junior Developer | Front-end or Full Stack',
+      'Keven Souza · Desarrollador Júnior | Front-end o Full Stack',
+    ],
     'Ir para os projetos': ['Skip to projects', 'Ir a los proyectos'],
     Seções: ['Sections', 'Secciones'],
     Trajetória: ['Journey', 'Trayectoria'],
@@ -32,11 +35,14 @@ const TR = {
     '(abre em outra aba)': ['(opens in a new tab)', '(se abre en otra pestaña)'],
     'Baixar currículo': ['Download résumé', 'Descargar currículum'],
     Procuro: ['Looking for', 'Busco'],
-    'Vaga júnior, web ou front-end': ['A junior role, web or front-end', 'Puesto júnior, web o front-end'],
-    'Trabalho com': ['I work with', 'Trabajo con'],
-    'React, TypeScript, JavaScript, HTML e CSS': [
-      'React, TypeScript, JavaScript, HTML and CSS',
-      'React, TypeScript, JavaScript, HTML y CSS',
+    'Desenvolvedor Júnior | Front-end ou Full Stack': [
+      'Junior Developer\u00a0| Front-\u2060end or Full\u00a0Stack',
+      'Desarrollador Júnior\u00a0| Front-\u2060end o Full\u00a0Stack',
+    ],
+    'Uso nos projetos': ['Used in my projects', 'Uso en los proyectos'],
+    'React, TypeScript, Node.js, APIs REST e SQL': [
+      'React, TypeScript, Node.js, REST APIs and SQL',
+      'React, TypeScript, Node.js, APIs REST y SQL',
     ],
     'Moro em': ['Based in', 'Vivo en'],
     'São Paulo': ['São Paulo, Brazil', 'São Paulo, Brasil'],
@@ -60,40 +66,43 @@ const TR = {
     ],
     'Set/2019 a Set/2020': ['Sep 2019 to Sep 2020', 'sep 2019 a sep 2020'],
     'Achar onde quebrou': ['Finding what broke', 'Encontrar dónde falló'],
-    'Analista de Controldesk Jr. na Olos Tecnologia': [
-      'Junior Controldesk Analyst at Olos Tecnologia',
-      'Analista de Controldesk Jr. en Olos Tecnologia',
+    'Analista de Controldesk Jr. na OLOS Tecnologia': [
+      'Junior Controldesk Analyst at OLOS Tecnologia',
+      'Analista de Controldesk Jr. en OLOS Tecnologia',
     ],
-    'Eu investigava o problema, ajustava a configuração e acompanhava os números de discagem e atendimento.': [
-      'I investigated the problem, adjusted the setup and tracked dialing and service numbers.',
-      'Investigaba el problema, ajustaba la configuración y seguía los números de marcación y atención.',
-    ],
+    'Eu investigava o problema, ajustava a configuração e conferia o resultado nos números. Com um bug, começo igual: acho a causa antes de mexer.':
+      [
+        'I investigated the problem, adjusted the setup and checked the numbers. I start the same way with a bug: find the cause before changing anything.',
+        'Investigaba el problema, ajustaba la configuración y revisaba el resultado en los números. Con un bug empiezo igual: encuentro la causa antes de tocar nada.',
+      ],
     'Out/2020 a Nov/2021': ['Oct 2020 to Nov 2021', 'oct 2020 a nov 2021'],
     'A ponte entre dois lados': ['A bridge between two sides', 'El puente entre dos lados'],
-    'Analista Pleno de Customer Experience na Olos': [
-      'Mid-level Customer Experience Analyst at Olos',
-      'Analista Semisenior de Customer Experience en Olos',
+    'Analista Pleno de Customer Experience na OLOS': [
+      'Mid-level Customer Experience Analyst at OLOS',
+      'Analista Semisenior de Customer Experience en OLOS',
     ],
-    'Eu ouvia o problema de quem operava e explicava para o time técnico. Também treinei clientes no uso da plataforma.': [
-      'I listened to the people running the operation and explained the problem to the technical team. I also trained clients on the platform.',
-      'Escuchaba el problema de quien operaba y se lo explicaba al equipo técnico. También capacité a clientes en el uso de la plataforma.',
-    ],
+    'Eu ouvia quem operava, explicava para o time técnico e treinava clientes. Hoje isso me ajuda a entender o problema antes de pensar no código.':
+      [
+        'I listened to the people running the operation, explained it to the technical team and trained clients. Today that helps me understand the problem before thinking about code.',
+        'Escuchaba a quien operaba, se lo explicaba al equipo técnico y capacitaba a clientes. Hoy eso me ayuda a entender el problema antes de pensar en el código.',
+      ],
     'Dez/2021 a Set/2026': ['Dec 2021 to Sep 2026', 'dic 2021 a sep 2026'],
     'Do pedido ao SOW': ['From request to SOW', 'Del pedido al SOW'],
-    'Customer Success Specialist na Olos, em soluções e pré-vendas': [
-      'Customer Success Specialist at Olos, in solutions and pre-sales',
-      'Customer Success Specialist en Olos, en soluciones y preventa',
+    'Customer Success Specialist na OLOS, em soluções e pré-vendas': [
+      'Customer Success Specialist at OLOS, in solutions and pre-sales',
+      'Customer Success Specialist en OLOS, en soluciones y preventa',
     ],
-    'Cada pedido virava um SOW, o documento que define solução, regras, responsáveis e validação. O esforço eu estimava com o time técnico.':
+    'Cada pedido virava um SOW, com solução, regras, responsáveis e validação. O esforço eu estimava com o time técnico. Nos meus projetos, a regra também vem escrita antes do código.':
       [
-        'Each request became an SOW, the document that sets the solution, rules, owners and validation. I estimated effort with the technical team.',
-        'Cada pedido se convertía en un SOW, el documento que define solución, reglas, responsables y validación. El esfuerzo lo estimaba con el equipo técnico.',
+        'Each request became an SOW, with the solution, rules, owners and validation. I estimated effort with the technical team. In my projects, the rule is also written before the code.',
+        'Cada pedido se convertía en un SOW, con solución, reglas, responsables y validación. El esfuerzo lo estimaba con el equipo técnico. En mis proyectos, la regla también se escribe antes que el código.',
       ],
     'Testar antes de prometer': ['Test before promising', 'Probar antes de prometer'],
-    'Eu lia a documentação e testava a integração antes de dizer que dava: APIs REST e SOAP, no Postman e no SoapUI.': [
-      'I read the documentation and tested the integration before saying it could be done: REST and SOAP APIs, in Postman and SoapUI.',
-      'Leía la documentación y probaba la integración antes de decir que era posible: APIs REST y SOAP, en Postman y SoapUI.',
-    ],
+    'Eu lia a documentação e testava APIs REST e SOAP, no Postman e no SoapUI, antes de dizer que dava. Trato do mesmo jeito as integrações que construo.':
+      [
+        'I read the documentation and tested REST and SOAP APIs, in Postman and SoapUI, before saying it could be done. I treat the integrations I build the same way.',
+        'Leía la documentación y probaba APIs REST y SOAP, en Postman y SoapUI, antes de decir que era posible. Trato igual las integraciones que construyo.',
+      ],
     'Desde 2025': ['Since 2025', 'Desde 2025'],
     'Faculdade e produto no ar': ['College and a live product', 'Universidad y producto en línea'],
     'Análise e Desenvolvimento de Sistemas, 4º semestre': [
@@ -135,9 +144,9 @@ const TR = {
       'Sumo el dinero en centavos enteros. Así, ninguna cuota pierde un centavo en el camino.',
     ],
     'Quem pode ver': ['Who can see it', 'Quién puede ver'],
-    'O próprio banco confere se a pessoa faz parte do escritório, mesmo que a tela falhe.': [
-      'The database itself checks that the person belongs to the firm, even if the screen fails.',
-      'La propia base de datos verifica que la persona sea parte del despacho, aunque la pantalla falle.',
+    'É uma regra em SQL: o próprio banco confere quem pode ver cada cliente, mesmo que a tela falhe.': [
+      'It’s a rule in SQL: the database itself checks who can see each client, even if the screen fails.',
+      'Es una regla en SQL: la propia base de datos verifica quién puede ver a cada cliente, aunque la pantalla falle.',
     ],
     'Como eu sei que funciona': ['How I know it works', 'Cómo sé que funciona'],
     'São mais de 3.700 testes que rodam sozinhos. Estes três são do projeto.': [
@@ -184,17 +193,17 @@ const TR = {
       'I lost time reopening what was already settled. Today I would write each one down from day one.',
       'Perdí tiempo volviendo a discutir lo que ya estaba resuelto. Hoy anotaría cada una desde el primer día.',
     ],
-    'Eu defini o produto e as regras, conduzi a implementação com apoio de IA, testei e revisei. O código é privado, mas dá para ler como ele foi construído.':
+    'React e TypeScript na tela, Supabase e PostgreSQL nos dados. Eu defini o produto e as regras, conduzi a implementação com apoio de IA, testei e revisei. O código é privado, mas dá para ler como ele foi construído.':
       [
-        'I defined the product and its rules, led the implementation with the help of AI, tested and reviewed. The code is private, but you can read how it was built.',
-        'Definí el producto y las reglas, conduje la implementación con apoyo de IA, probé y revisé. El código es privado, pero se puede leer cómo fue construido.',
+        'React and TypeScript on screen, Supabase and PostgreSQL for data. I defined the product and its rules, led the implementation with the help of AI, tested and reviewed. The code is private, but you can read how it was built.',
+        'React y TypeScript en la pantalla, Supabase y PostgreSQL en los datos. Definí el producto y las reglas, conduje la implementación con apoyo de IA, probé y revisé. El código es privado, pero se puede leer cómo fue construido.',
       ],
     'Ler como foi feito': ['Read how it was made', 'Leer cómo se hizo'],
-    'Loja de motopeças': ['Motorcycle parts store', 'Tienda de repuestos de moto'],
-    'Projeto de cliente. A loja vendia no balcão, com estoque e preço em um sistema antigo que não podia ser trocado. Construí a loja online e o painel da equipe em cima dele.':
+    'Loja de motopeças': ['Motorcycle parts store', 'Tienda de repuestos para motos'],
+    'Projeto de cliente. A loja vendia no balcão, com estoque e preço em um sistema antigo que não podia ser trocado. Construí a loja online, o painel da equipe e o servidor preparado para conversar com esse sistema.':
       [
-        'A client project. The shop sold over the counter, with stock and prices in an old system that couldn’t be replaced. I built the online store and the team’s dashboard on top of it.',
-        'Proyecto de cliente. La tienda vendía en el mostrador, con stock y precios en un sistema antiguo que no se podía cambiar. Construí la tienda en línea y el panel del equipo sobre él.',
+        'A client project. The shop sold over the counter, with stock and prices in an old system that couldn’t be replaced. I built the online store, the team’s dashboard and the server prepared to talk to that system.',
+        'Proyecto de cliente. La tienda vendía en el mostrador, con stock y precios en un sistema antiguo que no se podía cambiar. Construí la tienda en línea, el panel del equipo y el servidor preparado para conversar con ese sistema.',
       ],
     'Telas da loja': ['Store screens', 'Pantallas de la tienda'],
     Início: ['Home', 'Inicio'],
@@ -220,14 +229,15 @@ const TR = {
       'El pedido solo nace después de que el servidor confirma el pago en Mercado Pago y vuelve a revisar el stock.',
     ],
     'Eu devia ter perguntado antes': ['I should have asked sooner', 'Debí haber preguntado antes'],
-    'Não havia API, e a integração precisou ser feita direto no banco de dados. Hoje essa seria a pergunta da primeira conversa.': [
-      'There was no API, so the integration had to go straight to the database. Today that would be the question in the first conversation.',
-      'No había API, y la integración tuvo que hacerse directamente en la base de datos. Hoy esa sería la pregunta de la primera conversación.',
-    ],
-    'React, TypeScript, Node e SQL. São 255 testes que conferem as regras e 134 que usam a loja no navegador, como um cliente. Nome e dados trocados, e o código é do cliente.':
+    'O sistema da loja não tinha API, então preparei a integração em SQL, testada em PostgreSQL, MySQL e Azure SQL Edge, o motor do SQL Server. Hoje essa seria a pergunta da primeira conversa.':
       [
-        'React, TypeScript, Node and SQL. 255 tests check the rules and 134 use the store in the browser, like a customer would. Name and data were changed, and the code belongs to the client.',
-        'React, TypeScript, Node y SQL. Son 255 pruebas que verifican las reglas y 134 que usan la tienda en el navegador, como un cliente. Nombre y datos cambiados, y el código es del cliente.',
+        'The shop’s system had no API, so I prepared the integration in SQL, tested on PostgreSQL, MySQL and Azure SQL Edge, the SQL Server engine. Today that would be the question in the first conversation.',
+        'El sistema de la tienda no tenía API, así que preparé la integración en SQL, probada en PostgreSQL, MySQL y Azure SQL Edge, el motor de SQL Server. Hoy esa sería la pregunta de la primera conversación.',
+      ],
+    'React e TypeScript na tela, Node.js no servidor e SQL na integração, com apoio de IA. São 255 testes de regras e 134 no navegador. O pagamento foi testado com o Mercado Pago simulado, e a loja ainda não está em produção. Nome e dados trocados, e o código é do cliente.':
+      [
+        'React and TypeScript on screen, Node.js on the server and SQL for the integration, with the help of AI. 255 tests check the rules and 134 run in the browser. Payment was tested against a simulated Mercado Pago, and the store is not in production yet. Name and data were changed, and the code belongs to the client.',
+        'React y TypeScript en la pantalla, Node.js en el servidor y SQL en la integración, con apoyo de IA. Son 255 pruebas de reglas y 134 en el navegador. El pago se probó con un Mercado Pago simulado, y la tienda todavía no está en producción. Nombre y datos cambiados, y el código es del cliente.',
       ],
     'Fazer um vídeo curto exige pular de programa em programa. Então criei o meu: ele vai do assunto ao vídeo agendado, e me espera quando preciso conferir.':
       [
@@ -248,19 +258,20 @@ const TR = {
     Agenda: ['Schedule', 'Agenda'],
     'Amanhã, 11:30': ['Tomorrow, 11:30', 'Mañana, 11:30'],
     'O mesmo vídeo não sobe duas vezes': ['The same video never uploads twice', 'El mismo video no se sube dos veces'],
-    'Se o envio cai no meio, o app consulta o canal antes de tentar de novo.': [
-      'If an upload drops halfway, the app checks the channel before trying again.',
-      'Si el envío se corta a la mitad, la app consulta el canal antes de intentarlo de nuevo.',
-    ],
+    'Se o envio cai no meio, o app consulta o canal antes de tentar de novo. Um teste derruba a conexão de propósito para conferir isso.':
+      [
+        'If an upload drops halfway, the app checks the channel before trying again. A test cuts the connection on purpose to check this.',
+        'Si el envío se corta a la mitad, la app consulta el canal antes de intentarlo de nuevo. Una prueba corta la conexión a propósito para comprobarlo.',
+      ],
     'No meu computador funcionava': ['It worked on my machine', 'En mi computadora funcionaba'],
     'Ali tudo já estava liberado. Hoje eu testaria desde cedo como quem acabou de instalar, sem nenhuma permissão dada.': [
       'Everything was already allowed there. Today I would test early on as someone who just installed it, with no permissions granted.',
       'Ahí todo ya estaba autorizado. Hoy probaría desde temprano como quien acaba de instalarla, sin ningún permiso dado.',
     ],
-    'Python, JavaScript, ffmpeg e a API do YouTube. Uso no dia a dia, e nada sai sem eu assistir. Na tela, canais e números são inventados.':
+    'Python, JavaScript, ffmpeg e a API REST do YouTube, com apoio de IA. Uso no dia a dia, e posso conferir cada vídeo antes de agendar. Na tela, canais e números são inventados.':
       [
-        'Python, JavaScript, ffmpeg and the YouTube API. I use it every day, and nothing goes out before I watch it. On screen, channels and numbers are made up.',
-        'Python, JavaScript, ffmpeg y la API de YouTube. Lo uso a diario, y nada sale sin que yo lo vea. En la pantalla, los canales y números son inventados.',
+        'Python, JavaScript, ffmpeg and the YouTube REST API, with the help of AI. I use it every day, and I can check each video before scheduling it. On screen, channels and numbers are made up.',
+        'Python, JavaScript, ffmpeg y la API REST de YouTube, con apoyo de IA. Lo uso a diario, y puedo revisar cada video antes de programarlo. En la pantalla, los canales y números son inventados.',
       ],
     'Onde tudo começou': ['Where it all started', 'Donde todo empezó'],
     'O Painel de Dívidas foi meu primeiro projeto. Mostra quanto falta e em que mês a dívida acaba, com HTML, CSS e JavaScript puros. As regras de dinheiro dele abriram caminho para o Painel Jurídico.':
@@ -272,27 +283,29 @@ const TR = {
       'Painel de Dívidas, with outstanding balance and upcoming installments.',
       'Painel de Dívidas, con saldo pendiente y próximas cuotas.',
     ],
-    'Uso no dia a dia': ['I use every day', 'Uso a diario'],
-    'JavaScript, TypeScript, React, HTML, CSS, Git e APIs REST. Para testar, Playwright e Vitest.': [
-      'JavaScript, TypeScript, React, HTML, CSS, Git and REST APIs. For testing, Playwright and Vitest.',
-      'JavaScript, TypeScript, React, HTML, CSS, Git y APIs REST. Para probar, Playwright y Vitest.',
+    'Front-end': ['Front-end', 'Front-end'],
+    'React e TypeScript, no Painel e na loja. JavaScript, HTML e CSS puros, neste site. Para testar, Playwright e Vitest.': [
+      'React and TypeScript, in the Painel and the store. Plain JavaScript, HTML and CSS, on this site. For testing, Playwright and Vitest.',
+      'React y TypeScript, en el Painel y en la tienda. JavaScript, HTML y CSS puros, en este sitio. Para probar, Playwright y Vitest.',
     ],
     'Ler o código deste site': ['Read this site’s code', 'Leer el código de este sitio'],
-    'Estou aprofundando': ['I’m going deeper', 'Estoy profundizando'],
-    'Node.js, Supabase e PostgreSQL. Já uso nos projetos, com a documentação ao lado.': [
-      'Node.js, Supabase and PostgreSQL. I already use them in my projects, with the docs at hand.',
-      'Node.js, Supabase y PostgreSQL. Ya los uso en los proyectos, con la documentación al lado.',
-    ],
+    'Back-end e dados': ['Back-end and data', 'Back-end y datos'],
+    'Node.js no servidor da loja, SQL no Painel e na loja. APIs REST eu testava na OLOS e hoje integro. Em Node.js e PostgreSQL, ainda estou me aprofundando.':
+      [
+        'Node.js on the store’s server, SQL in the Painel and the store. I used to test REST APIs at OLOS and now I integrate them. I’m still going deeper into Node.js and PostgreSQL.',
+        'Node.js en el servidor de la tienda, SQL en el Painel y en la tienda. En OLOS probaba APIs REST y hoy las integro. En Node.js y PostgreSQL todavía estoy profundizando.',
+      ],
     'IA com critério': ['AI with judgment', 'IA con criterio'],
     'Escrevo o problema e a regra antes. Ela implementa comigo, e eu testo, reviso e decido.': [
       'I write down the problem and the rule first. It implements with me, and I test, review and decide.',
       'Escribo antes el problema y la regla. Ella implementa conmigo, y yo pruebo, reviso y decido.',
     ],
     'Bora conversar?': ['Shall we talk?', '¿Conversamos?'],
-    'Ainda estou estudando, e já aprendo construindo. Procuro minha primeira vaga como desenvolvedor, em um time onde eu possa crescer.': [
-      'I’m still studying, and already learning by building. I’m looking for my first role as a developer, on a team where I can grow.',
-      'Todavía estoy estudiando, y ya aprendo construyendo. Busco mi primer puesto como desarrollador, en un equipo donde pueda crecer.',
-    ],
+    'Ainda estou estudando, e já aprendo construindo. Procuro minha primeira vaga como desenvolvedor júnior, front-end ou full stack, em um time onde eu possa crescer.':
+      [
+        'I’m still studying, and already learning by building. I’m looking for my first role as a junior developer, front-end or full stack, on a team where I can grow.',
+        'Todavía estoy estudiando, y ya aprendo construyendo. Busco mi primer puesto como desarrollador júnior, front-end o full stack, en un equipo donde pueda crecer.',
+      ],
     'Currículo em PDF': ['Résumé in PDF', 'Currículum en PDF'],
     'Pausar o fundo': ['Pause background', 'Pausar el fondo'],
     'Ligar o fundo': ['Resume background', 'Activar el fondo'],
@@ -348,7 +361,8 @@ const TR = {
   },
   IDS = ['pt', 'en', 'es'];
 let idi = 'pt';
-const limpo = (s) => s.replace(/\s+/g, ' ').trim(),
+/* a chave ignora o espaço fixo e o &#8288; que seguram a quebra de linha */
+const limpo = (s) => s.replace(/\u2060/g, '').replace(/\s+/g, ' ').trim(),
   t = (s, l = idi) => (l === 'pt' ? s : (TR[s]?.[l === 'en' ? 0 : 1] ?? s)),
   loc = () => ({ pt: 'pt-BR', en: 'en-US', es: 'es-AR' })[idi];
 const nos = [];

@@ -518,6 +518,7 @@ html.troca::view-transition-new(root) {
 .fat dd {
   font-weight: 500;
   line-height: 1.35;
+  text-wrap: balance;
 }
 .fat dd a {
   display: inline-flex;
@@ -2596,7 +2597,22 @@ footer button {
     width: 168px;
   }
 }
+/* celular com a barra do navegador aberta: ano e cartão menores para o texto da fase caber */
 @media (max-width: 860px) and (max-height: 760px) {
+  .ano {
+    font-size: min(14vw, 9svh);
+  }
+  .fx0 {
+    padding-top: calc(min(14vw, 9svh) * 0.9 + 10px);
+  }
+  .fs li {
+    row-gap: 10px;
+  }
+  .ce:has(.hq) {
+    padding: 10px 14px;
+  }
+}
+@media (max-width: 860px) and (max-height: 620px), (max-width: 340px) and (max-height: 760px) {
   .fs li:has(.hq) .fx0 > p:last-child {
     position: absolute;
     clip-path: inset(50%);
